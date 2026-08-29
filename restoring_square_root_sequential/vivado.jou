@@ -23,3 +23,10 @@
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.xpr}
+update_compile_order -fileset sources_1
+copy_run -name synth_1_copy_1 [get_runs synth_1] 
+set_property board_part xilinx.com:vcu118:part0:2.4 [current_project]
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+open_run impl_1

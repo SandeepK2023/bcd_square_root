@@ -156,3 +156,150 @@ Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // [GUI Memory]: 158 MB (+29456kb) [00:00:36]
 // [Engine Memory]: 1,044 MB (+10506kb) [00:00:36]
 // Tcl Message: open_project: Time (s): cpu = 00:00:44 ; elapsed = 00:00:18 . Memory (MB): peak = 1356.871 ; gain = 280.809 
+// Project name: restoring_square_root_sequential; location: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential; part: xc7a200tfbg676-2
+dismissDialog("Open Project"); // bh (Open Project Progress)
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed time: 55 seconds
+selectButton(RDIResourceCommand.RDICommands_SETTINGS, "Artix-7 AC701 Evaluation Platform (xc7a200tfbg676-2)"); // h (RDIResourceCommand.RDICommands_SETTINGS)
+// Run Command: RDIResourceCommand.RDICommands_SETTINGS
+// Tcl (Dont Echo) Command: 'rdi::info_commands {device::*}'
+// Tcl (Dont Echo) Command: 'rdi::info_commands {debug::*}'
+// Tcl (Dont Echo) Command: 'rdi::info_commands {*}'
+// WARNING: HEventQueue.dispatchEvent() is taking  1415 ms.
+selectMoreButton(PAResourceQtoS.SettingsProjectGeneralPage_CHOOSE_DEVICE_FOR_YOUR_PROJECT, (String) null, "Settings"); // s (PAResourceQtoS.SettingsProjectGeneralPage_CHOOSE_DEVICE_FOR_YOUR_PROJECT)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 101 MB. Current time: 8/29/26, 5:38:46 PM IST
+// [GUI Memory]: 188 MB (+22478kb) [00:01:40]
+// [Engine Memory]: 1,115 MB (+19395kb) [00:01:40]
+// Elapsed time: 67 seconds
+setText("PAResourceAtoD.BoardChooser_BOARD_TABLE_SEARCH_FIELD", "virtex"); // OverlayTextField (PAResourceAtoD.BoardChooser_BOARD_TABLE_SEARCH_FIELD)
+// [GUI Memory]: 217 MB (+20664kb) [00:03:24]
+// Elapsed time: 45 seconds
+selectTreeTable(PAResourceAtoD.BoardChooser_BOARD_TABLE, "Virtex UltraScale+ VCU118 Evaluation Platform ; Virtex UltraScale+ VCU118 Evaluation Platform ; xilinx.com ; 2.4 ; Virtex UltraScale+ VCU118 Evaluation Platform ; 2104 ; 2.0 ; 832 ; 1182240 ; 2364480 ; 2160 ; 960 ; 6840 ; 57465 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 6 ; 30 ;  ; 9 ;  ;  ; 9 ;  ;  ; 0 ; 100 ; 100 ; E ; 0.825 ; 0.850 ; 0.876", 3, "Virtex UltraScale+ VCU118 Evaluation Platform", 4, false); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE)
+expandTreeTable(PAResourceAtoD.BoardChooser_BOARD_TABLE, "Virtex UltraScale+ VCU118 Evaluation Platform ; Virtex UltraScale+ VCU118 Evaluation Platform ; xilinx.com ; 2.4 ; Virtex UltraScale+ VCU118 Evaluation Platform ; 2104 ; 2.0 ; 832 ; 1182240 ; 2364480 ; 2160 ; 960 ; 6840 ; 57465 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 6 ; 30 ;  ; 9 ;  ;  ; 9 ;  ;  ; 0 ; 100 ; 100 ; E ; 0.825 ; 0.850 ; 0.876", 3); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE)
+selectTreeTable(PAResourceAtoD.BoardChooser_BOARD_TABLE, "Virtex UltraScale+ VCU118 Evaluation Platform ; Virtex UltraScale+ VCU118 Evaluation Platform ; xilinx.com ; 2.4 ; Virtex UltraScale+ VCU118 Evaluation Platform ; 2104 ; 2.0 ; 832 ; 1182240 ; 2364480 ; 2160 ; 960 ; 6840 ; 57465 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 6 ; 30 ;  ; 9 ;  ;  ; 9 ;  ;  ; 0 ; 100 ; 100 ; E ; 0.825 ; 0.850 ; 0.876", 3, "Virtex UltraScale+ VCU118 Evaluation Platform", 4, false, false, false, false, false, true); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE) - Double Click
+selectTreeTable(PAResourceAtoD.BoardChooser_BOARD_TABLE, "Virtex UltraScale+ VCU118 Evaluation Platform ; Virtex UltraScale+ VCU118 Evaluation Platform ; xilinx.com ; 2.4 ; Virtex UltraScale+ VCU118 Evaluation Platform ; 2104 ; 2.0 ; 832 ; 1182240 ; 2364480 ; 2160 ; 960 ; 6840 ; 57465 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 6 ; 30 ;  ; 9 ;  ;  ; 9 ;  ;  ; 0 ; 100 ; 100 ; E ; 0.825 ; 0.850 ; 0.876", 3, "Virtex UltraScale+ VCU118 Evaluation Platform", 4, false); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE)
+selectTreeTable(PAResourceAtoD.BoardChooser_BOARD_TABLE, "Virtex UltraScale+ VCU118 Evaluation Platform ; Virtex UltraScale+ VCU118 Evaluation Platform ; xilinx.com ; 2.4 ; Virtex UltraScale+ VCU118 Evaluation Platform ; 2104 ; 2.0 ; 832 ; 1182240 ; 2364480 ; 2160 ; 960 ; 6840 ; 57465 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 6 ; 30 ;  ; 9 ;  ;  ; 9 ;  ;  ; 0 ; 100 ; 100 ; E ; 0.825 ; 0.850 ; 0.876", 3, "Virtex UltraScale+ VCU118 Evaluation Platform", 4, false, false, false, false, true, false); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE) - Popup Trigger
+selectTreeTable(PAResourceAtoD.BoardChooser_BOARD_TABLE, "Virtex UltraScale+ VCU118 Evaluation Platform ; Virtex UltraScale+ VCU118 Evaluation Platform ; xilinx.com ; 2.4 ; Virtex UltraScale+ VCU118 Evaluation Platform ; 2104 ; 2.0 ; 832 ; 1182240 ; 2364480 ; 2160 ; 960 ; 6840 ; 57465 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 52 ; 0 ; 0 ; 0 ; 0 ; 0 ; 6 ; 30 ;  ; 9 ;  ;  ; 9 ;  ;  ; 0 ; 100 ; 100 ; E ; 0.825 ; 0.850 ; 0.876", 3, "Virtex UltraScale+ VCU118 Evaluation Platform", 4, false); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE)
+// Elapsed time: 22 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK", "Select Device"); // a (RDIResource.BaseDialog_OK)
+dismissDialog("Select Device"); // c (dialog1)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Settings"); // a (RDIResource.BaseDialog_OK)
+selectButton(RDIResource.BaseDialog_YES, "Yes", "Create New Run"); // a (RDIResource.BaseDialog_YES)
+dismissDialog("Create New Run"); // u (dialog2)
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel", "Create Run"); // a (RDIResource.BaseDialog_CANCEL)
+dismissDialog("Create Run"); // b (dialog3)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Settings"); // a (RDIResource.BaseDialog_OK)
+selectButton(RDIResource.BaseDialog_YES, "Yes", "Create New Run"); // a (RDIResource.BaseDialog_YES)
+dismissDialog("Create New Run"); // u (dialog4)
+// Elapsed time: 12 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel", "Create Run"); // a (RDIResource.BaseDialog_CANCEL)
+dismissDialog("Create Run"); // b (dialog5)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Settings"); // a (RDIResource.BaseDialog_OK)
+selectButton(RDIResource.BaseDialog_YES, "Yes", "Create New Run"); // a (RDIResource.BaseDialog_YES)
+dismissDialog("Create New Run"); // u (dialog6)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Create Run"); // a (RDIResource.BaseDialog_OK)
+// Tcl Command: 'copy_run -name synth_1_copy_1 [get_runs synth_1] '
+// TclEventType: RUN_ADD
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_OPTIONS_MODIFIED
+// TclEventType: RUN_MODIFY
+// Tcl Message: copy_run -name synth_1_copy_1 [get_runs synth_1]  
+// TclEventType: REPORT_CREATED
+// TclEventType: REPORT_MODIFY
+// Tcl Message: synth_1_copy_1 
+dismissDialog("Copy Run"); // bh (Copy Run Progress)
+// TclEventType: RUN_MODIFY
+// TclEventType: CREATE_IP_CATALOG
+// TclEventType: PART_MODIFIED
+// TclEventType: BOARD_MODIFIED
+// Tcl Message: set_property board_part xilinx.com:vcu118:part0:2.4 [current_project] 
+// Tcl Message: INFO: [Project 1-152] Project part set to virtexuplus (xcvu9p-flga2104-2l-e) 
+dismissDialog("Change Settings"); // bh (Change Settings Progress)
+dismissDialog("Settings"); // e (dialog0)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Run Implementation]", 18, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RUN_IMPLEMENTATION
+selectButton(RDIResource.BaseDialog_YES, "Yes", "Synthesis is Out-of-date"); // a (RDIResource.BaseDialog_YES)
+dismissDialog("Synthesis is Out-of-date"); // u (dialog8)
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// Tcl Message: INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp 
+selectButton(RDIResource.BaseDialog_OK, "OK", "Launch Runs"); // a (RDIResource.BaseDialog_OK)
+dismissDialog("Launch Runs"); // g (dialog9)
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// HMemoryUtils.trashcanNow. Engine heap size: 1,149 MB. GUI used memory: 112 MB. Current time: 8/29/26, 5:42:06 PM IST
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs impl_1 -jobs 21 
+// Tcl Message: [Sat Aug 29 17:42:06 2026] Launched synth_1... Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/runme.log [Sat Aug 29 17:42:06 2026] Launched impl_1... Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/runme.log 
+dismissDialog("Starting Design Runs"); // bh (Starting Design Runs Progress)
+// TclEventType: RUN_STATUS_CHANGE
+collapseTreeTable(PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE, "synth_1 ; constrs_1 ; Running synth_design... ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ; Sat Aug 29 17:42:07 IST 2026 ; 00:00:00 ; Vivado Synthesis Defaults (Vivado Synthesis 2024) ; Vivado Synthesis Default Reports (Vivado Synthesis 2024) ; xcvu9p-flga2104-2L-e ; Vivado Synthesis Defaults", 0); // ar (PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE)
+expandTreeTable(PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE, "synth_1 ; constrs_1 ; Running synth_design... ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ; Sat Aug 29 17:42:07 IST 2026 ; 00:00:00 ; Vivado Synthesis Defaults (Vivado Synthesis 2024) ; Vivado Synthesis Default Reports (Vivado Synthesis 2024) ; xcvu9p-flga2104-2L-e ; Vivado Synthesis Defaults", 0); // ar (PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE)
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 477 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK", "Implementation Completed"); // a (RDIResource.BaseDialog_OK)
+// Run Command: PAResourceCommand.PACommandNames_GOTO_IMPLEMENTED_DESIGN
+// Tcl Message: open_run impl_1 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,173 MB. GUI used memory: 113 MB. Current time: 8/29/26, 5:50:16 PM IST
+// [Engine Memory]: 2,233 MB (+1114398kb) [00:13:12]
+// HMemoryUtils.trashcanNow. Engine heap size: 2,516 MB. GUI used memory: 112 MB. Current time: 8/29/26, 5:50:31 PM IST
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 2,520 MB. GUI used memory: 112 MB. Current time: 8/29/26, 5:50:34 PM IST
+// [Engine Memory]: 2,520 MB (+183097kb) [00:13:24]
+// Xgd.load filename: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/.Xil/Vivado-44268-KS/xcvu9p_floorplan.xgd_2B02 elapsed time: 0.7s
+// TclEventType: DESIGN_NEW
+// [Engine Memory]: 2,822 MB (+184941kb) [00:13:29]
+// [GUI Memory]: 267 MB (+41410kb) [00:13:31]
+// Xgd.load filename: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/.Xil/Vivado-44268-KS/xcvu9p_detail.xgd_2B02 elapsed time: 6.7s
+// DeviceModel: Load Xgds SwingWorker Join Forever elapsed time: 7.6s
+// DeviceModel: Load Xgds SwingWorker Join Forever elapsed time: 1.7s
+// [GUI Memory]: 284 MB (+4103kb) [00:13:32]
+// DeviceView Instantiated
+// TclEventType: CURR_DESIGN_SET
+// WARNING: HEventQueue.dispatchEvent() is taking  3911 ms.
+// Tcl Message: INFO: [Device 21-403] Loading part xcvu9p-flga2104-2L-e 
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2440.320 ; gain = 0.000 
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 59 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds 
+// Tcl Message: INFO: [Project 1-479] Netlist was created with Vivado 2024.2 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2457.867 ; gain = 0.000 
+// Tcl Message: INFO: [Designutils 20-5722] Start Reading Physical Databases. 
+// Tcl Message: Reading placement. 
+// Tcl Message: Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2458.117 ; gain = 0.137 
+// Tcl Message: Reading placer database... 
+// Tcl Message: Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 2468.836 ; gain = 10.719 Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.050 . Memory (MB): peak = 2472.902 ; gain = 1.582 Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2472.902 ; gain = 0.000 
+// Tcl Message: Reading routing. 
+// Tcl Message: Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 2474.344 ; gain = 1.441 Read Physdb Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.130 . Memory (MB): peak = 2474.344 ; gain = 16.363 
+// Tcl Message: Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.133 . Memory (MB): peak = 2474.344 ; gain = 16.363 Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2794.012 ; gain = 0.000 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary:   A total of 27 instances were transformed.   IBUF => IBUF (IBUFCTRL, INBUF): 27 instances  
+// [Engine Memory]: 2,978 MB (+15799kb) [00:13:33]
+// Elapsed time: 29 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+// TclEventType: CURR_DESIGN_SET
+// [Engine Memory]: 3,137 MB (+10428kb) [00:13:33]
+// HMemoryUtils.trashcanNow. Engine heap size: 3,251 MB. GUI used memory: 208 MB. Current time: 8/29/26, 5:50:43 PM IST
+// Tcl Message: open_run: Time (s): cpu = 00:00:35 ; elapsed = 00:00:30 . Memory (MB): peak = 3318.297 ; gain = 1924.836 
+// ExpRunCommands.openImplResults elapsed time: 30.7s
+// TclEventType: DRC_ADDED
+// [Engine Memory]: 3,301 MB (+7156kb) [00:13:34]
+// TclEventType: DRC_ADDED
+// TclEventType: METHODOLOGY_ADDED
+// TclEventType: POWER_UPDATED
+// RouteApi::initDelayMediator elapsed time: 6.1s
+// WARNING: HEventQueue.dispatchEvent() is taking  8433 ms.
+// TclEventType: TIMING_SUMMARY_UPDATED

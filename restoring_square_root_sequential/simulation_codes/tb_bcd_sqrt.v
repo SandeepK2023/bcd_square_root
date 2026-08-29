@@ -40,8 +40,8 @@ module tb_bcd_sqrt;
         @(posedge clk);
         start       = 1'b0;
 
-        wait(done == 1'b1);
-        #1;
+        @(posedge done);
+        @(negedge clk);
 
         $display("=======================================================");
         $display("Input Radicand v = 0.%h", test_v);
