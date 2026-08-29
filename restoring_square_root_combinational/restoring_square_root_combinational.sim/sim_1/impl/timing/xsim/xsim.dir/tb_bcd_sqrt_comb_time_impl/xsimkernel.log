@@ -2,3 +2,6 @@ Running: xsim.dir/tb_bcd_sqrt_comb_time_impl/xsimk.exe -simmode gui -wdb tb_bcd_
 Design successfully loaded
 Design Loading Memory Usage: 54268 KB (Peak: 54268 KB)
 Design Loading CPU Usage: 593 ms
+Simulation completed
+Simulation Memory Usage: 68688 KB (Peak: 68688 KB)
+Simulation CPU Usage: 3202 ms
