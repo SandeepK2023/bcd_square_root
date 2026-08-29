@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date             : Sat Aug 29 13:40:19 2026
+| Date             : Sat Aug 29 17:27:16 2026
 | Host             : KS running 64-bit major release  (build 9200)
 | Command          : report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 | Design           : bcd_sqrt_top
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+----------------------------------+
-| Total On-Chip Power (W)  | 38.526 (Junction temp exceeded!) |
+| Total On-Chip Power (W)  | 50.332 (Junction temp exceeded!) |
 | Design Power Budget (W)  | Unspecified*                     |
 | Power Budget Margin (W)  | NA                               |
-| Dynamic (W)              | 37.786                           |
-| Device Static (W)        | 0.741                            |
+| Dynamic (W)              | 48.918                           |
+| Device Static (W)        | 1.415                            |
 | Effective TJA (C/W)      | 1.9                              |
-| Max Ambient (C)          | 13.0                             |
-| Junction Temperature (C) | 97.0                             |
+| Max Ambient (C)          | 0.0                              |
+| Junction Temperature (C) | 119.1                            |
 | Confidence Level         | Low                              |
 | Setting File             | ---                              |
 | Simulation Activity File | ---                              |
@@ -52,16 +52,17 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Slice Logic    |    13.975 |     1376 |       --- |             --- |
-|   LUT as Logic |    13.811 |      931 |    133800 |            0.70 |
-|   CARRY4       |     0.130 |       68 |     33450 |            0.20 |
-|   Register     |     0.028 |      112 |    267600 |            0.04 |
+| Slice Logic    |    16.124 |     1442 |       --- |             --- |
+|   LUT as Logic |    15.927 |     1022 |    133800 |            0.76 |
+|   CARRY4       |     0.134 |       68 |     33450 |            0.20 |
+|   Register     |     0.043 |      108 |    267600 |            0.04 |
+|   F7/F8 Muxes  |     0.014 |        8 |    133800 |           <0.01 |
 |   BUFG         |     0.006 |        1 |        32 |            3.13 |
-|   Others       |     0.000 |        3 |       --- |             --- |
-| Signals        |    11.610 |     1176 |       --- |             --- |
-| I/O            |    12.201 |       81 |       400 |           20.25 |
-| Static Power   |     0.741 |          |           |                 |
-| Total          |    38.526 |          |           |                 |
+|   Others       |     0.000 |        2 |       --- |             --- |
+| Signals        |    14.151 |     1224 |       --- |             --- |
+| I/O            |    18.643 |       81 |       400 |           20.25 |
+| Static Power   |     1.415 |          |           |                 |
+| Total          |    50.332 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -71,16 +72,16 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |    26.189 |      25.689 |      0.500 |       NA    | Unspecified | NA         |
-| Vccaux    |       1.800 |     1.089 |       0.990 |      0.099 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |    31.391 |      30.378 |      1.013 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     1.694 |       1.518 |      0.176 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco18    |       1.800 |     5.735 |       5.730 |      0.005 |       NA    | Unspecified | NA         |
+| Vcco18    |       1.800 |     8.787 |       8.782 |      0.005 |       NA    | Unspecified | NA         |
 | Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccbram   |       1.000 |     0.018 |       0.000 |      0.018 |       NA    | Unspecified | NA         |
+| Vccbram   |       1.000 |     0.040 |       0.000 |      0.040 |       NA    | Unspecified | NA         |
 | MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |       NA    | Unspecified | NA         |
@@ -138,9 +139,9 @@ Table of Contents
 +--------------+-----------+
 | Name         | Power (W) |
 +--------------+-----------+
-| bcd_sqrt_top |    37.786 |
-|   u_div      |    24.416 |
-|     u_sel    |    24.416 |
+| bcd_sqrt_top |    48.918 |
+|   u_div      |    27.499 |
+|     u_sel    |    27.499 |
 +--------------+-----------+
 
 

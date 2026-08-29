@@ -13,7 +13,7 @@ module tb_bcd_sqrt;
     wire [4*P-1:0]      root_out;
     wire [4*(P+1)-1:0]  rem_out;
 
-    bcd_sqrt_top #(.P(P)) uut (
+    bcd_sqrt_top uut (
         .clk         (clk),
         .rst_n       (rst_n),
         .start       (start),
@@ -32,18 +32,18 @@ module tb_bcd_sqrt;
         input [4*(P+1)-1:0] expected_rem
     );
     begin
+        wait(ready == 1'b1);
         @(posedge clk);
-        while (!ready) @(posedge clk);
         
         radicand_in = test_v;
         start       = 1'b1;
         @(posedge clk);
         start       = 1'b0;
 
-        while (!done) @(posedge clk);
+        wait(done == 1'b1);
+        #1;
 
-        @(posedge clk);
-        $display("\n=======================================================");
+        $display("=======================================================");
         $display("Input Radicand v = 0.%h", test_v);
         $display("Calculated Root  = 0.%h  (Expected: 0.%h)", root_out, expected_y);
         $display("Final Remainder  = 0.%h (Expected: 0.%h)", rem_out, expected_rem);
@@ -54,7 +54,8 @@ module tb_bcd_sqrt;
             $display(">>> TEST FAILED! Expected Root: 0.%h, Got: 0.%h <<<", expected_y, root_out);
         end
         $display("=======================================================\n");
-        @(posedge clk);
+
+        repeat(2) @(posedge clk);
     end
     endtask
 
@@ -64,9 +65,9 @@ module tb_bcd_sqrt;
         start       = 0;
         radicand_in = 0;
 
-        #20;
+        #100;
         rst_n = 1;
-        #20;
+        repeat(4) @(posedge clk);
 
         $display("------------------------------------------------------------------");
         $display("Starting Radix-10 Restoring Square Root Sequential Architecture TB");

@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_bcd_sqrt_time_synth/xsimk.exe -simmode gui -wdb tb_bcd_sqrt_time_synth.wdb -simrunnum 0 -socket 63474
+Design successfully loaded
+Design Loading Memory Usage: 38656 KB (Peak: 38656 KB)
+Design Loading CPU Usage: 906 ms
+Simulation completed
+Simulation Memory Usage: 41544 KB (Peak: 41544 KB)
+Simulation CPU Usage: 1061 ms

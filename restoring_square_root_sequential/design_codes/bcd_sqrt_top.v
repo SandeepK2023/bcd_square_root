@@ -153,19 +153,20 @@ module bcd_sqrt_top #(
         end else begin
             case (state)
                 S_IDLE: begin
-                    done <= 1'b0;
+                    done  <= 1'b0;
+                    ready <= 1'b1;
                     if (start) begin
                         reg_w <= {4'd0, radicand_in};
                         reg_y <= {4*P{1'b0}};
                         step  <= 6'd1;
                         ready <= 1'b0;
                         state <= S_CALC;
-                    end else begin
-                        ready <= 1'b1;
                     end
                 end
 
                 S_CALC: begin
+                    done  <= 1'b0;
+                    ready <= 1'b0;
                     reg_w <= next_w;
 
                     for (k = 0; k < P; k = k + 1) begin
@@ -177,22 +178,22 @@ module bcd_sqrt_top #(
                     if (step == P[5:0]) begin
                         state <= S_DONE;
                         done  <= 1'b1;
-                        ready <= 1'b0;
                     end else begin
                         step  <= step + 6'd1;
                     end
                 end
 
                 S_DONE: begin
-                    done  <= 1'b1;
+                    done  <= 1'b0;
                     ready <= 1'b1;
                     if (start) begin
                         reg_w <= {4'd0, radicand_in};
                         reg_y <= {4*P{1'b0}};
                         step  <= 6'd1;
                         ready <= 1'b0;
-                        done  <= 1'b0;
                         state <= S_CALC;
+                    end else begin
+                        state <= S_IDLE;
                     end
                 end
 

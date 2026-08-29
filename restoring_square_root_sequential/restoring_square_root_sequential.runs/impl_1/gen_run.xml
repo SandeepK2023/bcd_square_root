@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7a200tfbg676-2" LaunchTime="1787990788">
+<GenRun Id="impl_1" LaunchPart="xc7a200tfbg676-2" LaunchTime="1788004245">
   <File Type="PA-TCL" Name="bcd_sqrt_top.tcl"/>
   <File Type="REPORTS-TCL" Name="bcd_sqrt_top_reports.tcl"/>
   <File Type="INIT-TIMING" Name="bcd_sqrt_top_timing_summary_init.rpt"/>
@@ -171,6 +171,12 @@
   </FileSet>
   <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
     <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/clock_constraints.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
     <Config>
       <Option Name="ConstrsType" Val="XDC"/>
     </Config>

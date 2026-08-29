@@ -3,8 +3,8 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sat Aug 29 13:38:11 2026
-# Process ID         : 3624
+# Start of session at: Sat Aug 29 17:23:07 2026
+# Process ID         : 50192
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1
 # Command line       : vivado.exe -log bcd_sqrt_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source bcd_sqrt_top.tcl -notrace
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top.vdi
@@ -17,8 +17,8 @@
 # CPU Physical cores : 16
 # CPU Logical cores  : 22
 # Host memory        : 33945 MB
-# Swap memory        : 3379 MB
-# Total Virtual      : 37325 MB
-# Available Virtual  : 5206 MB
+# Swap memory        : 4459 MB
+# Total Virtual      : 38405 MB
+# Available Virtual  : 3185 MB
 #-----------------------------------------------------------
 source bcd_sqrt_top.tcl -notrace

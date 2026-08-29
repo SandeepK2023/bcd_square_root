@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Sat Aug 29 13:38:02 2026
+| Date         : Sat Aug 29 17:22:58 2026
 | Host         : KS running 64-bit major release  (build 9200)
 | Command      : report_utilization -file bcd_sqrt_top_utilization_synth.rpt -pb bcd_sqrt_top_utilization_synth.pb
 | Design       : bcd_sqrt_top
@@ -31,13 +31,13 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*             |  944 |     0 |          0 |    134600 |  0.70 |
-|   LUT as Logic          |  944 |     0 |          0 |    134600 |  0.70 |
+| Slice LUTs*             | 1032 |     0 |          0 |    134600 |  0.77 |
+|   LUT as Logic          | 1032 |     0 |          0 |    134600 |  0.77 |
 |   LUT as Memory         |    0 |     0 |          0 |     46200 |  0.00 |
-| Slice Registers         |   63 |     0 |          0 |    269200 |  0.02 |
-|   Register as Flip Flop |   63 |     0 |          0 |    269200 |  0.02 |
+| Slice Registers         |   62 |     0 |          0 |    269200 |  0.02 |
+|   Register as Flip Flop |   62 |     0 |          0 |    269200 |  0.02 |
 |   Register as Latch     |    0 |     0 |          0 |    269200 |  0.00 |
-| F7 Muxes                |    0 |     0 |          0 |     67300 |  0.00 |
+| F7 Muxes                |    8 |     0 |          0 |     67300 |  0.01 |
 | F8 Muxes                |    0 |     0 |          0 |     33650 |  0.00 |
 +-------------------------+------+-------+------------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
@@ -57,7 +57,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |            _ |         Set |            - |
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
-| 2     |          Yes |           - |          Set |
+| 1     |          Yes |           - |          Set |
 | 61    |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
 | 0     |          Yes |       Reset |            - |
@@ -152,17 +152,18 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT6     |  372 |                 LUT |
-| LUT5     |  281 |                 LUT |
-| LUT4     |  206 |                 LUT |
-| LUT2     |  189 |                 LUT |
-| LUT3     |  124 |                 LUT |
+| LUT6     |  498 |                 LUT |
+| LUT5     |  274 |                 LUT |
+| LUT4     |  202 |                 LUT |
+| LUT2     |  140 |                 LUT |
+| LUT3     |  121 |                 LUT |
 | CARRY4   |   68 |          CarryLogic |
 | FDCE     |   61 |        Flop & Latch |
 | OBUF     |   54 |                  IO |
 | LUT1     |   38 |                 LUT |
 | IBUF     |   27 |                  IO |
-| FDPE     |    2 |        Flop & Latch |
+| MUXF7    |    8 |               MuxFx |
+| FDPE     |    1 |        Flop & Latch |
 | BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 
