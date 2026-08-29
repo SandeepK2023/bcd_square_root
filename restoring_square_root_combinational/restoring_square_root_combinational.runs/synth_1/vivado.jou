@@ -21,3 +21,4 @@
 # Total Virtual      : 36093 MB
 # Available Virtual  : 12194 MB
 #-----------------------------------------------------------
+source bcd_sqrt_comb_top.tcl -notrace

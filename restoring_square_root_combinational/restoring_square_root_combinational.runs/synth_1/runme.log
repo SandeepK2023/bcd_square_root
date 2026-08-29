@@ -195,3 +195,173 @@ Finished RTL Component Statistics
 ---------------------------------------------------------------------------------
 Start Part Resource Summary
 ---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 6840 (col length:120)
+BRAMs: 4320 (col length: RAMB18 360 RAMB36 180)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port r_in[31] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[31] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[31] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[31] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[31] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:09 ; elapsed = 00:02:35 . Memory (MB): peak = 2718.840 ; gain = 2299.391
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:09 ; elapsed = 00:02:36 . Memory (MB): peak = 2718.840 ; gain = 2299.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:14 ; elapsed = 00:02:41 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:17 ; elapsed = 00:02:43 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:17 ; elapsed = 00:02:43 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:17 ; elapsed = 00:02:43 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:17 ; elapsed = 00:02:43 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:17 ; elapsed = 00:02:44 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:17 ; elapsed = 00:02:44 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY8 |   120|
+|2     |LUT1   |    72|
+|3     |LUT2   |   394|
+|4     |LUT3   |   416|
+|5     |LUT4   |   497|
+|6     |LUT5   |   789|
+|7     |LUT6   |   847|
+|8     |MUXF7  |    18|
+|9     |MUXF8  |     1|
+|10    |IBUF   |    24|
+|11    |OBUF   |    56|
++------+-------+------+
+
+Report Instance Areas: 
++------+------------------------------------------+------------------------------------+------+
+|      |Instance                                  |Module                              |Cells |
++------+------------------------------------------+------------------------------------+------+
+|1     |top                                       |                                    |  3234|
+|2     |  \gen_stage[2].gen_first_stage.u_stage   |bcd_sqrt_comb_stage                 |  2716|
+|3     |    u_div                                 |bcd_div_est_6                       |  2716|
+|4     |      u_sel                               |bcd_selector_7                      |  2716|
+|5     |  \gen_stage[3].gen_other_stages.u_stage  |bcd_sqrt_comb_stage__parameterized0 |     5|
+|6     |    u_div                                 |bcd_div_est_4                       |     5|
+|7     |      u_sel                               |bcd_selector_5                      |     5|
+|8     |  \gen_stage[4].gen_other_stages.u_stage  |bcd_sqrt_comb_stage__parameterized1 |     5|
+|9     |    u_div                                 |bcd_div_est_2                       |     5|
+|10    |      u_sel                               |bcd_selector_3                      |     5|
+|11    |  \gen_stage[5].gen_other_stages.u_stage  |bcd_sqrt_comb_stage__parameterized2 |     5|
+|12    |    u_div                                 |bcd_div_est_0                       |     5|
+|13    |      u_sel                               |bcd_selector_1                      |     5|
+|14    |  \gen_stage[6].gen_other_stages.u_stage  |bcd_sqrt_comb_stage__parameterized3 |   423|
+|15    |    u_div                                 |bcd_div_est                         |   423|
+|16    |      u_sel                               |bcd_selector                        |   423|
++------+------------------------------------------+------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:17 ; elapsed = 00:02:44 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 43 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:17 ; elapsed = 00:02:44 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+Synthesis Optimization Complete : Time (s): cpu = 00:02:17 ; elapsed = 00:02:44 . Memory (MB): peak = 2889.359 ; gain = 2469.910
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2889.359 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 163 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'bcd_sqrt_comb_top' is not ideal for floorplanning, since the cellview 'bcd_selector_7' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2889.359 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 24 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 24 instances
+
+Synth Design complete | Checksum: f7178012
+INFO: [Common 17-83] Releasing license: Synthesis
+82 Infos, 44 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:19 ; elapsed = 00:02:48 . Memory (MB): peak = 2889.359 ; gain = 2475.289
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2889.359 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_comb_top_utilization_synth.rpt -pb bcd_sqrt_comb_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Aug 30 02:00:22 2026...
