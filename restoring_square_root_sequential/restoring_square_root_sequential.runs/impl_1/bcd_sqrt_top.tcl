@@ -97,7 +97,6 @@ proc step_failed { step } {
 OPTRACE "impl_1" END { }
 }
 
-set_msg_config -id {Common 17-41} -limit 10000000
 
 OPTRACE "impl_1" START { ROLLUP_1 }
 OPTRACE "Phase: Init Design" START { ROLLUP_AUTO }
@@ -108,8 +107,8 @@ set rc [catch {
   set_param chipscope.maxJobs 5
   set_param runs.launchOptions { -jobs 21  }
 OPTRACE "create in-memory project" START { }
-  create_project -in_memory -part xc7a200tfbg676-2
-  set_property board_part xilinx.com:ac701:part0:1.4 [current_project]
+  create_project -in_memory -part xcvu9p-flga2104-2L-e
+  set_property board_part xilinx.com:vcu118:part0:2.4 [current_project]
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
@@ -128,7 +127,7 @@ OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }
 OPTRACE "add files" END { }
 OPTRACE "link_design" START { }
-  link_design -top bcd_sqrt_top -part xc7a200tfbg676-2 
+  link_design -top bcd_sqrt_top -part xcvu9p-flga2104-2L-e 
 OPTRACE "link_design" END { }
 OPTRACE "gray box cells" START { }
 OPTRACE "gray box cells" END { }

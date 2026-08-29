@@ -1,14 +1,15 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
----------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Sat Aug 29 17:27:16 2026
-| Host         : KS running 64-bit major release  (build 9200)
-| Command      : report_bus_skew -warn_on_violation -file bcd_sqrt_top_bus_skew_routed.rpt -pb bcd_sqrt_top_bus_skew_routed.pb -rpx bcd_sqrt_top_bus_skew_routed.rpx
-| Design       : bcd_sqrt_top
-| Device       : 7a200t-fbg676
-| Speed File   : -2  PRODUCTION 1.23 2018-06-13
-| Design State : Routed
----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date              : Sat Aug 29 17:50:01 2026
+| Host              : KS running 64-bit major release  (build 9200)
+| Command           : report_bus_skew -warn_on_violation -file bcd_sqrt_top_bus_skew_routed.rpt -pb bcd_sqrt_top_bus_skew_routed.pb -rpx bcd_sqrt_top_bus_skew_routed.rpx
+| Design            : bcd_sqrt_top
+| Device            : xcvu9p-flga2104
+| Speed File        : -2L  PRODUCTION 1.28 03-30-2022
+| Design State      : Routed
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Bus Skew Report
 
