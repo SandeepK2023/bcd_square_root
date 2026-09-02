@@ -44,3 +44,20 @@ reset_run synth_1
 launch_runs impl_1 -jobs 21
 wait_on_run impl_1
 reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+open_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+refresh_design
+set_property target_constrs_file {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc} [current_fileset -constrset]
+reset_run impl_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+refresh_design
+close_design

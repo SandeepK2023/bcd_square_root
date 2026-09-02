@@ -31,17 +31,21 @@ proc get_adaptive_delta { wns } {
     }
 }
 
-proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 20.0} {target_min_wns 0.000} {target_max_wns 0.010} {max_iters 30} } {
+proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 23.603} {target_min_wns 0.000} {target_max_wns 0.010} {max_iters 30} } {
     puts "\n--- Starting Slack-Directed Full Implementation Search ---"
     puts [format "Initial Tclk: %.3f ns | Target WNS: (%.3f ns to %.3f ns) | Max Iterations: %d\n" $initial_tclk $target_min_wns $target_max_wns $max_iters]
 
     set cur_tclk $initial_tclk
     set best_period $cur_tclk
     set best_wns 999.0
+    set min_passed_tclk 999.0
     set iter 0
     set neg_count 0
 
     set constr_file [get_property TARGET_CONSTRS_FILE [current_fileset -constrset]]
+    if {$constr_file == ""} {
+        set constr_file [lindex [get_files -of_objects [current_fileset -constrset] *.xdc] 0]
+    }
 
     while {$iter < $max_iters} {
         incr iter
@@ -51,13 +55,7 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 20.0} {target_m
 
         if {$constr_file != ""} {
             set fh [open $constr_file w]
-            if {[get_ports -quiet $clk_port] != ""} {
-                puts $fh [format "create_clock -period %.3f -name clk \[get_ports %s\]" $cur_tclk $clk_port]
-            } else {
-                puts $fh [format "create_clock -period %.3f -name sys_clk" $cur_tclk]
-                puts $fh "set_input_delay -clock sys_clk 0.000 \[all_inputs\]"
-                puts $fh "set_output_delay -clock sys_clk 0.000 \[all_outputs\]"
-            }
+            puts $fh [format "create_clock -period %.3f -name clk \[get_ports %s\]" $cur_tclk $clk_port]
             close $fh
         }
 
@@ -65,9 +63,13 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 20.0} {target_m
         launch_runs impl_1 -to_step route_design
         wait_on_run impl_1
 
+        close_design -quiet
         open_run impl_1
 
-        set path [get_timing_paths -setup -max_paths 1 -nworst 1]
+        set path [get_timing_paths -setup -group clk -max_paths 1 -nworst 1]
+        if {$path == ""} {
+            set path [get_timing_paths -setup -max_paths 1 -nworst 1]
+        }
         set wns [get_property SLACK $path]
         if {$wns == ""} {
             set wns [expr {$cur_tclk - [get_property DATAPATH_DELAY $path]}]
@@ -85,6 +87,7 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 20.0} {target_m
         if {$wns >= 0.0} {
             set best_period $cur_tclk
             set best_wns $wns
+            set min_passed_tclk $cur_tclk
         } else {
             incr neg_count
         }
@@ -101,7 +104,17 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 20.0} {target_m
         if {$wns > 0.0} {
             set next_tclk [expr {$cur_tclk - $delta}]
         } else {
-            set next_tclk [expr {$cur_tclk + $delta}]
+            set candidate [expr {$cur_tclk + $delta}]
+            if {$candidate >= $min_passed_tclk} {
+                set next_tclk [expr {($cur_tclk + $min_passed_tclk) / 2.0}]
+            } else {
+                set next_tclk $candidate
+            }
+        }
+
+        if {$min_passed_tclk < 900.0 && [expr {$min_passed_tclk - $cur_tclk}] < 0.002 && $wns < 0.0} {
+            puts "\nConverged to optimal physical ceiling."
+            break
         }
 
         if {[expr {abs($next_tclk - $cur_tclk)}] < 0.0005} {
@@ -119,6 +132,6 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 20.0} {target_m
     puts [format "Optimal Tclk : %.3f ns" $best_period]
     puts [format "Final WNS    : %+0.4f ns" $best_wns]
     puts [format "Max Freq     : %.2f MHz" $fmax]
-    puts "---------------------------------------------------------\n"
+    puts "---------------------------------------------------------"
     return $best_period
 }
