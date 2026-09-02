@@ -597,3 +597,29 @@ dismissDialog("Resetting Runs"); // bh (Resetting Runs Progress)
 // HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 73 MB. Current time: 9/2/26, 12:18:47 AM IST
 // WARNING: HEventQueue.dispatchEvent() is taking  176626 ms.
 // HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 71 MB. Current time: 9/2/26, 12:48:51 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  241042 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1351 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 72 MB. Current time: 9/2/26, 1:18:55 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  167092 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  350718 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  193908 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1507 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  72196 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1099 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  314194 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 71 MB. Current time: 9/2/26, 1:49:51 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  1229 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 71 MB. Current time: 9/2/26, 3:32:55 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  1219 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 71 MB. Current time: 9/2/26, 7:52:24 AM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 70 MB. Current time: 9/2/26, 8:22:25 AM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 70 MB. Current time: 9/2/26, 8:52:28 AM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 70 MB. Current time: 9/2/26, 9:22:32 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  2748 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  35463 ms.
+// Elapsed time: 36001 seconds
+closeFrame(PAResourceOtoP.PAViews_TCL_CONSOLE, "Tcl Console"); // R (PAResourceOtoP.PAViews_TCL_CONSOLE, Tcl Console)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 70 MB. Current time: 9/2/26, 9:52:33 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  2293 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,568 MB. GUI used memory: 70 MB. Current time: 9/2/26, 10:22:34 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  1324 ms.

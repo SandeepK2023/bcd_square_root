@@ -1,7 +1,7 @@
 proc get_adaptive_delta { wns } {
     set abs_wns [expr {abs($wns)}]
     if {$abs_wns >= 1.000} {
-        return [expr {round(($abs_wns - 0.100) * 1000.0) / 1000.0}]
+        return $abs_wns
     } elseif {$abs_wns >= 0.100} {
         return 0.099
     } elseif {$abs_wns >= 0.080} {
@@ -31,79 +31,7 @@ proc get_adaptive_delta { wns } {
     }
 }
 
-proc find_optimal_tclk_adaptive_fast { {clk_port "clk"} {initial_tclk 40.0} {target_min_wns 0.000} {target_max_wns 0.010} {max_iters 30} } {
-    puts "\n--- Starting Slack-Directed In-Memory Timing Search ---"
-    puts [format "Initial Tclk: %.3f ns | Target WNS: (%.3f ns to %.3f ns)\n" $initial_tclk $target_min_wns $target_max_wns]
-
-    set cur_tclk $initial_tclk
-    set best_period $cur_tclk
-    set best_wns 999.0
-    set iter 0
-
-    while {$iter < $max_iters} {
-        incr iter
-        set cur_tclk [expr {round($cur_tclk * 1000.0) / 1000.0}]
-
-        if {[get_ports -quiet $clk_port] != ""} {
-            create_clock -name sys_clk -period $cur_tclk [get_ports $clk_port]
-        } else {
-            create_clock -name sys_clk -period $cur_tclk
-            set_input_delay -clock sys_clk 0.0 [all_inputs]
-            set_output_delay -clock sys_clk 0.0 [all_outputs]
-        }
-
-        set path [get_timing_paths -setup -max_paths 1 -nworst 1]
-        if {$path == ""} {
-            puts "ERROR: No timing paths found in design."
-            return $best_period
-        }
-        set wns [get_property SLACK $path]
-        if {$wns == ""} {
-            set wns [expr {$cur_tclk - [get_property DATAPATH_DELAY $path]}]
-        }
-
-        puts [format "Iteration %2d: Tclk = %8.3f ns | WNS = %+8.4f ns" $iter $cur_tclk $wns]
-
-        if {$wns >= $target_min_wns && $wns <= $target_max_wns} {
-            set best_period $cur_tclk
-            set best_wns $wns
-            puts "\nTarget WNS reached."
-            break
-        }
-
-        if {$wns >= 0.0} {
-            set best_period $cur_tclk
-            set best_wns $wns
-        }
-
-        set delta [get_adaptive_delta $wns]
-
-        if {$wns > 0.0} {
-            set next_tclk [expr {$cur_tclk - $delta}]
-        } else {
-            set next_tclk [expr {$cur_tclk + $delta}]
-        }
-
-        if {[expr {abs($next_tclk - $cur_tclk)}] < 0.0005} {
-            set best_period $cur_tclk
-            set best_wns $wns
-            puts "\nReached minimum step limit."
-            break
-        }
-
-        set cur_tclk $next_tclk
-    }
-
-    set fmax [expr {1000.0 / $best_period}]
-    puts "---------------------------------------------------------"
-    puts [format "Optimal Tclk : %.3f ns" $best_period]
-    puts [format "Final WNS    : %+0.4f ns" $best_wns]
-    puts [format "Max Freq     : %.2f MHz" $fmax]
-    puts "---------------------------------------------------------\n"
-    return $best_period
-}
-
-proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 40.0} {target_min_wns 0.000} {target_max_wns 0.010} {max_iters 25} } {
+proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 40.0} {target_min_wns 0.000} {target_max_wns 0.010} {max_iters 30} } {
     puts "\n--- Starting Slack-Directed Full Implementation Search ---"
     puts [format "Initial Tclk: %.3f ns | Target WNS: (%.3f ns to %.3f ns) | Max Iterations: %d\n" $initial_tclk $target_min_wns $target_max_wns $max_iters]
 
@@ -111,6 +39,7 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 40.0} {target_m
     set best_period $cur_tclk
     set best_wns 999.0
     set iter 0
+    set neg_count 0
 
     set constr_file [get_property TARGET_CONSTRS_FILE [current_fileset -constrset]]
 
@@ -118,7 +47,7 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 40.0} {target_m
         incr iter
         set cur_tclk [expr {round($cur_tclk * 1000.0) / 1000.0}]
 
-        puts [format "\nRunning Implementation %d/%d with Tclk = %.3f ns" $iter $max_iters $cur_tclk]
+        puts [format "\nRunning Implementation %d/%d with Tclk = %.3f ns (NegCount: %d)" $iter $max_iters $cur_tclk $neg_count]
 
         if {$constr_file != ""} {
             set fh [open $constr_file w]
@@ -144,7 +73,7 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 40.0} {target_m
             set wns [expr {$cur_tclk - [get_property DATAPATH_DELAY $path]}]
         }
 
-        puts [format "Iteration %2d Result: Tclk = %.3f ns | Routed WNS = %+0.4f ns" $iter $cur_tclk $wns]
+        puts [format "Iteration %2d Result: Tclk = %.3f ns | Routed WNS = %+0.4f ns | NegCount = %d" $iter $cur_tclk $wns $neg_count]
 
         if {$wns >= $target_min_wns && $wns <= $target_max_wns} {
             set best_period $cur_tclk
@@ -156,9 +85,18 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 40.0} {target_m
         if {$wns >= 0.0} {
             set best_period $cur_tclk
             set best_wns $wns
+        } else {
+            incr neg_count
         }
 
-        set delta [get_adaptive_delta $wns]
+        if {$neg_count < 5} {
+            set delta [expr {round(0.99 * abs($wns) * 1000.0) / 1000.0}]
+            if {$delta < 0.001} {
+                set delta 0.001
+            }
+        } else {
+            set delta [get_adaptive_delta $wns]
+        }
 
         if {$wns > 0.0} {
             set next_tclk [expr {$cur_tclk - $delta}]
