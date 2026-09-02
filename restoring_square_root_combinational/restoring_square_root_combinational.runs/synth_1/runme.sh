@@ -41,4 +41,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log bcd_sqrt_comb_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_comb_top.tcl
+EAStep vivado -log bcd_sqrt_comb_registered.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_comb_registered.tcl

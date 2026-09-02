@@ -43,6 +43,6 @@ EAStep()
 
 # pre-commands:
 /bin/touch .init_design.begin.rst
-EAStep vivado -log bcd_sqrt_comb_top.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source bcd_sqrt_comb_top.tcl -notrace
+EAStep vivado -log bcd_sqrt_comb_registered.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source bcd_sqrt_comb_registered.tcl -notrace
 
 
