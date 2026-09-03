@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Wed Sep  2 20:33:37 2026
+| Date         : Wed Sep  2 21:40:07 2026
 | Host         : KS running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file bcd_sqrt_top_control_sets_placed.rpt
 | Design       : bcd_sqrt_top
@@ -75,14 +75,14 @@ Table of Contents
 +----------------+---------------------------------+-------------------+------------------+----------------+--------------+
 |  clk_IBUF_BUFG | FSM_sequential_state[1]_i_1_n_0 | rst_n_IBUF_inst/O |                1 |              2 |         2.00 |
 |  clk_IBUF_BUFG | ready_i_1_n_0                   | rst_n_IBUF_inst/O |                1 |              2 |         2.00 |
-|  clk_IBUF_BUFG | step[5]_i_1_n_0                 | rst_n_IBUF_inst/O |                3 |              6 |         2.00 |
-|  clk_IBUF_BUFG | reg_y[11]_i_1_n_0               | rst_n_IBUF_inst/O |                4 |              8 |         2.00 |
-|  clk_IBUF_BUFG | reg_y[3]_i_1_n_0                | rst_n_IBUF_inst/O |                3 |              8 |         2.67 |
-|  clk_IBUF_BUFG | reg_y[15]_i_1_n_0               | rst_n_IBUF_inst/O |                3 |              8 |         2.67 |
-|  clk_IBUF_BUFG | reg_y[19]_i_1_n_0               | rst_n_IBUF_inst/O |                7 |              8 |         1.14 |
+|  clk_IBUF_BUFG | step[5]_i_1_n_0                 | rst_n_IBUF_inst/O |                4 |              6 |         1.50 |
+|  clk_IBUF_BUFG | reg_y[19]_i_1_n_0               | rst_n_IBUF_inst/O |                5 |              8 |         1.60 |
+|  clk_IBUF_BUFG | reg_y[3]_i_1_n_0                | rst_n_IBUF_inst/O |                4 |              8 |         2.00 |
 |  clk_IBUF_BUFG | reg_y[7]_i_1_n_0                | rst_n_IBUF_inst/O |                3 |              8 |         2.67 |
-|  clk_IBUF_BUFG | reg_y[23]_i_1_n_0               | rst_n_IBUF_inst/O |                5 |              8 |         1.60 |
-|  clk_IBUF_BUFG | reg_w[27]_i_1_n_0               | rst_n_IBUF_inst/O |               17 |             50 |         2.94 |
+|  clk_IBUF_BUFG | reg_y[11]_i_1_n_0               | rst_n_IBUF_inst/O |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | reg_y[15]_i_1_n_0               | rst_n_IBUF_inst/O |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | reg_y[23]_i_1_n_0               | rst_n_IBUF_inst/O |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | reg_w[27]_i_1_n_0               | rst_n_IBUF_inst/O |               16 |             50 |         3.12 |
 +----------------+---------------------------------+-------------------+------------------+----------------+--------------+
 
 

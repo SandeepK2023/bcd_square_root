@@ -5,14 +5,33 @@ module bcd_lut_root (
     output wire [3:0] root_digit
 );
 
-    wire [6:0] val;
-    assign val = v_in[7:4] * 7'd10 + v_in[3:0];
+    wire v7 = v_in[7];
+    wire v6 = v_in[6];
+    wire v5 = v_in[5];
+    wire v4 = v_in[4];
+    wire v3 = v_in[3];
+    wire v2 = v_in[2];
+    wire v1 = v_in[1];
+    wire v0 = v_in[0];
 
-    assign root_digit = (val >= 7'd81) ? 4'd9 :
-                        (val >= 7'd64) ? 4'd8 :
-                        (val >= 7'd49) ? 4'd7 :
-                        (val >= 7'd36) ? 4'd6 :
-                        (val >= 7'd25) ? 4'd5 :
-                        (val >= 7'd16) ? 4'd4 : 4'd3;
+    wire c9 = v7 & (v4 | v3 | v2 | v1 | v0);
+    wire c8 = v7 | (v6 & v5 & (v4 | v3 | v2));
+    wire c7 = v6 & (v5 | v4 | (v3 & v0));
+    wire c6 = v6 | (v5 & v4 & (v3 | (v2 & v1)));
+    wire c5 = v5 & (v4 | v3 | (v2 & (v1 | v0)));
+    wire c4 = v5 | (v4 & (v3 | (v2 & v1)));
+    wire c3 = v4 | (v3 & v0);
+    wire c2 = v3 | v2;
+    wire c1 = v1 | v0;
+
+    assign root_digit = c9 ? 4'd9 :
+                        c8 ? 4'd8 :
+                        c7 ? 4'd7 :
+                        c6 ? 4'd6 :
+                        c5 ? 4'd5 :
+                        c4 ? 4'd4 :
+                        c3 ? 4'd3 :
+                        c2 ? 4'd2 :
+                        c1 ? 4'd1 : 4'd0;
 
 endmodule

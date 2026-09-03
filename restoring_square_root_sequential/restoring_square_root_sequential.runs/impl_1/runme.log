@@ -3,26 +3,22 @@
     with args -log bcd_sqrt_top.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source bcd_sqrt_top.tcl -notrace
 
 
-*** Running vivado
-    with args -log bcd_sqrt_top.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source bcd_sqrt_top.tcl -notrace
-
-
 
 ****** Vivado v2024.2 (64-bit)
   **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
   **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
   **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Wed Sep  2 20:26:38 2026
+  **** Start of session at: Wed Sep  2 21:33:49 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source bcd_sqrt_top.tcl -notrace
-create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 414.230 ; gain = 116.105
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 413.590 ; gain = 113.660
 Command: link_design -top bcd_sqrt_top -part xcvu9p-flga2104-2L-e
 Design is defaulting to srcset: sources_1
 Design is defaulting to constrset: constrs_1
 INFO: [Device 21-403] Loading part xcvu9p-flga2104-2L-e
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1488.977 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1489.238 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 59 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 WARNING: [Netlist 29-101] Netlist 'bcd_sqrt_top' is not ideal for floorplanning, since the cellview 'bcd_selector' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
@@ -31,14 +27,14 @@ INFO: [Project 1-570] Preparing netlist for logic optimization
 Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
 Finished Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1876.785 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1874.766 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 27 instances were transformed.
   IBUF => IBUF (IBUFCTRL, INBUF): 27 instances
 
 7 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 link_design completed successfully
-link_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1876.785 ; gain = 1462.555
+link_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1874.766 ; gain = 1461.176
 Command: opt_design
 Attempting to get a license for feature 'Implementation' and/or device 'xcvu9p'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xcvu9p'
@@ -50,13 +46,13 @@ INFO: [DRC 23-27] Running DRC with 2 threads
 INFO: [Project 1-461] DRC finished with 0 Errors
 INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
 
-Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 1923.383 ; gain = 46.598
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 1921.676 ; gain = 46.910
 
 Starting Cache Timing Information Task
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 Ending Cache Timing Information Task | Checksum: fb7d9c42
 
-Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2300.652 ; gain = 377.270
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2299.828 ; gain = 378.152
 
 Starting Logic Optimization Task
 
@@ -65,30 +61,30 @@ Phase 1 Initialization
 Phase 1.1 Core Generation And Design Setup
 Phase 1.1 Core Generation And Design Setup | Checksum: fb7d9c42
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Phase 1.2 Setup Constraints And Sort Netlist
 Phase 1.2 Setup Constraints And Sort Netlist | Checksum: fb7d9c42
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Phase 1 Initialization | Checksum: fb7d9c42
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Phase 2 Timer Update And Timing Data Collection
 
 Phase 2.1 Timer Update
 Phase 2.1 Timer Update | Checksum: fb7d9c42
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Phase 2.2 Timing Data Collection
 Phase 2.2 Timing Data Collection | Checksum: fb7d9c42
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Phase 2 Timer Update And Timing Data Collection | Checksum: fb7d9c42
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Phase 3 Retarget
 INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
@@ -97,7 +93,7 @@ INFO: [Opt 31-138] Pushed 1 inverter(s) to 62 load pin(s).
 INFO: [Opt 31-49] Retargeted 0 cell(s).
 Phase 3 Retarget | Checksum: 1a870d299
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.106 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Retarget | Checksum: 1a870d299
 INFO: [Opt 31-389] Phase Retarget created 3 cells and removed 8 cells
 
@@ -105,16 +101,16 @@ Phase 4 Constant propagation
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
 Phase 4 Constant propagation | Checksum: 1ca694ec3
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.117 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.089 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Constant propagation | Checksum: 1ca694ec3
 INFO: [Opt 31-389] Phase Constant propagation created 13 cells and removed 13 cells
 
 Phase 5 Sweep
 INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
-Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Phase 5 Sweep | Checksum: 1e48d1799
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.171 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.120 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Sweep | Checksum: 1e48d1799
 INFO: [Opt 31-389] Phase Sweep created 46 cells and removed 0 cells
 
@@ -122,7 +118,7 @@ Phase 6 BUFG optimization
 INFO: [Opt 31-1077] Phase BUFG optimization inserted 0 global clock buffer(s) for CLOCK_LOW_FANOUT.
 Phase 6 BUFG optimization | Checksum: 1e48d1799
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.222 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.152 . Memory (MB): peak = 2715.160 ; gain = 0.000
 BUFG optimization | Checksum: 1e48d1799
 INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
 
@@ -130,14 +126,14 @@ Phase 7 Shift Register Optimization
 INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
 Phase 7 Shift Register Optimization | Checksum: 1e48d1799
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.225 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.154 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Shift Register Optimization | Checksum: 1e48d1799
 INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
 
 Phase 8 Post Processing Netlist
 Phase 8 Post Processing Netlist | Checksum: 1e48d1799
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.228 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.158 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Post Processing Netlist | Checksum: 1e48d1799
 INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
 
@@ -146,19 +142,19 @@ Phase 9 Finalization
 Phase 9.1 Finalizing Design Cores and Updating Shapes
 Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 151583ab0
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.258 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.183 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Phase 9.2 Verifying Netlist Connectivity
 
 Starting Connectivity Check Task
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Phase 9.2 Verifying Netlist Connectivity | Checksum: 151583ab0
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.268 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.192 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Phase 9 Finalization | Checksum: 151583ab0
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.270 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.192 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Opt_design Change Summary
 =========================
 
@@ -177,28 +173,28 @@ Opt_design Change Summary
 
 Ending Logic Optimization Task | Checksum: 151583ab0
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.274 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.194 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Starting Power Optimization Task
 INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
 Ending Power Optimization Task | Checksum: 151583ab0
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Starting Final Cleanup Task
 Ending Final Cleanup Task | Checksum: 151583ab0
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Starting Netlist Obfuscation Task
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Ending Netlist Obfuscation Task | Checksum: 151583ab0
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2715.160 ; gain = 0.000
 INFO: [Common 17-83] Releasing license: Implementation
 29 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 opt_design completed successfully
-opt_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2708.535 ; gain = 831.750
+opt_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2715.160 ; gain = 840.395
 INFO: [Vivado 12-24828] Executing command : report_drc -file bcd_sqrt_top_drc_opted.rpt -pb bcd_sqrt_top_drc_opted.pb -rpx bcd_sqrt_top_drc_opted.rpx
 Command: report_drc -file bcd_sqrt_top_drc_opted.rpt -pb bcd_sqrt_top_drc_opted.pb -rpx bcd_sqrt_top_drc_opted.rpx
 INFO: [IP_Flow 19-234] Refreshing IP repositories
@@ -208,7 +204,7 @@ INFO: [DRC 23-27] Running DRC with 2 threads
 INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top_drc_opted.rpt.
 report_drc completed successfully
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2715.160 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top_opt.dcp' has been generated.
 Command: place_design
 Attempting to get a license for feature 'Implementation' and/or device 'xcvu9p'
@@ -229,30 +225,30 @@ Starting Placer Task
 Phase 1 Placer Initialization
 
 Phase 1.1 Placer Initialization Netlist Sorting
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2715.160 ; gain = 0.000
 Phase 1.1 Placer Initialization Netlist Sorting | Checksum: a2fab1b9
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2708.535 ; gain = 0.000
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2708.535 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2715.160 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2715.160 ; gain = 0.000
 
 Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 16bf5e120
 
-Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 3629.793 ; gain = 921.258
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 3632.258 ; gain = 917.098
 
 Phase 1.3 Build Placer Netlist Model
-Phase 1.3 Build Placer Netlist Model | Checksum: 217882d55
+Phase 1.3 Build Placer Netlist Model | Checksum: 1d3e5e320
 
-Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 3722.695 ; gain = 1014.160
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 3722.613 ; gain = 1007.453
 
 Phase 1.4 Constrain Clocks/Macros
-Phase 1.4 Constrain Clocks/Macros | Checksum: 217882d55
+Phase 1.4 Constrain Clocks/Macros | Checksum: 1d3e5e320
 
-Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 3722.695 ; gain = 1014.160
-Phase 1 Placer Initialization | Checksum: 217882d55
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 3722.613 ; gain = 1007.453
+Phase 1 Placer Initialization | Checksum: 1d3e5e320
 
-Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 3722.695 ; gain = 1014.160
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 3722.613 ; gain = 1007.453
 
 Phase 2 Global Placement
 
@@ -261,39 +257,39 @@ Phase 2.1 Floorplanning
 Phase 2.1.1 Partition Driven Placement
 
 Phase 2.1.1.1 PBP: Partition Driven Placement
-Phase 2.1.1.1 PBP: Partition Driven Placement | Checksum: 1c87bf6a9
+Phase 2.1.1.1 PBP: Partition Driven Placement | Checksum: 1ad5a993f
 
-Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3722.695 ; gain = 1014.160
+Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 3722.613 ; gain = 1007.453
 
 Phase 2.1.1.2 PBP: Clock Region Placement
-Phase 2.1.1.2 PBP: Clock Region Placement | Checksum: 2399ab5b3
+Phase 2.1.1.2 PBP: Clock Region Placement | Checksum: 261019b00
 
-Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 3736.570 ; gain = 1028.035
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3736.523 ; gain = 1021.363
 
 Phase 2.1.1.3 PBP: Compute Congestion
-Phase 2.1.1.3 PBP: Compute Congestion | Checksum: 2399ab5b3
+Phase 2.1.1.3 PBP: Compute Congestion | Checksum: 261019b00
 
-Time (s): cpu = 00:00:52 ; elapsed = 00:00:44 . Memory (MB): peak = 4065.352 ; gain = 1356.816
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4068.555 ; gain = 1353.395
 
 Phase 2.1.1.4 PBP: UpdateTiming
-Phase 2.1.1.4 PBP: UpdateTiming | Checksum: 2349de640
+Phase 2.1.1.4 PBP: UpdateTiming | Checksum: 2414089d6
 
-Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4065.414 ; gain = 1356.879
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4068.629 ; gain = 1353.469
 
 Phase 2.1.1.5 PBP: Add part constraints
-Phase 2.1.1.5 PBP: Add part constraints | Checksum: 2349de640
+Phase 2.1.1.5 PBP: Add part constraints | Checksum: 2414089d6
 
-Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4065.414 ; gain = 1356.879
-Phase 2.1.1 Partition Driven Placement | Checksum: 2349de640
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4068.629 ; gain = 1353.469
+Phase 2.1.1 Partition Driven Placement | Checksum: 2414089d6
 
-Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4065.414 ; gain = 1356.879
-Phase 2.1 Floorplanning | Checksum: 1a9f64846
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4068.629 ; gain = 1353.469
+Phase 2.1 Floorplanning | Checksum: 26b820a7b
 
-Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4065.414 ; gain = 1356.879
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4068.629 ; gain = 1353.469
 
 Phase 2.2 Physical Synthesis After Floorplan
 INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4085.594 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4086.816 ; gain = 0.000
 
 Summary of Physical Synthesis Optimizations
 ============================================
@@ -307,31 +303,31 @@ Summary of Physical Synthesis Optimizations
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
 
-Phase 2.2 Physical Synthesis After Floorplan | Checksum: 1a9f64846
+Phase 2.2 Physical Synthesis After Floorplan | Checksum: 26b820a7b
 
-Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4085.594 ; gain = 1377.059
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4086.816 ; gain = 1371.656
 
 Phase 2.3 Update Timing before SLR Path Opt
-Phase 2.3 Update Timing before SLR Path Opt | Checksum: 1a9f64846
+Phase 2.3 Update Timing before SLR Path Opt | Checksum: 26b820a7b
 
-Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4085.594 ; gain = 1377.059
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4086.816 ; gain = 1371.656
 
 Phase 2.4 Post-Processing in Floorplanning
-Phase 2.4 Post-Processing in Floorplanning | Checksum: 1a9f64846
+Phase 2.4 Post-Processing in Floorplanning | Checksum: 26b820a7b
 
-Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4085.594 ; gain = 1377.059
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:44 . Memory (MB): peak = 4086.816 ; gain = 1371.656
 
 Phase 2.5 Global Place Phase1
-Phase 2.5 Global Place Phase1 | Checksum: 247947aa1
+Phase 2.5 Global Place Phase1 | Checksum: 22362fd6a
 
-Time (s): cpu = 00:02:34 ; elapsed = 00:01:44 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:02:19 ; elapsed = 00:01:34 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 2.6 Global Place Phase2
 
 Phase 2.6.1 UpdateTiming Before Physical Synthesis
-Phase 2.6.1 UpdateTiming Before Physical Synthesis | Checksum: 25c9e2b70
+Phase 2.6.1 UpdateTiming Before Physical Synthesis | Checksum: 20851b0bb
 
-Time (s): cpu = 00:02:34 ; elapsed = 00:01:44 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:02:20 ; elapsed = 00:01:35 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 2.6.2 Physical Synthesis In Placer
 INFO: [Physopt 32-1035] Found 75 LUTNM shape to break, 10 LUT instances to create LUTNM shape
@@ -358,7 +354,7 @@ INFO: [Physopt 32-846] No candidate cells for URAM register optimization found i
 INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
 INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
 INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4602.758 ; gain = 0.000
 
 Summary of Physical Synthesis Optimizations
 ============================================
@@ -381,65 +377,65 @@ Summary of Physical Synthesis Optimizations
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-Phase 2.6.2 Physical Synthesis In Placer | Checksum: 1ed1aa7b7
+Phase 2.6.2 Physical Synthesis In Placer | Checksum: 2586d2cf2
 
-Time (s): cpu = 00:02:35 ; elapsed = 00:01:44 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 2.6 Global Place Phase2 | Checksum: 1ba078076
+Time (s): cpu = 00:02:20 ; elapsed = 00:01:35 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 2.6 Global Place Phase2 | Checksum: 2400ae65e
 
-Time (s): cpu = 00:03:36 ; elapsed = 00:02:20 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 2 Global Placement | Checksum: 1ba078076
+Time (s): cpu = 00:03:08 ; elapsed = 00:02:02 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 2 Global Placement | Checksum: 2400ae65e
 
-Time (s): cpu = 00:03:36 ; elapsed = 00:02:20 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:03:08 ; elapsed = 00:02:02 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 3 Detail Placement
 
 Phase 3.1 Commit Multi Column Macros
-Phase 3.1 Commit Multi Column Macros | Checksum: 1688a1415
+Phase 3.1 Commit Multi Column Macros | Checksum: 1e286b9fd
 
-Time (s): cpu = 00:04:06 ; elapsed = 00:02:37 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:03:34 ; elapsed = 00:02:17 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 3.2 Commit Most Macros & LUTRAMs
-Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 1a7a63ce0
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 16d805d84
 
-Time (s): cpu = 00:04:07 ; elapsed = 00:02:38 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:03:35 ; elapsed = 00:02:18 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 3.3 Small Shape DP
 
 Phase 3.3.1 Small Shape Clustering
-Phase 3.3.1 Small Shape Clustering | Checksum: 218859782
+Phase 3.3.1 Small Shape Clustering | Checksum: 2166b2135
 
-Time (s): cpu = 00:05:16 ; elapsed = 00:03:22 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:04:32 ; elapsed = 00:02:55 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 3.3.2 Slice Area Swap
 
 Phase 3.3.2.1 Slice Area Swap Initial
-Phase 3.3.2.1 Slice Area Swap Initial | Checksum: 22a6ce233
+Phase 3.3.2.1 Slice Area Swap Initial | Checksum: 12bad7679
 
-Time (s): cpu = 00:05:46 ; elapsed = 00:03:38 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 3.3.2 Slice Area Swap | Checksum: 18d039871
+Time (s): cpu = 00:04:58 ; elapsed = 00:03:10 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 3.3.2 Slice Area Swap | Checksum: 1462f7899
 
-Time (s): cpu = 00:05:47 ; elapsed = 00:03:39 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 3.3 Small Shape DP | Checksum: 1a1da93f0
+Time (s): cpu = 00:04:59 ; elapsed = 00:03:11 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 3.3 Small Shape DP | Checksum: 1ad8f3366
 
-Time (s): cpu = 00:06:46 ; elapsed = 00:04:12 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:05:48 ; elapsed = 00:03:39 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 3.4 Re-assign LUT pins
-Phase 3.4 Re-assign LUT pins | Checksum: 1ad4bf81d
+Phase 3.4 Re-assign LUT pins | Checksum: 14e034468
 
-Time (s): cpu = 00:06:46 ; elapsed = 00:04:12 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:05:48 ; elapsed = 00:03:39 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 3.5 Pipeline Register Optimization
-Phase 3.5 Pipeline Register Optimization | Checksum: 216b96911
+Phase 3.5 Pipeline Register Optimization | Checksum: 1e4b0b55c
 
-Time (s): cpu = 00:06:46 ; elapsed = 00:04:12 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:05:48 ; elapsed = 00:03:39 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 3.6 Fast Optimization
-Phase 3.6 Fast Optimization | Checksum: 1c8733155
+Phase 3.6 Fast Optimization | Checksum: 1f3d2f4e7
 
-Time (s): cpu = 00:06:59 ; elapsed = 00:04:26 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 3 Detail Placement | Checksum: 1c8733155
+Time (s): cpu = 00:06:01 ; elapsed = 00:03:52 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 3 Detail Placement | Checksum: 1f3d2f4e7
 
-Time (s): cpu = 00:06:59 ; elapsed = 00:04:26 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:06:01 ; elapsed = 00:03:52 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 4 Post Placement Optimization and Clean-Up
 
@@ -447,7 +443,7 @@ Phase 4.1 Post Commit Optimization
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 
 Phase 4.1.1 Post Placement Optimization
-Post Placement Optimization Initialization | Checksum: 1ac38f0ec
+Post Placement Optimization Initialization | Checksum: 190f37abd
 
 Phase 4.1.1.1 BUFG Insertion
 
@@ -455,46 +451,46 @@ Starting Physical Synthesis Task
 
 Phase 1 Physical Synthesis Initialization
 INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
-INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.299 | TNS=-14.782 |
-Phase 1 Physical Synthesis Initialization | Checksum: 1aee76fdd
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.458 | TNS=-29.817 |
+Phase 1 Physical Synthesis Initialization | Checksum: 134086855
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.114 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.172 . Memory (MB): peak = 4602.758 ; gain = 0.000
 INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
-Ending Physical Synthesis Task | Checksum: 1d8fa741e
+Ending Physical Synthesis Task | Checksum: 238940577
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.140 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Phase 4.1.1.1 BUFG Insertion | Checksum: 1ac38f0ec
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.218 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Phase 4.1.1.1 BUFG Insertion | Checksum: 190f37abd
 
-Time (s): cpu = 00:07:31 ; elapsed = 00:04:46 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:06:28 ; elapsed = 00:04:09 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 4.1.1.2 BUFG Replication
 INFO: [Place 46-63] BUFG replication identified 0 candidate nets: Replicated nets: 0, Replicated BUFGs: 0, Replicated BUFG Driver: 0, moved BUFGs: 0, Skipped due to Placement / Routing Conflict: 0, Skipped due to Timing: 0, Skipped due to constraints: 0
-Phase 4.1.1.2 BUFG Replication | Checksum: 1ac38f0ec
+Phase 4.1.1.2 BUFG Replication | Checksum: 190f37abd
 
-Time (s): cpu = 00:07:31 ; elapsed = 00:04:46 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:06:28 ; elapsed = 00:04:09 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 4.1.1.3 Post Placement Timing Optimization
-INFO: [Place 30-746] Post Placement Timing Summary WNS=0.146. For the most accurate timing information please run report_timing.
-Phase 4.1.1.3 Post Placement Timing Optimization | Checksum: 26e2dcc6c
+INFO: [Place 30-746] Post Placement Timing Summary WNS=0.169. For the most accurate timing information please run report_timing.
+Phase 4.1.1.3 Post Placement Timing Optimization | Checksum: 1f20b731e
 
-Time (s): cpu = 00:08:04 ; elapsed = 00:05:21 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:07:01 ; elapsed = 00:04:43 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 4.1.1.4 Replication
-INFO: [Place 46-19] Post Replication Timing Summary WNS=0.146. For the most accurate timing information please run report_timing.
-Phase 4.1.1.4 Replication | Checksum: 26e2dcc6c
+INFO: [Place 46-19] Post Replication Timing Summary WNS=0.169. For the most accurate timing information please run report_timing.
+Phase 4.1.1.4 Replication | Checksum: 1f20b731e
 
-Time (s): cpu = 00:08:04 ; elapsed = 00:05:21 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:07:01 ; elapsed = 00:04:43 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
-Time (s): cpu = 00:08:04 ; elapsed = 00:05:21 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 4.1 Post Commit Optimization | Checksum: 26e2dcc6c
+Time (s): cpu = 00:07:01 ; elapsed = 00:04:43 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 4.1 Post Commit Optimization | Checksum: 1f20b731e
 
-Time (s): cpu = 00:08:04 ; elapsed = 00:05:21 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Time (s): cpu = 00:07:01 ; elapsed = 00:04:43 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4602.758 ; gain = 0.000
 
 Phase 4.2 Post Placement Cleanup
-Phase 4.2 Post Placement Cleanup | Checksum: 2b04a982d
+Phase 4.2 Post Placement Cleanup | Checksum: 212751897
 
-Time (s): cpu = 00:09:00 ; elapsed = 00:06:07 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:07:55 ; elapsed = 00:05:28 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 4.3 Placer Reporting
 
@@ -555,44 +551,44 @@ SLR2:
 |       West|                1x1|                1x1|                1x1|
 |___________|___________________|___________________|___________________|
 
-Phase 4.3.1 Print Estimated Congestion | Checksum: 2b04a982d
+Phase 4.3.1 Print Estimated Congestion | Checksum: 212751897
 
-Time (s): cpu = 00:09:00 ; elapsed = 00:06:07 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 4.3 Placer Reporting | Checksum: 2b04a982d
+Time (s): cpu = 00:07:55 ; elapsed = 00:05:28 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 4.3 Placer Reporting | Checksum: 212751897
 
-Time (s): cpu = 00:09:00 ; elapsed = 00:06:07 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:07:55 ; elapsed = 00:05:28 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 
 Phase 4.4 Final Placement Cleanup
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4602.758 ; gain = 0.000
 
-Time (s): cpu = 00:09:00 ; elapsed = 00:06:07 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Phase 4 Post Placement Optimization and Clean-Up | Checksum: 253d52c4d
+Time (s): cpu = 00:07:55 ; elapsed = 00:05:28 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 1b5ffacb7
 
-Time (s): cpu = 00:09:00 ; elapsed = 00:06:07 . Memory (MB): peak = 4597.793 ; gain = 1889.258
-Ending Placer Task | Checksum: 1682f5183
+Time (s): cpu = 00:07:55 ; elapsed = 00:05:28 . Memory (MB): peak = 4602.758 ; gain = 1887.598
+Ending Placer Task | Checksum: 1a211a2e8
 
-Time (s): cpu = 00:09:00 ; elapsed = 00:06:07 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+Time (s): cpu = 00:07:55 ; elapsed = 00:05:28 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 81 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 place_design completed successfully
-place_design: Time (s): cpu = 00:09:05 ; elapsed = 00:06:11 . Memory (MB): peak = 4597.793 ; gain = 1889.258
+place_design: Time (s): cpu = 00:08:00 ; elapsed = 00:05:31 . Memory (MB): peak = 4602.758 ; gain = 1887.598
 INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
 Running report generation with 2 threads.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_top_utilization_placed.rpt -pb bcd_sqrt_top_utilization_placed.pb
 INFO: [Vivado 12-24828] Executing command : report_io -file bcd_sqrt_top_io_placed.rpt
-report_io: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.472 . Memory (MB): peak = 4597.793 ; gain = 0.000
+report_io: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.502 . Memory (MB): peak = 4602.758 ; gain = 0.000
 INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file bcd_sqrt_top_control_sets_placed.rpt
-report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 4597.793 ; gain = 0.000
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 4602.758 ; gain = 0.000
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.123 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.173 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4602.758 ; gain = 0.000
 Writing XDEF routing.
 Writing XDEF routing logical nets.
 Writing XDEF routing special nets.
-Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.054 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.216 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.051 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.266 . Memory (MB): peak = 4602.758 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top_placed.dcp' has been generated.
 Command: phys_opt_design
 Attempting to get a license for feature 'Implementation' and/or device 'xcvu9p'
@@ -601,24 +597,24 @@ INFO: [Common 17-1540] The version limit for your license is '2025.01' and has e
 
 Starting Initial Update Timing Task
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.675 . Memory (MB): peak = 4597.793 ; gain = 0.000
-INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 0.146 | TNS= 0.000 | 
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.646 . Memory (MB): peak = 4602.758 ; gain = 0.000
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 0.164 | TNS= 0.000 | 
 INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. All physical synthesis setup optimizations will be skipped.
 INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
 INFO: [Common 17-83] Releasing license: Implementation
 93 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 phys_opt_design completed successfully
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.089 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.121 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4602.758 ; gain = 0.000
 Writing XDEF routing.
 Writing XDEF routing logical nets.
 Writing XDEF routing special nets.
-Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.047 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.180 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.042 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.210 . Memory (MB): peak = 4602.758 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top_physopt.dcp' has been generated.
 Command: route_design
 Attempting to get a license for feature 'Implementation' and/or device 'xcvu9p'
@@ -630,36 +626,36 @@ Starting Routing Task
 INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 2 CPUs
 
 Phase 1 Build RT Design
-Checksum: PlaceDB: 905bf1cb ConstDB: 0 ShapeSum: 22787541 RouteDB: b55aea77
-Nodegraph reading from file.  Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 4597.793 ; gain = 0.000
-Post Restoration Checksum: NetGraph: 293799d6 | NumContArr: 3c5f41bb | Constraints: 4c371ff9 | Timing: c2a8fa9d
-Phase 1 Build RT Design | Checksum: 17476f627
+Checksum: PlaceDB: ebf16978 ConstDB: 0 ShapeSum: 22787541 RouteDB: 93a7c42f
+Nodegraph reading from file.  Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 4602.758 ; gain = 0.000
+Post Restoration Checksum: NetGraph: 92ad7633 | NumContArr: fd06ab90 | Constraints: 9042851f | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 2e29fa17f
 
-Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 4602.758 ; gain = 0.000
 
 Phase 2 Router Initialization
 
 Phase 2.1 Fix Topology Constraints
-Phase 2.1 Fix Topology Constraints | Checksum: 17476f627
+Phase 2.1 Fix Topology Constraints | Checksum: 2e29fa17f
 
-Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 4602.758 ; gain = 0.000
 
 Phase 2.2 Pre Route Cleanup
-Phase 2.2 Pre Route Cleanup | Checksum: 17476f627
+Phase 2.2 Pre Route Cleanup | Checksum: 2e29fa17f
 
-Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 4597.793 ; gain = 0.000
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 4602.758 ; gain = 0.000
 
 Phase 2.3 Global Clock Net Routing
  Number of Nodes with overlaps = 0
-Phase 2.3 Global Clock Net Routing | Checksum: 1a4de6d93
+Phase 2.3 Global Clock Net Routing | Checksum: 2b78956da
 
-Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 4969.770 ; gain = 371.977
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:17 . Memory (MB): peak = 4988.938 ; gain = 386.180
 
 Phase 2.4 Update Timing
-Phase 2.4 Update Timing | Checksum: e66cf053
+Phase 2.4 Update Timing | Checksum: 273809a49
 
-Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 4969.770 ; gain = 371.977
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.536  | TNS=0.000  | WHS=0.038  | THS=0.000  |
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:17 . Memory (MB): peak = 4988.938 ; gain = 386.180
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.596  | TNS=0.000  | WHS=0.038  | THS=0.000  |
 
 
 Router Utilization Summary
@@ -668,193 +664,181 @@ Router Utilization Summary
   Routable Net Status*
   *Does not include unroutable nets such as driverless and loadless.
   Run report_route_status for detailed report.
-  Number of Failed Nets               = 1134
+  Number of Failed Nets               = 1128
     (Failed Nets is the sum of unrouted and partially routed nets)
-  Number of Unrouted Nets             = 212
-  Number of Partially Routed Nets     = 922
+  Number of Unrouted Nets             = 220
+  Number of Partially Routed Nets     = 908
   Number of Node Overlaps             = 0
 
-Phase 2 Router Initialization | Checksum: 12fd2627d
+Phase 2 Router Initialization | Checksum: 2a83e0e73
 
-Time (s): cpu = 00:00:33 ; elapsed = 00:00:27 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:27 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 3 Global Routing
-Phase 3 Global Routing | Checksum: 12fd2627d
+Phase 3 Global Routing | Checksum: 2a83e0e73
 
-Time (s): cpu = 00:00:33 ; elapsed = 00:00:27 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:28 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 4 Initial Routing
 
 Phase 4.1 Initial Net Routing Pass
-Phase 4.1 Initial Net Routing Pass | Checksum: 24da3b0b7
+Phase 4.1 Initial Net Routing Pass | Checksum: 1518c62ee
 
-Time (s): cpu = 00:00:43 ; elapsed = 00:00:33 . Memory (MB): peak = 5011.621 ; gain = 413.828
-Phase 4 Initial Routing | Checksum: 30983146b
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:41 . Memory (MB): peak = 5028.625 ; gain = 425.867
+Phase 4 Initial Routing | Checksum: 214678a52
 
-Time (s): cpu = 00:00:44 ; elapsed = 00:00:33 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:00:53 ; elapsed = 00:00:41 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 5 Rip-up And Reroute
 
 Phase 5.1 Global Iteration 0
- Number of Nodes with overlaps = 583
- Number of Nodes with overlaps = 123
- Number of Nodes with overlaps = 50
- Number of Nodes with overlaps = 18
- Number of Nodes with overlaps = 5
- Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.151 | TNS=-96.217| WHS=0.059  | THS=0.000  |
-
-Phase 5.1 Global Iteration 0 | Checksum: 2a3054b45
-
-Time (s): cpu = 00:00:51 ; elapsed = 00:00:39 . Memory (MB): peak = 5011.621 ; gain = 413.828
-
-Phase 5.2 Global Iteration 1
- Number of Nodes with overlaps = 405
- Number of Nodes with overlaps = 84
- Number of Nodes with overlaps = 26
- Number of Nodes with overlaps = 11
- Number of Nodes with overlaps = 11
- Number of Nodes with overlaps = 5
- Number of Nodes with overlaps = 5
- Number of Nodes with overlaps = 1
- Number of Nodes with overlaps = 1
- Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.490 | TNS=-34.311| WHS=N/A    | THS=N/A    |
-
-Phase 5.2 Global Iteration 1 | Checksum: 2ce913ca7
-
-Time (s): cpu = 00:00:58 ; elapsed = 00:00:44 . Memory (MB): peak = 5011.621 ; gain = 413.828
-
-Phase 5.3 Global Iteration 2
- Number of Nodes with overlaps = 326
- Number of Nodes with overlaps = 40
- Number of Nodes with overlaps = 19
- Number of Nodes with overlaps = 7
- Number of Nodes with overlaps = 5
- Number of Nodes with overlaps = 2
- Number of Nodes with overlaps = 1
- Number of Nodes with overlaps = 2
- Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.295 | TNS=-18.675| WHS=N/A    | THS=N/A    |
-
-Phase 5.3 Global Iteration 2 | Checksum: 1b4c5bdb5
-
-Time (s): cpu = 00:01:03 ; elapsed = 00:00:48 . Memory (MB): peak = 5011.621 ; gain = 413.828
-
-Phase 5.4 Global Iteration 3
- Number of Nodes with overlaps = 420
- Number of Nodes with overlaps = 55
- Number of Nodes with overlaps = 26
- Number of Nodes with overlaps = 12
- Number of Nodes with overlaps = 5
- Number of Nodes with overlaps = 2
- Number of Nodes with overlaps = 1
- Number of Nodes with overlaps = 1
- Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.268 | TNS=-13.027| WHS=N/A    | THS=N/A    |
-
-Phase 5.4 Global Iteration 3 | Checksum: 288f840f0
-
-Time (s): cpu = 00:01:09 ; elapsed = 00:00:53 . Memory (MB): peak = 5011.621 ; gain = 413.828
-
-Phase 5.5 Global Iteration 4
- Number of Nodes with overlaps = 327
- Number of Nodes with overlaps = 46
- Number of Nodes with overlaps = 17
- Number of Nodes with overlaps = 7
- Number of Nodes with overlaps = 6
+ Number of Nodes with overlaps = 647
+ Number of Nodes with overlaps = 142
+ Number of Nodes with overlaps = 36
+ Number of Nodes with overlaps = 15
  Number of Nodes with overlaps = 3
  Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
  Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.216 | TNS=-12.035| WHS=N/A    | THS=N/A    |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.050 | TNS=-87.654| WHS=0.062  | THS=0.000  |
 
-Phase 5.5 Global Iteration 4 | Checksum: b5759482
+Phase 5.1 Global Iteration 0 | Checksum: 163a5ba8a
 
-Time (s): cpu = 00:01:17 ; elapsed = 00:00:59 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:07 ; elapsed = 00:00:52 . Memory (MB): peak = 5028.625 ; gain = 425.867
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 509
+ Number of Nodes with overlaps = 90
+ Number of Nodes with overlaps = 30
+ Number of Nodes with overlaps = 23
+ Number of Nodes with overlaps = 10
+ Number of Nodes with overlaps = 6
+ Number of Nodes with overlaps = 5
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.680 | TNS=-50.300| WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 1f795cbb2
+
+Time (s): cpu = 00:01:17 ; elapsed = 00:01:01 . Memory (MB): peak = 5028.625 ; gain = 425.867
+
+Phase 5.3 Global Iteration 2
+ Number of Nodes with overlaps = 324
+ Number of Nodes with overlaps = 64
+ Number of Nodes with overlaps = 33
+ Number of Nodes with overlaps = 14
+ Number of Nodes with overlaps = 17
+ Number of Nodes with overlaps = 8
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.538 | TNS=-29.214| WHS=N/A    | THS=N/A    |
+
+Phase 5.3 Global Iteration 2 | Checksum: 26f299f45
+
+Time (s): cpu = 00:01:21 ; elapsed = 00:01:04 . Memory (MB): peak = 5028.625 ; gain = 425.867
+
+Phase 5.4 Global Iteration 3
+ Number of Nodes with overlaps = 309
+ Number of Nodes with overlaps = 59
+ Number of Nodes with overlaps = 13
+ Number of Nodes with overlaps = 10
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.406 | TNS=-12.169| WHS=N/A    | THS=N/A    |
+
+Phase 5.4 Global Iteration 3 | Checksum: 2d6bd9718
+
+Time (s): cpu = 00:01:24 ; elapsed = 00:01:07 . Memory (MB): peak = 5028.625 ; gain = 425.867
+
+Phase 5.5 Global Iteration 4
+ Number of Nodes with overlaps = 461
+ Number of Nodes with overlaps = 70
+ Number of Nodes with overlaps = 19
+ Number of Nodes with overlaps = 9
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.211 | TNS=-8.047 | WHS=N/A    | THS=N/A    |
+
+Phase 5.5 Global Iteration 4 | Checksum: 1c2b3c4d5
+
+Time (s): cpu = 00:01:27 ; elapsed = 00:01:09 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 5.6 Global Iteration 5
- Number of Nodes with overlaps = 308
- Number of Nodes with overlaps = 40
- Number of Nodes with overlaps = 18
- Number of Nodes with overlaps = 10
- Number of Nodes with overlaps = 4
- Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 396
+ Number of Nodes with overlaps = 60
+ Number of Nodes with overlaps = 33
+ Number of Nodes with overlaps = 13
+ Number of Nodes with overlaps = 11
+ Number of Nodes with overlaps = 3
  Number of Nodes with overlaps = 1
  Number of Nodes with overlaps = 1
  Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.180 | TNS=-8.993 | WHS=N/A    | THS=N/A    |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.036 | TNS=-0.099 | WHS=N/A    | THS=N/A    |
 
-Phase 5.6 Global Iteration 5 | Checksum: f27cab53
+Phase 5.6 Global Iteration 5 | Checksum: 1ccd86faa
 
-Time (s): cpu = 00:01:21 ; elapsed = 00:01:02 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:31 ; elapsed = 00:01:12 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 5.7 Global Iteration 6
- Number of Nodes with overlaps = 284
- Number of Nodes with overlaps = 39
- Number of Nodes with overlaps = 10
- Number of Nodes with overlaps = 1
- Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.123 | TNS=-1.823 | WHS=N/A    | THS=N/A    |
-
-Phase 5.7 Global Iteration 6 | Checksum: 12427d1ca
-
-Time (s): cpu = 00:01:25 ; elapsed = 00:01:05 . Memory (MB): peak = 5011.621 ; gain = 413.828
-
-Phase 5.8 Global Iteration 7
- Number of Nodes with overlaps = 312
+ Number of Nodes with overlaps = 240
  Number of Nodes with overlaps = 21
- Number of Nodes with overlaps = 7
+ Number of Nodes with overlaps = 8
  Number of Nodes with overlaps = 4
- Number of Nodes with overlaps = 2
- Number of Nodes with overlaps = 2
  Number of Nodes with overlaps = 1
  Number of Nodes with overlaps = 0
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.125 | TNS=-3.383 | WHS=N/A    | THS=N/A    |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.061 | TNS=-0.303 | WHS=N/A    | THS=N/A    |
 
-Phase 5.8 Global Iteration 7 | Checksum: 2696f633b
+Phase 5.7 Global Iteration 6 | Checksum: 20f486176
 
-Time (s): cpu = 00:01:28 ; elapsed = 00:01:08 . Memory (MB): peak = 5011.621 ; gain = 413.828
-Phase 5 Rip-up And Reroute | Checksum: 2696f633b
+Time (s): cpu = 00:01:34 ; elapsed = 00:01:14 . Memory (MB): peak = 5028.625 ; gain = 425.867
+Phase 5 Rip-up And Reroute | Checksum: 20f486176
 
-Time (s): cpu = 00:01:28 ; elapsed = 00:01:08 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:34 ; elapsed = 00:01:14 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 6 Delay and Skew Optimization
 
 Phase 6.1 Delay CleanUp
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.123 | TNS=-1.823 | WHS=0.059  | THS=0.000  |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.036 | TNS=-0.099 | WHS=0.062  | THS=0.000  |
 
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.123 | TNS=-1.823 | WHS=0.059  | THS=0.000  |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.036 | TNS=-0.099 | WHS=0.062  | THS=0.000  |
 
  Number of Nodes with overlaps = 0
-Phase 6.1 Delay CleanUp | Checksum: 1bc009cf1
+Phase 6.1 Delay CleanUp | Checksum: 29809332a
 
-Time (s): cpu = 00:01:29 ; elapsed = 00:01:09 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:34 ; elapsed = 00:01:15 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 6.2 Clock Skew Optimization
-Phase 6.2 Clock Skew Optimization | Checksum: 1bc009cf1
+Phase 6.2 Clock Skew Optimization | Checksum: 29809332a
 
-Time (s): cpu = 00:01:29 ; elapsed = 00:01:09 . Memory (MB): peak = 5011.621 ; gain = 413.828
-Phase 6 Delay and Skew Optimization | Checksum: 1bc009cf1
+Time (s): cpu = 00:01:34 ; elapsed = 00:01:15 . Memory (MB): peak = 5028.625 ; gain = 425.867
+Phase 6 Delay and Skew Optimization | Checksum: 29809332a
 
-Time (s): cpu = 00:01:29 ; elapsed = 00:01:09 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:34 ; elapsed = 00:01:15 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 7 Post Hold Fix
 
 Phase 7.1 Hold Fix Iter
-INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.120 | TNS=-1.017 | WHS=0.059  | THS=0.000  |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.025 | TNS=-0.042 | WHS=0.062  | THS=0.000  |
 
-Phase 7.1 Hold Fix Iter | Checksum: 264d8a933
+Phase 7.1 Hold Fix Iter | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:29 ; elapsed = 00:01:09 . Memory (MB): peak = 5011.621 ; gain = 413.828
-Phase 7 Post Hold Fix | Checksum: 264d8a933
+Time (s): cpu = 00:01:34 ; elapsed = 00:01:15 . Memory (MB): peak = 5028.625 ; gain = 425.867
+Phase 7 Post Hold Fix | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:29 ; elapsed = 00:01:09 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:34 ; elapsed = 00:01:15 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 8 Route finalize
 
 Router Utilization Summary
-  Global Vertical Routing Utilization    = 0.0341302 %
-  Global Horizontal Routing Utilization  = 0.0152624 %
+  Global Vertical Routing Utilization    = 0.0325717 %
+  Global Horizontal Routing Utilization  = 0.0157849 %
   Routable Net Status*
   *Does not include unroutable nets such as driverless and loadless.
   Run report_route_status for detailed report.
@@ -868,10 +852,10 @@ Router Utilization Summary
 --GLOBAL Congestion:
 Utilization threshold used for congestion level computation: 0.85
 Congestion Report
-North Dir 1x1 Area, Max Cong = 68.0751%, No Congested Regions.
-South Dir 1x1 Area, Max Cong = 54.0284%, No Congested Regions.
-East Dir 1x1 Area, Max Cong = 29.8077%, No Congested Regions.
-West Dir 1x1 Area, Max Cong = 29.8077%, No Congested Regions.
+North Dir 1x1 Area, Max Cong = 49.2958%, No Congested Regions.
+South Dir 1x1 Area, Max Cong = 50.7109%, No Congested Regions.
+East Dir 1x1 Area, Max Cong = 28.8462%, No Congested Regions.
+West Dir 1x1 Area, Max Cong = 31.7308%, No Congested Regions.
 
 ------------------------------
 Reporting congestion hotspots
@@ -893,83 +877,59 @@ Direction: West
 Congested clusters found at Level 0
 Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
 
-Phase 8 Route finalize | Checksum: 264d8a933
+Phase 8 Route finalize | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:32 ; elapsed = 00:01:11 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:36 ; elapsed = 00:01:15 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 9 Verifying routed nets
 
  Verification completed successfully
-Phase 9 Verifying routed nets | Checksum: 264d8a933
+Phase 9 Verifying routed nets | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:32 ; elapsed = 00:01:11 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:36 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 10 Depositing Routes
-Phase 10 Depositing Routes | Checksum: 264d8a933
+Phase 10 Depositing Routes | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:32 ; elapsed = 00:01:11 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:36 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 11 Resolve XTalk
-Phase 11 Resolve XTalk | Checksum: 264d8a933
+Phase 11 Resolve XTalk | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:32 ; elapsed = 00:01:11 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:36 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 12 Post Process Routing
-Phase 12 Post Process Routing | Checksum: 264d8a933
+Phase 12 Post Process Routing | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:32 ; elapsed = 00:01:11 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:36 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Phase 13 Post Router Timing
-INFO: [Route 35-57] Estimated Timing Summary | WNS=-0.120 | TNS=-1.017 | WHS=0.059  | THS=0.000  |
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-0.025 | TNS=-0.042 | WHS=0.062  | THS=0.000  |
 
 WARNING: [Route 35-328] Router estimated timing not met.
 Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
-Phase 13 Post Router Timing | Checksum: 264d8a933
+Phase 13 Post Router Timing | Checksum: 2aaee322a
 
-Time (s): cpu = 00:01:32 ; elapsed = 00:01:11 . Memory (MB): peak = 5011.621 ; gain = 413.828
-Skip laguna hold fix in PhysOpt in Router as non-negative WHS value: 5.90491e-11 .
+Time (s): cpu = 00:01:36 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
+Skip laguna hold fix in PhysOpt in Router as non-negative WHS value: 6.27322e-11 .
 Time taken to check if laguna hold fix is required (in secs): 0
+Skip PhysOpt in Router because non-negative WNS value: 7.506e-12 .
+Total Elapsed time in route_design: 76.061 secs
 
-Phase 14 Physical Synthesis in Router
+Phase 14 Post-Route Event Processing
+Phase 14 Post-Route Event Processing | Checksum: fb53027b
 
-Phase 14.1 Physical Synthesis Initialization
-INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.099 | TNS=-0.474 | WHS=0.059 | THS=0.000 |
-Phase 14.1 Physical Synthesis Initialization | Checksum: 264d8a933
-
-Time (s): cpu = 00:02:10 ; elapsed = 00:01:51 . Memory (MB): peak = 5011.621 ; gain = 413.828
-
-Phase 14.2 Critical Path Optimization
-INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.099 | TNS=-0.474 | WHS=0.059 | THS=0.000 |
-INFO: [Physopt 32-952] Improved path group WNS = -0.076. Path group: clk. Processed net: rem_out_OBUF[25].
-INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk. Processed net: rem_out_OBUF[26].
-INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk. Processed net: root_out_OBUF[21].
-INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk. Processed net: u_div/u_sel/reg_w[26]_i_5_n_0.
-INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.076 | TNS=-0.583 | WHS=0.059 | THS=0.000 |
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5011.621 ; gain = 0.000
-Phase 14.2 Critical Path Optimization | Checksum: 204139f1b
-
-Time (s): cpu = 00:02:12 ; elapsed = 00:01:52 . Memory (MB): peak = 5011.621 ; gain = 413.828
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5011.621 ; gain = 0.000
-INFO: [Physopt 32-669] Post Physical Optimization Timing Summary | WNS=-0.076 | TNS=-0.583 | WHS=0.059 | THS=0.000 |
-Phase 14 Physical Synthesis in Router | Checksum: 204139f1b
-
-Time (s): cpu = 00:02:12 ; elapsed = 00:01:53 . Memory (MB): peak = 5011.621 ; gain = 413.828
-Total Elapsed time in route_design: 112.621 secs
-
-Phase 15 Post-Route Event Processing
-Phase 15 Post-Route Event Processing | Checksum: 1313ece75
-
-Time (s): cpu = 00:02:12 ; elapsed = 00:01:53 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:37 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
 INFO: [Route 35-16] Router Completed Successfully
-Ending Routing Task | Checksum: 1313ece75
+Ending Routing Task | Checksum: fb53027b
 
-Time (s): cpu = 00:02:12 ; elapsed = 00:01:53 . Memory (MB): peak = 5011.621 ; gain = 413.828
+Time (s): cpu = 00:01:37 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
 
 Routing Is Done.
 INFO: [Common 17-83] Releasing license: Implementation
-121 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+112 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
 route_design completed successfully
-route_design: Time (s): cpu = 00:02:13 ; elapsed = 00:01:53 . Memory (MB): peak = 5011.621 ; gain = 413.828
+route_design: Time (s): cpu = 00:01:38 ; elapsed = 00:01:16 . Memory (MB): peak = 5028.625 ; gain = 425.867
 INFO: [Vivado 12-24828] Executing command : report_drc -file bcd_sqrt_top_drc_routed.rpt -pb bcd_sqrt_top_drc_routed.pb -rpx bcd_sqrt_top_drc_routed.rpx
 Command: report_drc -file bcd_sqrt_top_drc_routed.rpt -pb bcd_sqrt_top_drc_routed.pb -rpx bcd_sqrt_top_drc_routed.rpx
 INFO: [IP_Flow 19-1839] IP Catalog is up to date.
@@ -982,40 +942,38 @@ INFO: [Timing 38-35] Done setting XDC timing constraints.
 INFO: [DRC 23-133] Running Methodology with 2 threads
 INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top_methodology_drc_routed.rpt.
 report_methodology completed successfully
-report_drc: Time (s): cpu = 00:00:07 ; elapsed = 00:00:05 . Memory (MB): peak = 5011.621 ; gain = 0.000
 INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -report_unconstrained -file bcd_sqrt_top_timing_summary_routed.rpt -pb bcd_sqrt_top_timing_summary_routed.pb -rpx bcd_sqrt_top_timing_summary_routed.rpx -warn_on_violation 
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2L, Temperature grade: E, Delay Type: min_max.
 INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
-CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
 INFO: [Vivado 12-24838] Running report commands "report_incremental_reuse, report_route_status" in parallel.
 Running report generation with 2 threads.
-INFO: [Vivado 12-24828] Executing command : report_route_status -file bcd_sqrt_top_route_status.rpt -pb bcd_sqrt_top_route_status.pb
 INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file bcd_sqrt_top_incremental_reuse_routed.rpt
 INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [Vivado 12-24828] Executing command : report_route_status -file bcd_sqrt_top_route_status.rpt -pb bcd_sqrt_top_route_status.pb
 INFO: [Vivado 12-24828] Executing command : report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 Command: report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 Running Vector-less Activity Propagation...
 
 Finished Running Vector-less Activity Propagation
-138 Infos, 2 Warnings, 1 Critical Warnings and 0 Errors encountered.
+129 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
 report_power completed successfully
 INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file bcd_sqrt_top_clock_utilization_routed.rpt
-report_clock_utilization: Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 5011.621 ; gain = 0.000
+report_clock_utilization: Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 5028.625 ; gain = 0.000
 INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file bcd_sqrt_top_bus_skew_routed.rpt -pb bcd_sqrt_top_bus_skew_routed.pb -rpx bcd_sqrt_top_bus_skew_routed.rpx
 INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2L, Temperature grade: E, Delay Type: min_max.
 INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
-generate_parallel_reports: Time (s): cpu = 00:00:37 ; elapsed = 00:00:31 . Memory (MB): peak = 5011.621 ; gain = 0.000
+generate_parallel_reports: Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 5028.625 ; gain = 0.000
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 5011.621 ; gain = 0.000
-Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.091 . Memory (MB): peak = 5011.621 ; gain = 0.000
-Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5011.621 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 5028.625 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.058 . Memory (MB): peak = 5028.625 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5028.625 ; gain = 0.000
 Writing XDEF routing.
 Writing XDEF routing logical nets.
 Writing XDEF routing special nets.
-Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.064 . Memory (MB): peak = 5011.621 ; gain = 0.000
-Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 5011.621 ; gain = 0.000
-Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 5011.621 ; gain = 0.000
-Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.187 . Memory (MB): peak = 5011.621 ; gain = 0.000
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 5028.625 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 5028.625 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 5028.625 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.119 . Memory (MB): peak = 5028.625 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top_routed.dcp' has been generated.
-INFO: [Common 17-206] Exiting Vivado at Wed Sep  2 20:36:06 2026...
+INFO: [Common 17-206] Exiting Vivado at Wed Sep  2 21:41:49 2026...

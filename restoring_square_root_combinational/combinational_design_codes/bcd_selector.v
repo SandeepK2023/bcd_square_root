@@ -5,14 +5,9 @@ module bcd_selector (
     output wire [3:0] q
 );
 
-    assign q = l[1] ? 4'd0 :
-               l[2] ? 4'd1 :
-               l[3] ? 4'd2 :
-               l[4] ? 4'd3 :
-               l[5] ? 4'd4 :
-               l[6] ? 4'd5 :
-               l[7] ? 4'd6 :
-               l[8] ? 4'd7 :
-               l[9] ? 4'd8 : 4'd9;
+    assign q[3] = ~l[8];
+    assign q[2] = ~l[4] & l[8];
+    assign q[1] = (~l[2] & l[4]) | (~l[6] & l[8]);
+    assign q[0] = (~l[1] & l[2]) | (~l[3] & l[4]) | (~l[5] & l[6]) | (~l[7] & l[8]) | ~l[9];
 
 endmodule

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date             : Wed Sep  2 20:35:48 2026
+| Date             : Wed Sep  2 21:41:35 2026
 | Host             : KS running 64-bit major release  (build 9200)
 | Command          : report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 | Design           : bcd_sqrt_top
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.565        |
+| Total On-Chip Power (W)  | 2.566        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.094        |
+| Dynamic (W)              | 0.095        |
 | Device Static (W)        | 2.471        |
 | Effective TJA (C/W)      | 0.5          |
 | Max Ambient (C)          | 98.6         |
@@ -54,15 +54,15 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.002 |        3 |       --- |             --- |
 | CLB Logic      |     0.015 |     1320 |       --- |             --- |
-|   LUT as Logic |     0.014 |     1093 |   1182240 |            0.09 |
+|   LUT as Logic |     0.015 |     1090 |   1182240 |            0.09 |
 |   CARRY8       |    <0.001 |       24 |    147780 |            0.02 |
 |   Register     |    <0.001 |      108 |   2364480 |           <0.01 |
 |   Others       |     0.000 |        4 |       --- |             --- |
 |   F7/F8 Muxes  |     0.000 |        8 |   1182240 |           <0.01 |
-| Signals        |     0.017 |     1132 |       --- |             --- |
+| Signals        |     0.018 |     1126 |       --- |             --- |
 | I/O            |     0.061 |       81 |       832 |            9.74 |
 | Static Power   |     2.471 |          |           |                 |
-| Total          |     2.565 |          |           |                 |
+| Total          |     2.566 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -72,7 +72,7 @@ Table of Contents
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source     | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint     |       0.850 |     0.848 |       0.039 |      0.809 |       NA    | Unspecified | NA         |
+| Vccint     |       0.850 |     0.849 |       0.040 |      0.809 |       NA    | Unspecified | NA         |
 | Vccint_io  |       0.850 |     0.265 |       0.002 |      0.262 |       NA    | Unspecified | NA         |
 | Vccbram    |       0.850 |     0.015 |       0.000 |      0.015 |       NA    | Unspecified | NA         |
 | Vccaux     |       1.800 |     0.651 |       0.000 |      0.651 |       NA    | Unspecified | NA         |
@@ -144,9 +144,9 @@ Table of Contents
 +--------------+-----------+
 | Name         | Power (W) |
 +--------------+-----------+
-| bcd_sqrt_top |     0.094 |
-|   u_div      |     0.028 |
-|     u_sel    |     0.028 |
+| bcd_sqrt_top |     0.095 |
+|   u_div      |     0.029 |
+|     u_sel    |     0.029 |
 +--------------+-----------+
 
 
