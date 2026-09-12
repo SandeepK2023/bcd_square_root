@@ -25,16 +25,20 @@ module bcd_sqrt_top #(
 
     wire [4*(P+2)-1:0] reg_w_x10 = {reg_w, 4'd0};
 
-    wire [4*P-1:0]     sum_2y;
-    wire               cout_2y;
-    bcd_adder_n #(.P(P), .DIGITS(P)) u_x2_adder (
-        .a    (reg_y),
-        .b    (reg_y),
-        .cin  (1'b0),
-        .sum  (sum_2y),
-        .cout (cout_2y)
-    );
-    wire [4*(P+1)-1:0] reg_y_x2 = {3'b000, cout_2y, sum_2y};
+    wire [P:0] carry_2y;
+    assign carry_2y[0] = 1'b0;
+
+    wire [4*(P+1)-1:0] reg_y_x2;
+
+    genvar i_2y;
+    generate
+        for (i_2y = 0; i_2y < P; i_2y = i_2y + 1) begin : gen_double_digits
+            assign carry_2y[i_2y+1] = (reg_y[4*i_2y +: 4] >= 4'd5);
+            wire [4:0] doubled_val = (reg_y[4*i_2y +: 4] << 1) + carry_2y[i_2y];
+            assign reg_y_x2[4*i_2y +: 4] = (doubled_val >= 5'd10) ? (doubled_val - 5'd10) : doubled_val[3:0];
+        end
+    endgenerate
+    assign reg_y_x2[4*(P+1)-1 : 4*P] = {3'b000, carry_2y[P]};
 
     wire [3:0] lut_root_digit;
     bcd_lut_root u_lut_root (
@@ -44,7 +48,6 @@ module bcd_sqrt_top #(
 
     wire sc_flag;
     bcd_special_case_sc u_sc (
-        .step   (step),
         .w0     (reg_w[4*(P+1)-1 : 4*P]),
         .w1     (reg_w[4*P-1 : 4*(P-1)]),
         .w2     (reg_w[4*(P-1)-1 : 4*(P-2)]),
@@ -67,39 +70,19 @@ module bcd_sqrt_top #(
     wire [3:0] y_cand_left  = is_step1 ? lut_root_digit : (sc_flag ? 4'd7 : div_q);
     wire [3:0] y_cand_right = div_q - 4'd1;
 
-    wire [4*(P+1)-1:0] shift_left;
-    wire [4*(P+1)-1:0] shift_right;
-
-    bcd_shift_digit #(.P(P)) u_shift_left (
-        .digit       (y_cand_left),
-        .step_i      (step),
-        .shifted_out (shift_left)
-    );
-
-    bcd_shift_digit #(.P(P)) u_shift_right (
-        .digit       (y_cand_right),
-        .step_i      (step),
-        .shifted_out (shift_right)
-    );
-
-    wire [4*(P+1)-1:0] add_left;
-    wire [4*(P+1)-1:0] add_right;
-
-    bcd_adder_n #(.P(P), .DIGITS(P+1)) u_add_left (
-        .a    (reg_y_x2),
-        .b    (shift_left),
-        .cin  (1'b0),
-        .sum  (add_left),
-        .cout ()
-    );
-
-    bcd_adder_n #(.P(P), .DIGITS(P+1)) u_add_right (
-        .a    (reg_y_x2),
-        .b    (shift_right),
-        .cin  (1'b0),
-        .sum  (add_right),
-        .cout ()
-    );
+    reg [4*(P+1)-1:0] add_left;
+    reg [4*(P+1)-1:0] add_right;
+    integer idx;
+    always @(*) begin
+        add_left  = reg_y_x2;
+        add_right = reg_y_x2;
+        for (idx = 0; idx < P; idx = idx + 1) begin
+            if (step == (P - idx)) begin
+                add_left[4*idx +: 4]  = y_cand_left;
+                add_right[4*idx +: 4] = y_cand_right;
+            end
+        end
+    end
 
     wire [4*(P+2)-1:0] mult_left;
     wire [4*(P+2)-1:0] mult_right;
@@ -144,57 +127,47 @@ module bcd_sqrt_top #(
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            state <= S_IDLE;
-            step  <= 6'd0;
-            ready <= 1'b1;
-            done  <= 1'b0;
-            reg_w <= {4*(P+1){1'b0}};
-            reg_y <= {4*P{1'b0}};
+            state   <= S_IDLE;
+            step    <= 6'd0;
+            reg_w   <= {(4*(P+1)){1'b0}};
+            reg_y   <= {(4*P){1'b0}};
+            ready   <= 1'b1;
+            done    <= 1'b0;
         end else begin
             case (state)
                 S_IDLE: begin
-                    done  <= 1'b0;
-                    ready <= 1'b1;
+                    done <= 1'b0;
                     if (start) begin
-                        reg_w <= {4'd0, radicand_in};
-                        reg_y <= {4*P{1'b0}};
-                        step  <= 6'd1;
                         ready <= 1'b0;
                         state <= S_CALC;
+                        step  <= 6'd1;
+                        reg_w <= {4'd0, radicand_in};
+                        reg_y <= {(4*P){1'b0}};
+                    end else begin
+                        ready <= 1'b1;
                     end
                 end
 
                 S_CALC: begin
-                    done  <= 1'b0;
-                    ready <= 1'b0;
                     reg_w <= next_w;
-
                     for (k = 0; k < P; k = k + 1) begin
                         if (step == (P - k)) begin
                             reg_y[4*k +: 4] <= selected_digit;
                         end
                     end
 
-                    if (step == P[5:0]) begin
+                    if (step == P) begin
                         state <= S_DONE;
                         done  <= 1'b1;
+                        ready <= 1'b1;
                     end else begin
-                        step  <= step + 6'd1;
+                        step <= step + 6'd1;
                     end
                 end
 
                 S_DONE: begin
                     done  <= 1'b0;
-                    ready <= 1'b1;
-                    if (start) begin
-                        reg_w <= {4'd0, radicand_in};
-                        reg_y <= {4*P{1'b0}};
-                        step  <= 6'd1;
-                        ready <= 1'b0;
-                        state <= S_CALC;
-                    end else begin
-                        state <= S_IDLE;
-                    end
+                    state <= S_IDLE;
                 end
 
                 default: state <= S_IDLE;

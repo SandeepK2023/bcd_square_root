@@ -56,8 +56,9 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param chipscope.maxJobs 5
 OPTRACE "Creating in-memory project" START { }
-create_project -in_memory -part xcvu9p-flga2104-2L-e
+create_project -in_memory -part xcvu9p-flga2104-3-e
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
@@ -66,7 +67,6 @@ set_property webtalk.parent_dir {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/b
 set_property parent.project_path {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.xpr} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property board_part xilinx.com:vcu118:part0:2.4 [current_project]
 set_property ip_output_repo {c:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.cache/ip} [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
@@ -102,7 +102,7 @@ read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th y
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }
-synth_design -top bcd_sqrt_top -part xcvu9p-flga2104-2L-e
+synth_design -top bcd_sqrt_top -part xcvu9p-flga2104-3-e
 OPTRACE "synth_design" END { }
 if { [get_msg_config -count -severity {CRITICAL WARNING}] > 0 } {
  send_msg_id runtcl-6 info "Synthesis results are not added to the cache due to CRITICAL_WARNING"

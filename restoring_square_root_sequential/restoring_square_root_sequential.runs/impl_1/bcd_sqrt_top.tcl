@@ -107,8 +107,7 @@ set rc [catch {
   set_param chipscope.maxJobs 5
   set_param runs.launchOptions { -jobs 21  }
 OPTRACE "create in-memory project" START { }
-  create_project -in_memory -part xcvu9p-flga2104-2L-e
-  set_property board_part xilinx.com:vcu118:part0:2.4 [current_project]
+  create_project -in_memory -part xcvu9p-flga2104-3-e
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
@@ -127,7 +126,7 @@ OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }
 OPTRACE "add files" END { }
 OPTRACE "link_design" START { }
-  link_design -top bcd_sqrt_top -part xcvu9p-flga2104-2L-e 
+  link_design -top bcd_sqrt_top -part xcvu9p-flga2104-3-e 
 OPTRACE "link_design" END { }
 OPTRACE "gray box cells" START { }
 OPTRACE "gray box cells" END { }

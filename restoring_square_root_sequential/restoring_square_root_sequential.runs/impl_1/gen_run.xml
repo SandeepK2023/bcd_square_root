@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xcvu9p-flga2104-2L-e" LaunchTime="1788364924">
+<GenRun Id="impl_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1788698348">
   <File Type="PA-TCL" Name="bcd_sqrt_top.tcl"/>
   <File Type="REPORTS-TCL" Name="bcd_sqrt_top_reports.tcl"/>
   <File Type="INIT-TIMING" Name="bcd_sqrt_top_timing_summary_init.rpt"/>
@@ -190,6 +190,7 @@
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedInSteps" Val="synth_1"/>
         <Attr Name="UsedInSteps" Val="synth_1_copy_1"/>
+        <Attr Name="UsedInSteps" Val="synth_1_copy_2"/>
         <Attr Name="AutoDcp" Val="1"/>
       </FileInfo>
     </File>
@@ -198,7 +199,9 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
     <Step Id="init_design"/>
     <Step Id="opt_design"/>
     <Step Id="power_opt_design"/>

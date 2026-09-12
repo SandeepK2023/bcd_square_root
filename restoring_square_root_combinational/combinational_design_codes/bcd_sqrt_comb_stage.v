@@ -10,16 +10,18 @@ module bcd_sqrt_comb_stage #(
     output wire [4*(P+2)-1:0]   r_out
 );
 
-    wire [4*(K-1)-1:0] sum_2y;
-    wire               cout_2y;
-    bcd_adder_n #(.DIGITS(K-1)) u_2y (
-        .a    (y_in),
-        .b    (y_in),
-        .cin  (1'b0),
-        .sum  (sum_2y),
-        .cout (cout_2y)
-    );
-    wire [4*K-1:0] y_x2 = {3'b000, cout_2y, sum_2y};
+    wire [K-1:0] carry_2y;
+    assign carry_2y[0] = 1'b0;
+    wire [4*K-1:0] y_x2;
+    genvar i_2y;
+    generate
+        for (i_2y = 0; i_2y < (K - 1); i_2y = i_2y + 1) begin : gen_double_digits
+            assign carry_2y[i_2y+1] = (y_in[4*i_2y +: 4] >= 4'd5);
+            wire [4:0] doubled_val = (y_in[4*i_2y +: 4] << 1) + carry_2y[i_2y];
+            assign y_x2[4*i_2y +: 4] = (doubled_val >= 5'd10) ? (doubled_val - 5'd10) : doubled_val[3:0];
+        end
+    endgenerate
+    assign y_x2[4*K-1 : 4*(K-1)] = {3'b000, carry_2y[K-1]};
 
     wire [4*(P+2)-1:0] r_x10 = {r_in[4*(P+1)-1 : 0], 4'd0};
 

@@ -1,12 +1,12 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version              : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date                      : Wed Sep  2 21:40:07 2026
+| Date                      : Sun Sep  6 18:16:26 2026
 | Host                      : KS running 64-bit major release  (build 9200)
 | Command                   : report_io -file bcd_sqrt_top_io_placed.rpt
 | Design                    : bcd_sqrt_top
 | Device                    : xcvu9p
-| Speed File                : -2L
+| Speed File                : -3
 | Package                   : flga2104
 | Package Version           : PRODUCTION 1.1 3/7/2017
 | Package Pin Delay Version : PRODUCTION 1.0 2/19/2016

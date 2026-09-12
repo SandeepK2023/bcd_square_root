@@ -1,0 +1,25 @@
+
+*** Running vivado
+    with args -log bcd_sqrt_top.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source bcd_sqrt_top.tcl -notrace
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sun Sep  6 18:21:49 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source bcd_sqrt_top.tcl -notrace
+ERROR: [IDR 1-108] Failed to open the project file {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.xpr}}, reset run 'i_impl_1_1' and launch again.
+ERROR: [Common 17-39] 'send_msg_id' failed due to earlier errors.
+
+    while executing
+"send_msg_id "IDR 1-108" ERROR "Failed to open the project file $projPath, reset run '$run' and launch again.""
+    (procedure "templatized_flow::i2flow::init" line 33)
+    invoked from within
+"templatized_flow::i2flow::init {i_impl_1_1 {{{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring..."
+    (file "bcd_sqrt_top.tcl" line 54)
+INFO: [Common 17-206] Exiting Vivado at Sun Sep  6 18:23:33 2026...

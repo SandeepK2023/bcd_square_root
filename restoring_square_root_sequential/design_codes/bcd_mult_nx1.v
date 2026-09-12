@@ -15,15 +15,19 @@ module bcd_mult_nx1 #(
     wire [4*(DIGITS+1)-1:0] x1;
     assign x1 = {{4{1'b0}}, a};
 
+    wire [DIGITS:0] carry_x2;
+    assign carry_x2[0] = 1'b0;
+
     wire [4*(DIGITS+1)-1:0] x2;
-    wire                    cout_x2;
-    bcd_adder_n #(.P(P), .DIGITS(DIGITS+1)) u_add_x2 (
-        .a    (x1),
-        .b    (x1),
-        .cin  (1'b0),
-        .sum  (x2),
-        .cout (cout_x2)
-    );
+    genvar i_x2;
+    generate
+        for (i_x2 = 0; i_x2 < DIGITS; i_x2 = i_x2 + 1) begin : gen_x2_digits
+            assign carry_x2[i_x2+1] = (a[4*i_x2 +: 4] >= 4'd5);
+            wire [4:0] dval = (a[4*i_x2 +: 4] << 1) + carry_x2[i_x2];
+            assign x2[4*i_x2 +: 4] = (dval >= 5'd10) ? (dval - 5'd10) : dval[3:0];
+        end
+    endgenerate
+    assign x2[4*(DIGITS+1)-1 : 4*DIGITS] = {3'b000, carry_x2[DIGITS]};
 
     wire [4*(DIGITS+1)-1:0] x5;
     wire [4*(DIGITS+2)-1:0] x10_ext;
