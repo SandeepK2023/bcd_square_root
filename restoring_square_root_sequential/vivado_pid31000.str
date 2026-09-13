@@ -704,3 +704,34 @@ selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Device"
 // Elapsed time: 155 seconds
 selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "clock_constraints.xdc", 2); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
 selectCodeEditor("clock_constraints.xdc", 441, 49); // ae (clock_constraints.xdc)
+// WARNING: HEventQueue.dispatchEvent() is taking  3781 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  979585 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,264 MB. GUI used memory: 193 MB. Current time: 9/13/26, 2:24:57 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  6793416 ms.
+// WARNING: HTimer (HSTRUtils Dump STR Log Timer) is taking 2004ms to process. Increasing delay to 5000 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,264 MB. GUI used memory: 191 MB. Current time: 9/13/26, 4:18:17 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  1783 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,264 MB. GUI used memory: 191 MB. Current time: 9/13/26, 10:30:02 AM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,264 MB. GUI used memory: 191 MB. Current time: 9/13/26, 11:00:04 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  18140 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 3,264 MB. GUI used memory: 191 MB. Current time: 9/13/26, 11:30:06 AM IST
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 731 ms to process. Increasing delay to 2000 ms.
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 654 ms to process. Increasing delay to 2000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1965 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  43167 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  52584 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 52452 ms. Increasing delay to 5000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1487 ms.
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 18h:26m:53s
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 18h:26m:55s
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 18h:30m:35s
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 18h:30m:38s
+// HMemoryUtils.trashcanNow. Engine heap size: 3,264 MB. GUI used memory: 192 MB. Current time: 9/13/26, 12:00:10 PM IST
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 18h:59m:14s
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 18h:59m:17s

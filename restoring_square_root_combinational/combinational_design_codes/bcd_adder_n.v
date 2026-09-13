@@ -11,25 +11,30 @@ module bcd_adder_n #(
 );
 
     wire [4*DIGITS-1:0] a_biased;
-
     genvar i;
     generate
-        for (i = 0; i < DIGITS; i = i + 1) begin : gen_pre
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_bias
             assign a_biased[4*i +: 4] = a[4*i +: 4] + 4'd6;
         end
     endgenerate
 
-    wire [DIGITS:0] c;
-    assign c[0] = cin;
+    wire [4*DIGITS:0] raw_sum;
+    assign raw_sum = {1'b0, a_biased} + {1'b0, b} + cin;
 
     generate
-        for (i = 0; i < DIGITS; i = i + 1) begin : gen_post
-            wire [4:0] digit_sum = a_biased[4*i +: 4] + b[4*i +: 4] + c[i];
-            assign c[i+1] = digit_sum[4];
-            assign sum[4*i +: 4] = c[i+1] ? digit_sum[3:0] : (digit_sum[3:0] - 4'd6);
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_digits
+            wire carry_i;
+            if (i < DIGITS - 1) begin
+                assign carry_i = a_biased[4*(i+1)] ^ b[4*(i+1)] ^ raw_sum[4*(i+1)];
+            end else begin
+                assign carry_i = raw_sum[4*DIGITS];
+            end
+
+            wire [3:0] s_nibble = raw_sum[4*i +: 4];
+            assign sum[4*i +: 4] = carry_i ? s_nibble : (s_nibble - 4'd6);
         end
     endgenerate
 
-    assign cout = c[DIGITS];
+    assign cout = raw_sum[4*DIGITS];
 
 endmodule
