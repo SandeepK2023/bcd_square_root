@@ -37,8 +37,6 @@ INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized2
 INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized3
 INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_top
 INFO: [VRFC 10-311] analyzing module glbl
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_digit.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module bcd_adder_digit
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module bcd_adder_n
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v" into library xil_defaultlib
@@ -58,9 +56,5 @@ WARNING: [VRFC 10-3609] overwriting previous definition of module 'bcd_sqrt_comb
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_top
 WARNING: [VRFC 10-3609] overwriting previous definition of module 'bcd_sqrt_comb_top' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_digit.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module bcd_sub_digit
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module bcd_sub_n
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_simulation_codes/tb_bcd_sqrt_comb.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module tb_bcd_sqrt_comb

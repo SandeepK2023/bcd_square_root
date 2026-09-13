@@ -15,7 +15,8 @@ Compiling module xil_defaultlib.bcd_adder_n(DIGITS=2)
 Compiling module xil_defaultlib.bcd_sub_digit
 Compiling module xil_defaultlib.bcd_sub_n(DIGITS=2)
 Compiling module xil_defaultlib.bcd_mult_nx1(DIGITS=1)
-Compiling module xil_defaultlib.bcd_adder_n(DIGITS=1)
+Compiling module xil_defaultlib.bcd_adder_n(DIGITS=3)
+Compiling module xil_defaultlib.bcd_sub_n(DIGITS=3)
 Compiling module xil_defaultlib.bcd_selector
 Compiling module xil_defaultlib.bcd_div_est
 Compiling module xil_defaultlib.bcd_special_case_sc
@@ -28,7 +29,6 @@ Compiling module xil_defaultlib.bcd_adder_n(DIGITS=5)
 Compiling module xil_defaultlib.bcd_sub_n(DIGITS=5)
 Compiling module xil_defaultlib.bcd_mult_nx1(DIGITS=4)
 Compiling module xil_defaultlib.bcd_sqrt_comb_stage(K=3)
-Compiling module xil_defaultlib.bcd_adder_n(DIGITS=3)
 Compiling module xil_defaultlib.bcd_adder_n_default
 Compiling module xil_defaultlib.bcd_sub_n_default
 Compiling module xil_defaultlib.bcd_mult_nx1(DIGITS=5)

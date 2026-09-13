@@ -10,12 +10,9 @@ Starting simulation data flow analysis
 Completed simulation data flow analysis
 Time Resolution for simulation is 1ps
 Compiling module xil_defaultlib.bcd_lut_root
-Compiling module xil_defaultlib.bcd_adder_digit
 Compiling module xil_defaultlib.bcd_adder_n(DIGITS=2)
-Compiling module xil_defaultlib.bcd_sub_digit
 Compiling module xil_defaultlib.bcd_sub_n(DIGITS=2)
 Compiling module xil_defaultlib.bcd_mult_nx1(DIGITS=1)
-Compiling module xil_defaultlib.bcd_adder_n(DIGITS=1)
 Compiling module xil_defaultlib.bcd_adder_n(DIGITS=3)
 Compiling module xil_defaultlib.bcd_sub_n(DIGITS=3)
 Compiling module xil_defaultlib.bcd_selector

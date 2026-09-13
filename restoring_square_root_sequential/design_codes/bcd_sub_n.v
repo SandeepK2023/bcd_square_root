@@ -11,21 +11,28 @@ module bcd_sub_n #(
     output wire                bout
 );
 
-    wire [DIGITS:0] borrow;
-    assign borrow[0] = bin;
-    assign bout      = borrow[DIGITS];
+    wire [4*DIGITS-1:0] a_biased;
+    wire [4*DIGITS-1:0] b_comp;
 
     genvar i;
     generate
-        for (i = 0; i < DIGITS; i = i + 1) begin : gen_bcd_subs
-            bcd_sub_digit u_digit_sub (
-                .a    (a[4*i +: 4]),
-                .b    (b[4*i +: 4]),
-                .bin  (borrow[i]),
-                .diff (diff[4*i +: 4]),
-                .bout (borrow[i+1])
-            );
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_pre
+            assign a_biased[4*i +: 4] = a[4*i +: 4] + 4'd6;
+            assign b_comp[4*i +: 4]   = 4'd9 - b[4*i +: 4];
         end
     endgenerate
+
+    wire [DIGITS:0] c;
+    assign c[0] = ~bin;
+
+    generate
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_post
+            wire [4:0] digit_sum = a_biased[4*i +: 4] + b_comp[4*i +: 4] + c[i];
+            assign c[i+1] = digit_sum[4];
+            assign diff[4*i +: 4] = c[i+1] ? digit_sum[3:0] : (digit_sum[3:0] - 4'd6);
+        end
+    endgenerate
+
+    assign bout = ~c[DIGITS];
 
 endmodule

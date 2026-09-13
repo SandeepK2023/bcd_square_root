@@ -27,7 +27,6 @@ INFO: [VRFC 10-311] analyzing module IBUF_HD7
 INFO: [VRFC 10-311] analyzing module IBUF_HD8
 INFO: [VRFC 10-311] analyzing module IBUF_HD9
 INFO: [VRFC 10-311] analyzing module bcd_div_est
-INFO: [VRFC 10-311] analyzing module bcd_selector
 INFO: [VRFC 10-311] analyzing module bcd_sqrt_top
 INFO: [VRFC 10-311] analyzing module glbl
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/simulation_codes/tb_bcd_sqrt.v" into library xil_defaultlib

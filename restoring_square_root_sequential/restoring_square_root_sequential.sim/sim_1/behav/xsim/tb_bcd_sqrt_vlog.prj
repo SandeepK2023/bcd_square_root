@@ -6,7 +6,6 @@ verilog xil_defaultlib  \
 "../../../../design_codes/bcd_lut_root.v" \
 "../../../../design_codes/bcd_mult_nx1.v" \
 "../../../../design_codes/bcd_selector.v" \
-"../../../../design_codes/bcd_shift_digit.v" \
 "../../../../design_codes/bcd_special_case_sc.v" \
 "../../../../design_codes/bcd_sqrt_top.v" \
 "../../../../design_codes/bcd_sub_digit.v" \

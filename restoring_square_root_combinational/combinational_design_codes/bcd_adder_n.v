@@ -10,19 +10,23 @@ module bcd_adder_n #(
     output wire                cout
 );
 
-    wire [DIGITS:0] c;
-    assign c[0] = cin;
+    wire [4*DIGITS-1:0] a_biased;
 
     genvar i;
     generate
-        for (i = 0; i < DIGITS; i = i + 1) begin : gen_digits
-            bcd_adder_digit u_add_digit (
-                .a    (a[4*i +: 4]),
-                .b    (b[4*i +: 4]),
-                .cin  (c[i]),
-                .sum  (sum[4*i +: 4]),
-                .cout (c[i+1])
-            );
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_pre
+            assign a_biased[4*i +: 4] = a[4*i +: 4] + 4'd6;
+        end
+    endgenerate
+
+    wire [DIGITS:0] c;
+    assign c[0] = cin;
+
+    generate
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_post
+            wire [4:0] digit_sum = a_biased[4*i +: 4] + b[4*i +: 4] + c[i];
+            assign c[i+1] = digit_sum[4];
+            assign sum[4*i +: 4] = c[i+1] ? digit_sum[3:0] : (digit_sum[3:0] - 4'd6);
         end
     endgenerate
 
