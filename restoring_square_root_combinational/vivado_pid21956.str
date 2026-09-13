@@ -665,3 +665,4 @@ selectTab((HResource) null, (HResource) null, "Sources", 0); // aa
 // TclEventType: FILE_SET_CHANGE
 // Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 15h:27m:27s
 // Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 15h:27m:30s
+// HMemoryUtils.trashcanNow. Engine heap size: 3,598 MB. GUI used memory: 186 MB. Current time: 9/13/26, 12:30:14 PM IST

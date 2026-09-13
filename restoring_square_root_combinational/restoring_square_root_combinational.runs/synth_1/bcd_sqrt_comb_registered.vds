@@ -3,8 +3,8 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sat Sep 12 21:21:48 2026
-# Process ID         : 580
+# Start of session at: Sun Sep 13 12:31:12 2026
+# Process ID         : 32628
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1
 # Command line       : vivado.exe -log bcd_sqrt_comb_registered.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_comb_registered.tcl
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.vds
@@ -19,9 +19,10 @@
 # Host memory        : 33945 MB
 # Swap memory        : 6442 MB
 # Total Virtual      : 40388 MB
-# Available Virtual  : 8703 MB
+# Available Virtual  : 3422 MB
 #-----------------------------------------------------------
 source bcd_sqrt_comb_registered.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 413.773 ; gain = 115.566
 Command: read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp}
 INFO: [Vivado 12-5825] Read reference checkpoint from C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
@@ -35,9 +36,9 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 41228
+INFO: [Synth 8-7075] Helper process launched with PID 38248
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1856.828 ; gain = 368.289
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1856.516 ; gain = 367.758
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_registered' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_top' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
@@ -48,39 +49,33 @@ INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage' [C:/SANDEEP/IIT B
 INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
-	Parameter DIGITS bound to: 3 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter DIGITS bound to: 3 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 	Parameter DIGITS bound to: 3 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized0' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
 	Parameter DIGITS bound to: 4 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized0' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized0' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 	Parameter DIGITS bound to: 4 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized0' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized0' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 	Parameter DIGITS bound to: 8 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized0' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized0' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
 	Parameter P bound to: 6 - type: integer 
 	Parameter K bound to: 3 - type: integer 
 INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized0' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 	Parameter DIGITS bound to: 4 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized0' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
 	Parameter DIGITS bound to: 5 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized2' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized0' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 	Parameter DIGITS bound to: 5 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized2' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized0' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized0' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
@@ -88,12 +83,12 @@ INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized1' [
 	Parameter K bound to: 4 - type: integer 
 INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 	Parameter DIGITS bound to: 5 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized2' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
 	Parameter DIGITS bound to: 6 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized2' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized3' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized2' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 	Parameter DIGITS bound to: 6 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized3' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized2' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized2' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
@@ -101,12 +96,12 @@ INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized2' [
 	Parameter K bound to: 5 - type: integer 
 INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized2' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 	Parameter DIGITS bound to: 6 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized3' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized2' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
 	Parameter DIGITS bound to: 7 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized3' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized4' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized2' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized3' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 	Parameter DIGITS bound to: 7 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized4' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized3' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized2' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized2' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized3' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
@@ -116,21 +111,21 @@ WARNING: [Synth 8-693] zero replication count - replication ignored [C:/SANDEEP/
 WARNING: [Synth 8-693] zero replication count - replication ignored [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:72]
 INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized3' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 	Parameter DIGITS bound to: 7 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized4' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized3' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
 	Parameter DIGITS bound to: 8 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized4' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized3' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized3' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized3' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized4' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 	Parameter DIGITS bound to: 1 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized5' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n__parameterized4' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
 	Parameter DIGITS bound to: 2 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized5' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized5' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n__parameterized4' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized4' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 	Parameter DIGITS bound to: 2 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized5' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized4' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized4' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_top' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_registered' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
@@ -155,36 +150,36 @@ WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage is either un
 WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage is either unconnected or has no load
 WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1977.258 ; gain = 488.719
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1976.020 ; gain = 487.262
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1977.258 ; gain = 488.719
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1976.020 ; gain = 487.262
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1977.258 ; gain = 488.719
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1976.020 ; gain = 487.262
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.077 . Memory (MB): peak = 1977.258 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.056 . Memory (MB): peak = 1976.020 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
 Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
-create_clock: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2110.551 ; gain = 21.164
+create_clock: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2112.062 ; gain = 18.164
 Finished Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2110.551 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2112.062 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2110.551 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2112.062 ; gain = 0.000
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2110.551 ; gain = 622.012
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 2112.062 ; gain = 623.305
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -192,24 +187,37 @@ Start Loading Part and Timing Information
 Loading part: xcvu9p-flga2104-3-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2110.551 ; gain = 622.012
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 2112.062 ; gain = 623.305
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2110.551 ; gain = 622.012
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 2112.062 ; gain = 623.305
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2110.551 ; gain = 622.012
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 2112.062 ; gain = 623.305
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   3 Input    5 Bit       Adders := 311   
-	   2 Input    4 Bit       Adders := 942   
+	   4 Input   33 Bit       Adders := 12    
+	   3 Input   33 Bit       Adders := 2     
+	   3 Input   29 Bit       Adders := 2     
+	   4 Input   29 Bit       Adders := 2     
+	   3 Input   25 Bit       Adders := 2     
+	   4 Input   25 Bit       Adders := 2     
+	   3 Input   21 Bit       Adders := 2     
+	   4 Input   21 Bit       Adders := 2     
+	   3 Input   17 Bit       Adders := 2     
+	   4 Input   17 Bit       Adders := 2     
+	   3 Input    9 Bit       Adders := 1     
+	   4 Input    9 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 379   
++---XORs : 
+	   3 Input      1 Bit         XORs := 173   
 +---Registers : 
 	               32 Bit    Registers := 1     
 	               24 Bit    Registers := 2     
@@ -224,9 +232,12 @@ Detailed RTL Component Info :
 	   3 Input   20 Bit        Muxes := 4     
 	   2 Input   16 Bit        Muxes := 4     
 	   3 Input   16 Bit        Muxes := 4     
-	   2 Input    8 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 20    
+	   2 Input    8 Bit        Muxes := 7     
 	   3 Input    8 Bit        Muxes := 2     
-	   2 Input    4 Bit        Muxes := 383   
+	   2 Input    7 Bit        Muxes := 10    
+	   2 Input    6 Bit        Muxes := 5     
+	   2 Input    4 Bit        Muxes := 178   
 	   2 Input    2 Bit        Muxes := 22    
 	   2 Input    1 Bit        Muxes := 22    
 ---------------------------------------------------------------------------------
@@ -266,25 +277,25 @@ WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage is either un
 WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage is either unconnected or has no load
 WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:48 ; elapsed = 00:02:55 . Memory (MB): peak = 2957.215 ; gain = 1468.676
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 2203.191 ; gain = 714.434
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:59 ; elapsed = 00:03:07 . Memory (MB): peak = 2957.215 ; gain = 1468.676
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:05 ; elapsed = 00:01:11 . Memory (MB): peak = 2566.805 ; gain = 1078.047
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:04:17 ; elapsed = 00:04:28 . Memory (MB): peak = 3261.613 ; gain = 1773.074
+Finished Timing Optimization : Time (s): cpu = 00:01:34 ; elapsed = 00:01:41 . Memory (MB): peak = 2861.199 ; gain = 1372.441
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:04:22 ; elapsed = 00:04:33 . Memory (MB): peak = 3462.762 ; gain = 1974.223
+Finished Technology Mapping : Time (s): cpu = 00:01:38 ; elapsed = 00:01:45 . Memory (MB): peak = 3085.781 ; gain = 1597.023
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -302,37 +313,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:04:27 ; elapsed = 00:04:38 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Finished IO Insertion : Time (s): cpu = 00:01:42 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:04:27 ; elapsed = 00:04:38 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:42 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:04:27 ; elapsed = 00:04:38 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:43 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:04:27 ; elapsed = 00:04:39 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:43 ; elapsed = 00:01:50 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:04:28 ; elapsed = 00:04:39 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:43 ; elapsed = 00:01:50 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:04:28 ; elapsed = 00:04:39 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:43 ; elapsed = 00:01:50 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -349,43 +360,42 @@ Report Cell Usage:
 |      |Cell   |Count |
 +------+-------+------+
 |1     |BUFG   |     1|
-|2     |CARRY8 |    45|
-|3     |LUT2   |   130|
-|4     |LUT3   |   213|
-|5     |LUT4   |   269|
-|6     |LUT5   |   657|
-|7     |LUT6   |  1219|
-|8     |MUXF7  |    20|
-|9     |FDRE   |    79|
-|10    |FDSE   |     1|
+|2     |CARRY8 |   143|
+|3     |LUT1   |    39|
+|4     |LUT2   |   195|
+|5     |LUT3   |   157|
+|6     |LUT4   |   319|
+|7     |LUT5   |   694|
+|8     |LUT6   |  1093|
+|9     |MUXF7  |     7|
+|10    |FDRE   |    80|
 |11    |IBUF   |    25|
 |12    |OBUF   |    56|
 +------+-------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:04:28 ; elapsed = 00:04:39 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:43 ; elapsed = 00:01:50 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 21 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:04:11 ; elapsed = 00:04:31 . Memory (MB): peak = 3477.586 ; gain = 1855.754
-Synthesis Optimization Complete : Time (s): cpu = 00:04:28 ; elapsed = 00:04:39 . Memory (MB): peak = 3477.586 ; gain = 1989.047
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:27 ; elapsed = 00:01:42 . Memory (MB): peak = 3101.973 ; gain = 1477.172
+Synthesis Optimization Complete : Time (s): cpu = 00:01:44 ; elapsed = 00:01:50 . Memory (MB): peak = 3101.973 ; gain = 1613.215
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 3477.586 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 91 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.071 . Memory (MB): peak = 3101.973 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 176 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-WARNING: [Netlist 29-101] Netlist 'bcd_sqrt_comb_registered' is not ideal for floorplanning, since the cellview 'bcd_div_est_3' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3477.586 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3101.973 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 26 instances were transformed.
   BUFG => BUFGCE: 1 instance 
   IBUF => IBUF (IBUFCTRL, INBUF): 25 instances
 
-Synth Design complete | Checksum: 47549e47
+Synth Design complete | Checksum: 5a453b86
 INFO: [Common 17-83] Releasing license: Synthesis
-84 Infos, 44 Warnings, 0 Critical Warnings and 0 Errors encountered.
+80 Infos, 43 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:04:41 ; elapsed = 00:04:56 . Memory (MB): peak = 3477.586 ; gain = 3063.867
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 3477.586 ; gain = 0.000
+synth_design: Time (s): cpu = 00:02:00 ; elapsed = 00:02:25 . Memory (MB): peak = 3101.973 ; gain = 2687.574
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 3101.973 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_comb_registered_utilization_synth.rpt -pb bcd_sqrt_comb_registered_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sat Sep 12 21:26:51 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Sep 13 12:33:54 2026...

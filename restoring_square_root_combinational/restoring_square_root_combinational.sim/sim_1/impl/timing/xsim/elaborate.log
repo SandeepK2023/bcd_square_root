@@ -13,8 +13,6 @@ Compiling module xil_defaultlib.bcd_lut_root
 Compiling module xil_defaultlib.bcd_adder_n(DIGITS=2)
 Compiling module xil_defaultlib.bcd_sub_n(DIGITS=2)
 Compiling module xil_defaultlib.bcd_mult_nx1(DIGITS=1)
-Compiling module xil_defaultlib.bcd_adder_n(DIGITS=3)
-Compiling module xil_defaultlib.bcd_sub_n(DIGITS=3)
 Compiling module xil_defaultlib.bcd_selector
 Compiling module xil_defaultlib.bcd_div_est
 Compiling module xil_defaultlib.bcd_special_case_sc
