@@ -39,3 +39,25 @@ launch_runs impl_1 -jobs 21
 wait_on_run impl_1
 close_design
 open_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run impl_1
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+close_sim
+open_run impl_1
+launch_simulation -mode post-implementation -type timing
+launch_simulation
+close_design
+launch_simulation -mode post-implementation -type timing
+source tb_bcd_sqrt.tcl
+close_sim
+close_design
+open_run impl_1
+close_design
+open_run impl_1
+close_design
+open_run impl_1

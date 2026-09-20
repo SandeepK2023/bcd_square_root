@@ -1,25 +1,15 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="15044" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="31060" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="47376" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="43500" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="34196" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="35920" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="22808" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="44396" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
