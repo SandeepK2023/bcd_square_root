@@ -1265,3 +1265,477 @@ selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Device"
 // HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 232 MB. Current time: 9/21/26, 5:45:53 PM IST
 selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Schematic (2)", 3); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
 selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Device", 1); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 02h:20m:25s
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/L.f': 02h:20m:27s
+// Elapsed time: 1450 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Run Implementation]", 18, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RUN_IMPLEMENTATION
+selectButton(RDIResource.BaseDialog_YES, "Yes", "Synthesis is Out-of-date"); // a (RDIResource.BaseDialog_YES)
+dismissDialog("Synthesis is Out-of-date"); // u (dialog2)
+// TclEventType: RUN_MODIFY
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// Tcl Message: INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1/bcd_sqrt_pipe_top.dcp 
+selectButton(RDIResource.BaseDialog_OK, "OK", "Launch Runs"); // a (RDIResource.BaseDialog_OK)
+dismissDialog("Launch Runs"); // g (dialog3)
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs impl_1 -jobs 21 
+// Tcl Message: [Mon Sep 21 18:10:08 2026] Launched synth_1... Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1/runme.log [Mon Sep 21 18:10:08 2026] Launched impl_1... Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/impl_1/runme.log 
+dismissDialog("Starting Design Runs"); // bh (Starting Design Runs Progress)
+// TclEventType: RUN_STATUS_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 233 MB. Current time: 9/21/26, 6:10:14 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 232 MB. Current time: 9/21/26, 6:11:55 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 233 MB. Current time: 9/21/26, 6:12:01 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 233 MB. Current time: 9/21/26, 6:12:03 PM IST
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 448 seconds
+selectTab((HResource) null, (HResource) null, "Design Runs", 4); // aa
+// Device view-level: 3.0
+// Device view-level: 2.4
+// Device view-level: 2.1
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 233 MB. Current time: 9/21/26, 6:18:37 PM IST
+// Device view-level: 1.9
+// Device view-level: 1.0
+// Elapsed time: 61 seconds
+selectTab((HResource) null, (HResource) null, "Timing", 6); // aa
+// PAPropertyPanels.initPanels (Path 1) elapsed time: 0.4s
+selectTable(PAResourceTtoZ.TimingItemFlatTablePanel_TABLE, "Path 1 ; 0.0 ; 15 ; 75 ; pipe_y_3_reg[7]/C ; pipe_r_4_reg[27]/D ; 3.6947305 ; 1.426 ; 2.2687309 ; 3.82 ; clk ; clk ;  ; 0.03535534", 0, "Path 1", 0); // e.b (PAResourceTtoZ.TimingItemFlatTablePanel_TABLE)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 234 MB. Current time: 9/21/26, 6:18:40 PM IST
+// PAPropertyPanels.initPanels (Path 2) elapsed time: 0.2s
+selectTable(PAResourceTtoZ.TimingItemFlatTablePanel_TABLE, "Path 2 ; 0.0 ; 16 ; 42 ; pipe_r_5_reg[18]/C ; rem_out_reg[27]/D ; 3.8819473 ; 1.4899999 ; 2.3919463 ; 3.82 ; clk ; clk ;  ; 0.03535534", 1, "Path 2", 0); // e.b (PAResourceTtoZ.TimingItemFlatTablePanel_TABLE)
+// Device view-level: 1.3
+// Device view-level: 1.6
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 243 MB. Current time: 9/21/26, 6:18:44 PM IST
+// Device view-level: 1.9
+// Device view-level: 2.1
+// Device view-level: 2.4
+// Device view-level: 2.7
+// Device view-level: 3.0
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 234 MB. Current time: 9/21/26, 6:18:45 PM IST
+// Device view-level: 3.3
+// Device view-level: 3.6
+// Device view-level: 3.3
+// Device view-level: 3.0
+// Device view-level: 2.7
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 236 MB. Current time: 9/21/26, 6:18:46 PM IST
+// Device view-level: 3.0
+// Device view-level: 3.3
+// Device view-level: 3.6
+// Device view-level: 3.9
+// Device view-level: 4.2
+// Device view-level: 4.5
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:18:57 PM IST
+// Device view-level: 4.8
+// Device view-level: 5.1
+// Device view-level: 5.4
+// Device view-level: 5.7
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:18:58 PM IST
+// Device view-level: 6.0
+// Device view-level: 6.2
+// Device view-level: 6.5
+// Device view-level: 6.8
+// Device view-level: 6.5
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:19:01 PM IST
+// Device view-level: 6.8
+// Elapsed time: 34 seconds
+selectGraphicalView(PAResourceOtoP.PAViews_DEVICE, 1832394, 4019930, false, false, false, true, false); // A (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice_editor) - Popup Trigger
+/********** leftMouseClick (1648, 349, true); // A (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice_editor) **********/
+// Device select: 'Cell - pipe_r_5_reg[18]'
+selectView(PAResourceOtoP.PAViews_DEVICE, "Device", 1677394, 3679889, 1183, 581); // N (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice)
+selectView(PAResourceOtoP.PAViews_DEVICE, "Device", 1677394, 3679889, 1183, 581, false, false, false, true, false); // N (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice) - Popup Trigger
+selectMenu(PAResourceItoN.InstanceMenu_FLOORPLANNING, "Floorplanning"); // an (PAResourceItoN.InstanceMenu_FLOORPLANNING, Floorplanning)
+selectMenu(PAResourceQtoS.SelectMenu_HIGHLIGHT, "Highlight"); // an (PAResourceQtoS.SelectMenu_HIGHLIGHT, Highlight)
+selectMenu(PAResourceQtoS.SelectMenu_MARK, "Mark"); // an (PAResourceQtoS.SelectMenu_MARK, Mark)
+selectMenu(RDIResource.GraphicalView_SELECT, "Select"); // an (RDIResource.GraphicalView_SELECT, Select)
+selectMenuItem(PAResourceCommand.PACommandNames_SHOW_CONNECTIVITY, "Show Connectivity"); // aq (PAResourceCommand.PACommandNames_SHOW_CONNECTIVITY, show_connectivity_menu)
+// Run Command: PAResourceCommand.PACommandNames_SHOW_CONNECTIVITY
+// PAPropertyPanels.initPanels (Path 3) elapsed time: 0.4s
+// Elapsed time: 17 seconds
+selectTable(PAResourceTtoZ.TimingItemFlatTablePanel_TABLE, "Path 3 ; 0.015 ; 15 ; 86 ; pipe_y_2_reg[1]/C ; pipe_r_3_reg[23]/D ; 3.649605 ; 1.4660002 ; 2.1836054 ; 3.82 ; clk ; clk ;  ; 0.03535534", 2, "Path 3", 0); // e.b (PAResourceTtoZ.TimingItemFlatTablePanel_TABLE)
+// PAPropertyPanels.initPanels (Path 2) elapsed time: 0.2s
+selectTable(PAResourceTtoZ.TimingItemFlatTablePanel_TABLE, "Path 2 ; 0.0 ; 16 ; 42 ; pipe_r_5_reg[18]/C ; rem_out_reg[27]/D ; 3.8819473 ; 1.4899999 ; 2.3919463 ; 3.82 ; clk ; clk ;  ; 0.03535534", 1, "Path 2", 0); // e.b (PAResourceTtoZ.TimingItemFlatTablePanel_TABLE)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 241 MB. Current time: 9/21/26, 6:19:38 PM IST
+// TclEventType: RUN_STEP_COMPLETED
+// Device view-level: 6.5
+// Device view-level: 6.2
+// Device view-level: 6.0
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 241 MB. Current time: 9/21/26, 6:21:04 PM IST
+// Device view-level: 5.7
+// Device view-level: 5.4
+// Device view-level: 5.1
+// Device view-level: 4.8
+// Device view-level: 4.5
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 240 MB. Current time: 9/21/26, 6:21:05 PM IST
+// Device view-level: 4.2
+// Device view-level: 4.5
+// Device view-level: 4.8
+// Device view-level: 5.1
+// Device view-level: 5.4
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:21:13 PM IST
+// Device view-level: 5.7
+// Device view-level: 6.0
+// Device view-level: 6.2
+// Device view-level: 6.5
+// Device view-level: 6.8
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 236 MB. Current time: 9/21/26, 6:21:14 PM IST
+// Device view-level: 6.5
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 237 MB. Current time: 9/21/26, 6:21:53 PM IST
+// Device view-level: 6.2
+// Device view-level: 6.0
+// Device view-level: 5.7
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 240 MB. Current time: 9/21/26, 6:21:56 PM IST
+// Device view-level: 5.4
+// Device view-level: 5.1
+// Device view-level: 4.8
+// Device view-level: 4.5
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:21:57 PM IST
+// Device view-level: 4.2
+// Device view-level: 3.9
+// Device view-level: 3.6
+// Device view-level: 3.3
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 239 MB. Current time: 9/21/26, 6:21:59 PM IST
+// Device view-level: 3.6
+// Device view-level: 3.9
+// Device view-level: 4.2
+// Device view-level: 4.5
+// Device view-level: 5.1
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:22:02 PM IST
+// Device view-level: 5.4
+// Device view-level: 5.7
+// Device view-level: 6.0
+// Device view-level: 6.2
+// Device view-level: 6.5
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:22:02 PM IST
+// Device view-level: 6.8
+// Device view-level: 7.1
+// Device view-level: 7.4
+// Device view-level: 7.1
+// Device view-level: 6.8
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 240 MB. Current time: 9/21/26, 6:22:05 PM IST
+// Device view-level: 6.5
+// Device view-level: 6.2
+// Device view-level: 6.0
+// Device view-level: 5.7
+// Device view-level: 5.4
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 236 MB. Current time: 9/21/26, 6:22:06 PM IST
+// Device view-level: 5.1
+// Device view-level: 4.8
+// Device view-level: 4.5
+// Device view-level: 4.2
+// Device view-level: 3.9
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 236 MB. Current time: 9/21/26, 6:22:08 PM IST
+// Device view-level: 4.2
+// Device view-level: 4.5
+// Device view-level: 4.8
+// Device view-level: 5.1
+// Device view-level: 5.4
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 243 MB. Current time: 9/21/26, 6:22:14 PM IST
+// Device view-level: 5.7
+// Device view-level: 6.0
+// Device view-level: 6.2
+// Device view-level: 6.5
+// Device view-level: 6.8
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 239 MB. Current time: 9/21/26, 6:22:17 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 237 MB. Current time: 9/21/26, 6:22:23 PM IST
+// Device view-level: 6.5
+// Device view-level: 6.2
+// Device view-level: 6.0
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 235 MB. Current time: 9/21/26, 6:22:24 PM IST
+// Device view-level: 5.7
+// Device view-level: 5.4
+// Device view-level: 5.1
+// Device view-level: 4.8
+// Device view-level: 4.5
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// Device view-level: 3.9
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 237 MB. Current time: 9/21/26, 6:22:25 PM IST
+// Elapsed time: 175 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK", "Implementation Completed"); // a (RDIResource.BaseDialog_OK)
+// Run Command: PAResourceCommand.PACommandNames_GOTO_IMPLEMENTED_DESIGN
+// TclEventType: DESIGN_REFRESH
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 177 MB. Current time: 9/21/26, 6:22:36 PM IST
+// TclEventType: TIMING_RESULTS_UNLOAD
+// Engine heap size: 3,922 MB. GUI used memory: 178 MB. Current time: 9/21/26, 6:22:37 PM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  2649 ms.
+// Tcl Message: refresh_design 
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_CNS_STALE
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_REFRESH
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 84 MB. Current time: 9/21/26, 6:22:53 PM IST
+// Xgd.load filename: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/.Xil/Vivado-39300-KS/xcvu9p_floorplan.xgd_48CD elapsed time: 0.6s
+// Xgd.load filename: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/.Xil/Vivado-39300-KS/xcvu9p_detail.xgd_48CD elapsed time: 4.8s
+// DeviceModel: Load Xgds SwingWorker Join Forever elapsed time: 5.5s
+// DeviceModel: Load Xgds SwingWorker Join Forever elapsed time: 3.5s
+// DeviceView Instantiated
+// WARNING: HEventQueue.dispatchEvent() is taking  5926 ms.
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.085 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 181 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2024.2 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: INFO: [Timing 38-478] Restoring timing data from binary archive. INFO: [Timing 38-479] Binary timing data restore complete. INFO: [Project 1-856] Restoring constraints from binary archive. INFO: [Project 1-853] Binary constraint restore complete. INFO: [Designutils 20-5722] Start Reading Physical Databases. 
+// Tcl Message: Reading placement. 
+// Tcl Message: Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: Reading placer database... 
+// Tcl Message: Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 6418.570 ; gain = 0.000 Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.091 . Memory (MB): peak = 6418.570 ; gain = 0.000 Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: Reading routing. 
+// Tcl Message: Read RouteStorage: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 6418.570 ; gain = 0.000 Read Physdb Files: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: Restored from archive | CPU: 5.000000 secs | Memory: 0.000000 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Elapsed time: 25 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// Device view-level: 0.0
+// TclEventType: DRC_ADDED
+// Tcl Message: refresh_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:25 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// TclEventType: DRC_ADDED
+// TclEventType: METHODOLOGY_ADDED
+// TclEventType: POWER_UPDATED
+// TclEventType: TIMING_SUMMARY_UPDATED
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/bL': 27s
+dismissDialog("Reloading"); // bh (Reloading Progress)
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgdAndInitRouteStorage elapsed time: 6.2s
+// Device view-level: 0.0
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 4, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 4, true, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, clk_constraint.xdc]", 6, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, clk_constraint.xdc]", 6, false, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click
+selectCodeEditor("clk_constraint.xdc", 347, 25); // ae (clk_constraint.xdc)
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 25 seconds
+selectCodeEditor("clk_constraint.xdc", 709, 16); // ae (clk_constraint.xdc)
+// Elapsed time: 11 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Run Implementation]", 18, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RUN_IMPLEMENTATION
+selectButton(RDIResource.BaseDialog_YES, "Yes", "Synthesis is Out-of-date"); // a (RDIResource.BaseDialog_YES)
+dismissDialog("Synthesis is Out-of-date"); // u (dialog5)
+// TclEventType: RUN_MODIFY
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// Tcl Message: INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1/bcd_sqrt_pipe_top.dcp 
+// TclEventType: FILE_SET_CHANGE
+selectButton(RDIResource.BaseDialog_OK, "OK", "Launch Runs"); // a (RDIResource.BaseDialog_OK)
+dismissDialog("Launch Runs"); // g (dialog6)
+// TclEventType: RUN_LAUNCH
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs impl_1 -jobs 21 
+// Tcl Message: [Mon Sep 21 18:23:54 2026] Launched synth_1... Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1/runme.log [Mon Sep 21 18:23:54 2026] Launched impl_1... Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/impl_1/runme.log 
+dismissDialog("Starting Design Runs"); // bh (Starting Design Runs Progress)
+// TclEventType: RUN_STATUS_CHANGE
+// Elapsed time: 28 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Simulation, Run Simulation]", 10, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+selectCodeEditor("clk_constraint.xdc", 321, 232); // ae (clk_constraint.xdc)
+selectCodeEditor("clk_constraint.xdc", 340, 286); // ae (clk_constraint.xdc)
+// Elapsed time: 31 seconds
+selectCodeEditor("clk_constraint.xdc", 54, 57); // ae (clk_constraint.xdc)
+selectCodeEditor("clk_constraint.xdc", 717, 15); // ae (clk_constraint.xdc)
+selectCodeEditor("clk_constraint.xdc", 15, 55); // ae (clk_constraint.xdc)
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 128 seconds
+selectCodeEditor("clk_constraint.xdc", 389, 211); // ae (clk_constraint.xdc)
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 1130 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel", "Implementation Completed"); // a (RDIResource.BaseDialog_CANCEL)
+dismissDialog("Implementation Completed"); // W.a (dialog7)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design]", 19, true); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree) - Node
+selectButton(PAResourceOtoP.ProjectTab_RELOAD, "Reload"); // h (PAResourceOtoP.ProjectTab_RELOAD)
+// TclEventType: DESIGN_REFRESH
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 145 MB. Current time: 9/21/26, 6:46:10 PM IST
+// TclEventType: TIMING_RESULTS_UNLOAD
+// Engine heap size: 3,922 MB. GUI used memory: 146 MB. Current time: 9/21/26, 6:46:10 PM IST
+// Tcl Message: refresh_design 
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_CNS_STALE
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_REFRESH
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 86 MB. Current time: 9/21/26, 6:46:22 PM IST
+// Xgd.load filename: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/.Xil/Vivado-39300-KS/xcvu9p_detail.xgd_5AC7 elapsed time: 4.1s
+// DeviceModel: Load Xgds SwingWorker Join Forever elapsed time: 4.4s
+// DeviceModel: Load Xgds SwingWorker Join Forever elapsed time: 3.6s
+// DeviceView Instantiated
+// WARNING: HEventQueue.dispatchEvent() is taking  4752 ms.
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 181 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2024.2 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: INFO: [Timing 38-478] Restoring timing data from binary archive. INFO: [Timing 38-479] Binary timing data restore complete. INFO: [Project 1-856] Restoring constraints from binary archive. INFO: [Project 1-853] Binary constraint restore complete. INFO: [Designutils 20-5722] Start Reading Physical Databases. 
+// Tcl Message: Reading placement. 
+// Tcl Message: Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: Reading placer database... 
+// Tcl Message: Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 6418.570 ; gain = 0.000 Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.069 . Memory (MB): peak = 6418.570 ; gain = 0.000 Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: Reading routing. 
+// Tcl Message: Read RouteStorage: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 6418.570 ; gain = 0.000 Read Physdb Files: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Tcl Message: Restored from archive | CPU: 5.000000 secs | Memory: 0.000000 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// Elapsed time: 17 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// TclEventType: DRC_ADDED
+// Tcl Message: refresh_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 6418.570 ; gain = 0.000 
+// TclEventType: DRC_ADDED
+// TclEventType: METHODOLOGY_ADDED
+// TclEventType: POWER_UPDATED
+// TclEventType: TIMING_SUMMARY_UPDATED
+dismissDialog("Reloading"); // bh (Reloading Progress)
+selectCodeEditor("clk_constraint.xdc", 438, 36); // ae (clk_constraint.xdc)
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgdAndInitRouteStorage elapsed time: 5.1s
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Schematic (2)", 3); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "clk_constraint.xdc", 4); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Schematic (2)", 3); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "clk_constraint.xdc", 4); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Device", 1); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// Device view-level: 0.0
+selectButton(PAResourceAtoD.DesignTimingSumSectionPanel_WORST_NEGATIVE_SLACK, "0.016 ns"); // h (PAResourceAtoD.DesignTimingSumSectionPanel_WORST_NEGATIVE_SLACK)
+// PAPropertyPanels.initPanels (Path 1) elapsed time: 0.4s
+selectTable(PAResourceTtoZ.TimingItemFlatTablePanel_TABLE, "Path 2 ; 0.017 ; 15 ; 84 ; gen_pipe_stage[3].r_pipe_r_reg[19]/C ; gen_pipe_stage[4].r_pipe_r_reg[25]/D ; 3.6461105 ; 1.501 ; 2.1451108 ; 3.83 ; clk ; clk ;  ; 0.03535534", 1, "Path 2", 0); // e.b (PAResourceTtoZ.TimingItemFlatTablePanel_TABLE)
+selectTable(PAResourceTtoZ.TimingItemFlatTablePanel_TABLE, "Path 1 ; 0.016 ; 12 ; 84 ; gen_pipe_stage[3].r_pipe_r_reg[19]/C ; gen_pipe_stage[4].r_pipe_r_reg[23]/D ; 3.650648 ; 1.3069999 ; 2.3436477 ; 3.83 ; clk ; clk ;  ; 0.03535534", 0, "Path 1", 0); // e.b (PAResourceTtoZ.TimingItemFlatTablePanel_TABLE)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 204 MB. Current time: 9/21/26, 6:46:41 PM IST
+// Device view-level: 0.3
+// Device view-level: 0.6
+// Device view-level: 0.9
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 198 MB. Current time: 9/21/26, 6:46:44 PM IST
+// Device view-level: 1.2
+// Device view-level: 1.5
+// Device view-level: 1.8
+// Device view-level: 2.0
+// Device view-level: 2.3
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 197 MB. Current time: 9/21/26, 6:46:44 PM IST
+// Device view-level: 2.6
+// Device view-level: 2.9
+// Device view-level: 3.2
+// Device view-level: 3.5
+// Device view-level: 3.8
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 198 MB. Current time: 9/21/26, 6:46:46 PM IST
+// Device view-level: 4.1
+// Device view-level: 4.4
+// Device view-level: 4.7
+// Device view-level: 5.0
+// Device view-level: 5.3
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 196 MB. Current time: 9/21/26, 6:46:46 PM IST
+// Device view-level: 5.6
+// Device view-level: 5.8
+// Device view-level: 6.1
+// Device view-level: 6.4
+// Device view-level: 6.7
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 196 MB. Current time: 9/21/26, 6:46:47 PM IST
+// Device view-level: 7.0
+// Device view-level: 7.3
+// Device view-level: 7.6
+// Device view-level: 7.3
+// Device view-level: 7.0
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 195 MB. Current time: 9/21/26, 6:46:49 PM IST
+// Device view-level: 6.7
+// Device view-level: 6.4
+// Device view-level: 6.1
+// Device view-level: 6.4
+// Device view-level: 6.7
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 194 MB. Current time: 9/21/26, 6:46:49 PM IST
+// Device view-level: 7.0
+// Device view-level: 7.3
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 195 MB. Current time: 9/21/26, 6:46:50 PM IST
+// Device view-level: 7.0
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 196 MB. Current time: 9/21/26, 6:46:52 PM IST
+// Device view-level: 6.7
+// Device view-level: 6.4
+// Device view-level: 6.1
+// Device view-level: 5.8
+// Device view-level: 5.6
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 195 MB. Current time: 9/21/26, 6:46:52 PM IST
+// Device view-level: 5.3
+// Device view-level: 5.0
+// Device view-level: 4.7
+// Device view-level: 4.4
+// Device view-level: 4.1
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 195 MB. Current time: 9/21/26, 6:46:53 PM IST
+// Device view-level: 3.8
+// Device view-level: 3.5
+// Device view-level: 3.2
+// Device view-level: 2.9
+// Device view-level: 2.6
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 195 MB. Current time: 9/21/26, 6:46:53 PM IST
+// Device view-level: 2.3
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2024.2 (64-bit)
+# SW Build: 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build: 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build: 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Current time: Mon Sep 21 18:47:09 IST 2026
+# Process ID (PID): 39300
+# OS: Windows 11
+# User: sande
+# Project: restoring_square_root_pipelined
+# Part: xcvu9p-flga2104-3-e
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+com.google.protobuf.InvalidProtocolBufferException: Protocol message contained an invalid tag (zero). (See C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/vivado_pid39300.debug)
+*/
+// WARNING: HEventQueue.dispatchEvent() is taking  14652 ms.
+// Device view-level: 0.3
+// Elapsed time: 661 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "clk_constraint.xdc", 4); // o (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// Elapsed time: 16 seconds
+collapseTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design]", 19); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+expandTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design]", 19); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design, Report Utilization]", 29, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RESOURCE_UTILIZATION
+selectButton(RDIResource.BaseDialog_OK, "OK", "Report Utilization"); // a (RDIResource.BaseDialog_OK)
+dismissDialog("Report Utilization"); // a (dialog9)
+// Tcl Message: report_utilization -name utilization_1 
+// TclEventType: UTILIZATION_RESULT_GENERATED
+// HMemoryUtils.trashcanNow. Engine heap size: 3,922 MB. GUI used memory: 213 MB. Current time: 9/21/26, 6:58:04 PM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  1275 ms.
+selectButton(RDIResource.ProgressDialog_BACKGROUND, "Background", "Report Utilization"); // a (RDIResource.ProgressDialog_BACKGROUND)
+dismissDialog("Report Utilization"); // bh (Report Utilization Progress)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design, Report Power]", 30, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_POWER_ESTIMATION
+selectButton(PAResourceTtoZ.XPowerSettingsDialog_SAVE_THESE_SETTINGS_AND_RUN, "OK", "Report Power"); // a (PAResourceTtoZ.XPowerSettingsDialog_SAVE_THESE_SETTINGS_AND_RUN)
+// Run Command: PAResourceCommand.PACommandNames_RUN_POWER_ESTIMATION
+dismissDialog("Report Power"); // a (dialog10)
+// Tcl Message: report_power -name {power_1} 
+// Tcl Message: Command: report_power -name power_1 Running Vector-less Activity Propagation... 
+selectButton(RDIResource.ProgressDialog_BACKGROUND, "Background", "Power Analysis"); // a (RDIResource.ProgressDialog_BACKGROUND)
+// TclEventType: TIMING_RESULTS_STALE
+// Tcl Message:  Finished Running Vector-less Activity Propagation 
+// TclEventType: POWER_UPDATED
+// Tcl Message: 0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered. report_power completed successfully 
+dismissDialog("Power Analysis"); // bh (Power Analysis Progress)
+// Elapsed time: 141 seconds
+selectCodeEditor("clk_constraint.xdc", 352, 387); // ae (clk_constraint.xdc)

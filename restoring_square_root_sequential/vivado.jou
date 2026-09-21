@@ -35,3 +35,6 @@ open_run impl_1
 reset_run synth_1
 launch_runs impl_1 -jobs 21
 wait_on_run impl_1
+refresh_design
+report_utilization -name utilization_1
+report_power -name {power_1}

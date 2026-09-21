@@ -147,3 +147,11 @@ Restored from archive | CPU: 5.000000 secs | Memory: 0.000000 MB |
 Finished XDEF File Restore: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 6418.570 ; gain = 0.000
 refresh_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 6418.570 ; gain = 0.000
 ERROR: [Vivado 12-106] *** Exception: com.google.protobuf.InvalidProtocolBufferException: Protocol message contained an invalid tag (zero). (See C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/vivado_pid39300.debug)
+report_utilization -name utilization_1
+report_power -name {power_1}
+Command: report_power -name power_1
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
