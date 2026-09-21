@@ -137,3 +137,5 @@ Finished Running Vector-less Activity Propagation
 0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
 report_power completed successfully
 report_power: Time (s): cpu = 00:00:25 ; elapsed = 00:00:19 . Memory (MB): peak = 3928.414 ; gain = 9.688
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Sep 21 20:04:05 2026...

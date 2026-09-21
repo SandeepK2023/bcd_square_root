@@ -32,6 +32,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 6.0 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > seq_p16/run.tcl
@@ -44,6 +45,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 6.0 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > seq_p34/run.tcl
@@ -56,6 +58,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 6.0 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > comb_p7/run.tcl
@@ -68,6 +71,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 25.0 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > comb_p16/run.tcl
@@ -80,6 +84,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 50.0 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > comb_p34/run.tcl
@@ -92,6 +97,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 100.0 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > pipe_p7/run.tcl
@@ -104,6 +110,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 4.5 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > pipe_p16/run.tcl
@@ -116,6 +123,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 4.5 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 cat << 'EOF' > pipe_p34/run.tcl
@@ -128,6 +136,7 @@ source find_optimal_tclk_adaptive.tcl
 find_optimal_tclk_adaptive clk 4.5 0.000 0.010 50
 open_run impl_1
 report_utilization -file final_utilization.rpt
+report_power -file final_power.rpt
 EOF
 
 echo "All 9 project run directories configured successfully."

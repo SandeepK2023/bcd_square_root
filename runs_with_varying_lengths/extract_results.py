@@ -25,6 +25,10 @@ for arch, p, folder in dirs:
     luts = "N/A"
     ffs = "N/A"
     clbs = "N/A"
+    clk_pwr = "N/A"
+    logic_pwr = "N/A"
+    signal_pwr = "N/A"
+    io_pwr = "N/A"
     
     if os.path.exists(log_path):
         with open(log_path, "r", errors="ignore") as f:
@@ -46,29 +50,59 @@ for arch, p, folder in dirs:
         with open(rpt_path, "r", errors="ignore") as f:
             for line in f:
                 if "| CLB LUTs" in line:
-                    parts = [p.strip() for p in line.split("|")]
+                    parts = [p_str.strip() for p_str in line.split("|")]
                     if len(parts) > 3:
                         luts = parts[2]
                 elif "| CLB Registers" in line:
-                    parts = [p.strip() for p in line.split("|")]
+                    parts = [p_str.strip() for p_str in line.split("|")]
                     if len(parts) > 3:
                         ffs = parts[2]
                 elif "| CLB " in line and not "CLB LUTs" in line and not "CLB Registers" in line:
-                    parts = [p.strip() for p in line.split("|")]
+                    parts = [p_str.strip() for p_str in line.split("|")]
                     if len(parts) > 3 and parts[1] == "CLB":
                         clbs = parts[2]
 
-    results.append((arch, str(p), tclk, freq, wns, clbs, luts, ffs))
+    pwr_path = os.path.join(folder, "final_power.rpt")
+    if not os.path.exists(pwr_path) and os.path.exists(folder):
+        for root, dirs_list, files in os.walk(folder):
+            for file in files:
+                if file.endswith("power_routed.rpt"):
+                    pwr_path = os.path.join(root, file)
+                    break
+            if os.path.exists(pwr_path):
+                break
 
-print("=" * 105)
-print(f"{'Architecture':<15} | {'P':<4} | {'Optimal Tclk':<14} | {'Max Freq':<12} | {'Final WNS':<12} | {'CLBs':<8} | {'LUTs':<8} | {'FFs':<8}")
-print("-" * 105)
+    if os.path.exists(pwr_path):
+        with open(pwr_path, "r", errors="ignore") as f:
+            for line in f:
+                parts = [p_str.strip() for p_str in line.split("|")]
+                if len(parts) > 2:
+                    if parts[1] == "Clocks":
+                        clk_pwr = parts[2] + " W"
+                    elif parts[1] == "CLB Logic":
+                        logic_pwr = parts[2] + " W"
+                    elif parts[1] == "Signals":
+                        signal_pwr = parts[2] + " W"
+                    elif parts[1] == "I/O":
+                        io_pwr = parts[2] + " W"
+
+    results.append((arch, str(p), tclk, freq, wns, clbs, luts, ffs, clk_pwr, logic_pwr, signal_pwr, io_pwr))
+
+col_w = [14, 4, 13, 11, 11, 7, 7, 7, 10, 11, 11, 10]
+headers = ["Architecture", "P", "Optimal Tclk", "Max Freq", "Final WNS", "CLBs", "LUTs", "FFs", "Clk Pwr", "Logic Pwr", "Signal Pwr", "I/O Pwr"]
+
+total_len = sum(col_w) + 3 * (len(col_w) - 1)
+print("=" * total_len)
+header_str = " | ".join([f"{headers[i]:<{col_w[i]}}" for i in range(len(headers))])
+print(header_str)
+print("-" * total_len)
 for r in results:
-    print(f"{r[0]:<15} | {r[1]:<4} | {r[2]:<14} | {r[3]:<12} | {r[4]:<12} | {r[5]:<8} | {r[6]:<8} | {r[7]:<8}")
-print("=" * 105)
+    row_str = " | ".join([f"{r[i]:<{col_w[i]}}" for i in range(len(r))])
+    print(row_str)
+print("=" * total_len)
 
 with open("summary_results.csv", "w") as f_csv:
-    f_csv.write("Architecture,P,Optimal_Tclk,Max_Freq,Final_WNS,CLBs,LUTs,FFs\n")
+    f_csv.write("Architecture,P,Optimal_Tclk,Max_Freq,Final_WNS,CLBs,LUTs,FFs,Clk_Power,Logic_Power,Signal_Power,IO_Power\n")
     for r in results:
         f_csv.write(",".join(r) + "\n")
 print("Saved summary to summary_results.csv")
@@ -82,14 +116,15 @@ html_content = """<!DOCTYPE html>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background-color: #f8fafc; color: #1e293b; padding: 30px; }
   h2 { color: #0f172a; margin-bottom: 8px; }
   p { color: #64748b; margin-top: 0; margin-bottom: 20px; }
-  table { border-collapse: collapse; width: 100%; max-width: 1000px; background: #ffffff; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
-  th { background-color: #1e293b; color: #ffffff; text-align: center; padding: 12px 16px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
-  td { padding: 12px 16px; text-align: center; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; max-width: 1200px; background: #ffffff; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
+  th { background-color: #1e293b; color: #ffffff; text-align: center; padding: 12px 14px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; }
+  td { padding: 12px 14px; text-align: center; border-bottom: 1px solid #e2e8f0; font-size: 13px; }
   tr:nth-child(even) { background-color: #f1f5f9; }
   tr:hover { background-color: #e2e8f0; }
   .arch { font-weight: 600; text-align: left; }
   .tclk { font-weight: 600; color: #2563eb; }
   .freq { font-weight: 600; color: #16a34a; }
+  .pwr { font-weight: 500; color: #7c3aed; }
 </style>
 </head>
 <body>
@@ -106,6 +141,10 @@ html_content = """<!DOCTYPE html>
       <th>CLBs</th>
       <th>CLB LUTs</th>
       <th>CLB Registers</th>
+      <th>Clk Power</th>
+      <th>Logic Power</th>
+      <th>Signal Power</th>
+      <th>I/O Power</th>
     </tr>
   </thead>
   <tbody>
@@ -121,6 +160,10 @@ for r in results:
       <td>{r[5]}</td>
       <td>{r[6]}</td>
       <td>{r[7]}</td>
+      <td class="pwr">{r[8]}</td>
+      <td class="pwr">{r[9]}</td>
+      <td class="pwr">{r[10]}</td>
+      <td class="pwr">{r[11]}</td>
     </tr>\n"""
 
 html_content += """  </tbody>
