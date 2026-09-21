@@ -3,8 +3,8 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sun Sep 20 11:12:13 2026
-# Process ID         : 37196
+# Start of session at: Sun Sep 20 12:16:25 2026
+# Process ID         : 23324
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1
 # Command line       : vivado.exe -log bcd_sqrt_comb_registered.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_comb_registered.tcl
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.vds
@@ -19,9 +19,10 @@
 # Host memory        : 33945 MB
 # Swap memory        : 6442 MB
 # Total Virtual      : 40388 MB
-# Available Virtual  : 15146 MB
+# Available Virtual  : 10911 MB
 #-----------------------------------------------------------
 source bcd_sqrt_comb_registered.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 414.105 ; gain = 116.566
 Command: read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp}
 INFO: [Vivado 12-5825] Read reference checkpoint from C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
@@ -35,9 +36,9 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 26748
+INFO: [Synth 8-7075] Helper process launched with PID 22136
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1856.816 ; gain = 367.406
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1856.008 ; gain = 367.270
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_registered' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
 INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_top' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
@@ -149,36 +150,36 @@ WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage is either un
 WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage is either unconnected or has no load
 WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 1976.160 ; gain = 486.750
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1976.059 ; gain = 487.320
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 1976.160 ; gain = 486.750
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1976.059 ; gain = 487.320
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 1976.160 ; gain = 486.750
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1976.059 ; gain = 487.320
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.120 . Memory (MB): peak = 1976.160 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.080 . Memory (MB): peak = 1976.059 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
 Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
-create_clock: Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 2113.469 ; gain = 17.883
+create_clock: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2110.418 ; gain = 18.750
 Finished Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2113.469 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2110.418 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.063 . Memory (MB): peak = 2113.469 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 2110.418 ; gain = 0.000
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:53 ; elapsed = 00:01:07 . Memory (MB): peak = 2113.469 ; gain = 624.059
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 2110.418 ; gain = 621.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -186,16 +187,16 @@ Start Loading Part and Timing Information
 Loading part: xcvu9p-flga2104-3-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:53 ; elapsed = 00:01:07 . Memory (MB): peak = 2113.469 ; gain = 624.059
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 2110.418 ; gain = 621.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:53 ; elapsed = 00:01:08 . Memory (MB): peak = 2113.469 ; gain = 624.059
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 2110.418 ; gain = 621.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:56 ; elapsed = 00:01:11 . Memory (MB): peak = 2113.469 ; gain = 624.059
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 2110.418 ; gain = 621.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -276,25 +277,25 @@ WARNING: [Synth 8-7129] Port r_in[30] in module bcd_sqrt_comb_stage is either un
 WARNING: [Synth 8-7129] Port r_in[29] in module bcd_sqrt_comb_stage is either unconnected or has no load
 WARNING: [Synth 8-7129] Port r_in[28] in module bcd_sqrt_comb_stage is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:55 ; elapsed = 00:02:25 . Memory (MB): peak = 2204.676 ; gain = 715.266
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 2205.449 ; gain = 716.711
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:19 ; elapsed = 00:03:00 . Memory (MB): peak = 2563.562 ; gain = 1074.152
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:03 ; elapsed = 00:01:09 . Memory (MB): peak = 2565.613 ; gain = 1076.875
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:03:19 ; elapsed = 00:04:20 . Memory (MB): peak = 2860.520 ; gain = 1371.109
+Finished Timing Optimization : Time (s): cpu = 00:01:33 ; elapsed = 00:01:39 . Memory (MB): peak = 2859.945 ; gain = 1371.207
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:03:26 ; elapsed = 00:04:31 . Memory (MB): peak = 3085.840 ; gain = 1596.430
+Finished Technology Mapping : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 3084.859 ; gain = 1596.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -312,37 +313,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:03:36 ; elapsed = 00:04:43 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Finished IO Insertion : Time (s): cpu = 00:01:41 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:03:36 ; elapsed = 00:04:43 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:41 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:37 ; elapsed = 00:04:44 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:42 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:03:38 ; elapsed = 00:04:45 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:42 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:03:38 ; elapsed = 00:04:45 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:42 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:03:38 ; elapsed = 00:04:45 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:42 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -372,18 +373,18 @@ Report Cell Usage:
 |12    |OBUF   |    56|
 +------+-------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:03:38 ; elapsed = 00:04:45 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:42 ; elapsed = 00:01:49 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 21 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:03:02 ; elapsed = 00:04:25 . Memory (MB): peak = 3101.699 ; gain = 1474.980
-Synthesis Optimization Complete : Time (s): cpu = 00:03:39 ; elapsed = 00:04:47 . Memory (MB): peak = 3101.699 ; gain = 1612.289
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:26 ; elapsed = 00:01:41 . Memory (MB): peak = 3101.438 ; gain = 1478.340
+Synthesis Optimization Complete : Time (s): cpu = 00:01:43 ; elapsed = 00:01:50 . Memory (MB): peak = 3101.438 ; gain = 1612.699
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.165 . Memory (MB): peak = 3101.699 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.073 . Memory (MB): peak = 3101.438 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 176 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3101.699 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3101.438 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 26 instances were transformed.
   BUFG => BUFGCE: 1 instance 
@@ -393,8 +394,8 @@ Synth Design complete | Checksum: dd9d9c69
 INFO: [Common 17-83] Releasing license: Synthesis
 80 Infos, 43 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:04:02 ; elapsed = 00:05:22 . Memory (MB): peak = 3101.699 ; gain = 2686.938
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 3101.699 ; gain = 0.000
+synth_design: Time (s): cpu = 00:01:57 ; elapsed = 00:02:09 . Memory (MB): peak = 3101.438 ; gain = 2685.926
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 3101.438 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_comb_registered_utilization_synth.rpt -pb bcd_sqrt_comb_registered_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sun Sep 20 11:17:43 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Sep 20 12:18:43 2026...
