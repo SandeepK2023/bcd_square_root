@@ -28,7 +28,7 @@ module tb_bcd_sqrt_pipe;
     begin
         @(posedge clk);
         radicand_in = test_v;
-        repeat(7) @(posedge clk);
+        repeat(6) @(posedge clk);
         #1;
         $display("=======================================================");
         $display("Input Radicand v = 0.%h", test_v);

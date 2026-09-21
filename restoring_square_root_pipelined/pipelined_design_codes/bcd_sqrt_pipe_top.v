@@ -10,15 +10,7 @@ module bcd_sqrt_pipe_top #(
     output reg  [4*(P+2)-1:0]   rem_out
 );
 
-    reg [4*P-1:0] r_radicand;
-    always @(posedge clk or negedge rst_n) begin
-        if (!rst_n)
-            r_radicand <= { (4*P){1'b0} };
-        else
-            r_radicand <= radicand_in;
-    end
-
-    wire [7:0] v_top2 = r_radicand[4*P-1 : 4*(P-2)];
+    wire [7:0] v_top2 = radicand_in[4*P-1 : 4*(P-2)];
 
     wire [3:0] y1;
     bcd_lut_root u_lut (
@@ -42,7 +34,7 @@ module bcd_sqrt_pipe_top #(
         .bout ()
     );
 
-    wire [4*(P+2)-1:0] r1 = {4'd0, diff_s1, r_radicand[4*(P-2)-1:0], 4'd0};
+    wire [4*(P+2)-1:0] r1 = {4'd0, diff_s1, radicand_in[4*(P-2)-1:0], 4'd0};
 
     reg [3:0]         pipe_y_1;
     reg [4*(P+2)-1:0] pipe_r_1;
