@@ -48,6 +48,7 @@ module bcd_sqrt_top #(
 
     wire sc_flag;
     bcd_special_case_sc u_sc (
+        .step   (step),
         .w0     (reg_w[4*(P+1)-1 : 4*P]),
         .w1     (reg_w[4*P-1 : 4*(P-1)]),
         .w2     (reg_w[4*(P-1)-1 : 4*(P-2)]),

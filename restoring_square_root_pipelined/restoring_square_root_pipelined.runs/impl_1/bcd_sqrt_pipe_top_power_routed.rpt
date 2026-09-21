@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date             : Mon Sep 21 15:45:53 2026
+| Date             : Mon Sep 21 18:34:33 2026
 | Host             : KS running 64-bit major release  (build 9200)
 | Command          : report_power -file bcd_sqrt_pipe_top_power_routed.rpt -pb bcd_sqrt_pipe_top_power_summary_routed.pb -rpx bcd_sqrt_pipe_top_power_routed.rpx
 | Design           : bcd_sqrt_pipe_top
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.869        |
+| Total On-Chip Power (W)  | 2.875        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.296        |
+| Dynamic (W)              | 0.301        |
 | Device Static (W)        | 2.573        |
 | Effective TJA (C/W)      | 0.5          |
 | Max Ambient (C)          | 98.4         |
@@ -53,16 +53,16 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.010 |        3 |       --- |             --- |
-| CLB Logic      |     0.047 |     2933 |       --- |             --- |
-|   LUT as Logic |     0.044 |     2243 |   1182240 |            0.19 |
+| CLB Logic      |     0.046 |     2933 |       --- |             --- |
+|   LUT as Logic |     0.043 |     2228 |   1182240 |            0.19 |
 |   CARRY8       |     0.003 |      143 |    147780 |            0.10 |
 |   Register     |    <0.001 |      221 |   2364480 |           <0.01 |
 |   Others       |     0.000 |       71 |       --- |             --- |
 |   F7/F8 Muxes  |     0.000 |       12 |   1182240 |           <0.01 |
-| Signals        |     0.047 |     2279 |       --- |             --- |
+| Signals        |     0.054 |     2278 |       --- |             --- |
 | I/O            |     0.191 |       82 |       832 |            9.86 |
 | Static Power   |     2.573 |          |           |                 |
-| Total          |     2.869 |          |           |                 |
+| Total          |     2.875 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -72,14 +72,14 @@ Table of Contents
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source     | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint     |       0.900 |     0.969 |       0.116 |      0.853 |       NA    | Unspecified | NA         |
+| Vccint     |       0.900 |     0.976 |       0.123 |      0.853 |       NA    | Unspecified | NA         |
 | Vccint_io  |       0.900 |     0.280 |       0.009 |      0.271 |       NA    | Unspecified | NA         |
 | Vccbram    |       0.900 |     0.016 |       0.000 |      0.016 |       NA    | Unspecified | NA         |
 | Vccaux     |       1.800 |     0.650 |       0.000 |      0.650 |       NA    | Unspecified | NA         |
 | Vccaux_io  |       1.800 |     0.214 |       0.029 |      0.185 |       NA    | Unspecified | NA         |
 | Vcco33     |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25     |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco18     |       1.800 |     0.073 |       0.073 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18     |       1.800 |     0.073 |       0.072 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco15     |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco135    |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12     |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -141,37 +141,39 @@ Table of Contents
 3.1 By Hierarchy
 ----------------
 
-+-------------------+-----------+
-| Name              | Power (W) |
-+-------------------+-----------+
-| bcd_sqrt_pipe_top |     0.296 |
-|   u_stage2        |     0.009 |
-|     u_div         |     0.005 |
-|     u_sub_r       |     0.002 |
-|   u_stage3        |     0.011 |
-|     u_div         |     0.005 |
-|     u_sub_l       |     0.002 |
-|     u_sub_r       |     0.003 |
-|   u_stage4        |     0.015 |
-|     u_div         |     0.008 |
-|     u_mult_r      |     0.001 |
-|     u_sub_l       |     0.002 |
-|     u_sub_r       |     0.003 |
-|   u_stage5        |     0.018 |
-|     u_div         |     0.010 |
-|     u_mult_l      |     0.001 |
-|       u_sub_pp    |     0.001 |
-|     u_mult_r      |     0.002 |
-|       u_sub_pp    |     0.002 |
-|     u_sub_l       |     0.002 |
-|     u_sub_r       |     0.003 |
-|   u_stage6        |     0.021 |
-|     u_div         |     0.012 |
-|     u_mult_l      |     0.001 |
-|     u_mult_r      |     0.002 |
-|       u_sub_pp    |     0.002 |
-|     u_sub_l       |     0.002 |
-|     u_sub_r       |     0.004 |
-+-------------------+-----------+
++--------------------------------------------+-----------+
+| Name                                       | Power (W) |
++--------------------------------------------+-----------+
+| bcd_sqrt_pipe_top                          |     0.301 |
+|   gen_pipe_stage[2].gen_first_pipe.u_stage |     0.009 |
+|     u_div                                  |     0.005 |
+|     u_sub_r                                |     0.002 |
+|   gen_pipe_stage[3].gen_other_pipe.u_stage |     0.011 |
+|     u_div                                  |     0.005 |
+|     u_sub_l                                |     0.002 |
+|     u_sub_r                                |     0.003 |
+|   gen_pipe_stage[4].gen_other_pipe.u_stage |     0.014 |
+|     u_div                                  |     0.008 |
+|     u_mult_r                               |     0.001 |
+|       u_sub_pp                             |     0.001 |
+|     u_sub_l                                |     0.002 |
+|     u_sub_r                                |     0.003 |
+|   gen_pipe_stage[5].gen_other_pipe.u_stage |     0.018 |
+|     u_div                                  |     0.009 |
+|     u_mult_l                               |     0.001 |
+|       u_sub_pp                             |     0.001 |
+|     u_mult_r                               |     0.002 |
+|       u_sub_pp                             |     0.001 |
+|     u_sub_l                                |     0.002 |
+|     u_sub_r                                |     0.003 |
+|   gen_pipe_stage[6].gen_other_pipe.u_stage |     0.021 |
+|     u_div                                  |     0.011 |
+|     u_mult_l                               |     0.001 |
+|       u_sub_pp                             |     0.001 |
+|     u_mult_r                               |     0.002 |
+|       u_sub_pp                             |     0.002 |
+|     u_sub_l                                |     0.002 |
+|     u_sub_r                                |     0.003 |
++--------------------------------------------+-----------+
 
 

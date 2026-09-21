@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Sun Sep 13 12:37:01 2026
+| Date         : Mon Sep 21 18:50:10 2026
 | Host         : KS running 64-bit major release  (build 9200)
 | Command      : report_utilization -file bcd_sqrt_top_utilization_synth.rpt -pb bcd_sqrt_top_utilization_synth.pb
 | Design       : bcd_sqrt_top
@@ -35,8 +35,8 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               |  766 |     0 |          0 |   1182240 |  0.06 |
-|   LUT as Logic          |  766 |     0 |          0 |   1182240 |  0.06 |
+| CLB LUTs*               |  806 |     0 |          0 |   1182240 |  0.07 |
+|   LUT as Logic          |  806 |     0 |          0 |   1182240 |  0.07 |
 |   LUT as Memory         |    0 |     0 |          0 |    591840 |  0.00 |
 | CLB Registers           |   63 |     0 |          0 |   2364480 | <0.01 |
 |   Register as Flip Flop |   63 |     0 |          0 |   2364480 | <0.01 |
@@ -159,13 +159,13 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT6     |  392 |                 CLB |
-| LUT5     |  171 |                 CLB |
-| LUT4     |  112 |                 CLB |
-| LUT2     |   65 |                 CLB |
-| LUT3     |   62 |                 CLB |
+| LUT6     |  413 |                 CLB |
+| LUT5     |  212 |                 CLB |
+| LUT4     |  110 |                 CLB |
 | FDCE     |   61 |            Register |
+| LUT3     |   56 |                 CLB |
 | OBUF     |   54 |                 I/O |
+| LUT2     |   50 |                 CLB |
 | CARRY8   |   33 |                 CLB |
 | INBUF    |   27 |                 I/O |
 | IBUFCTRL |   27 |              Others |

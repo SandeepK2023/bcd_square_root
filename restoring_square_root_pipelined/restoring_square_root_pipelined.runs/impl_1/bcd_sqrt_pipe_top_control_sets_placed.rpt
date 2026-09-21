@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Mon Sep 21 15:44:20 2026
+| Date         : Mon Sep 21 18:33:01 2026
 | Host         : KS running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file bcd_sqrt_pipe_top_control_sets_placed.rpt
 | Design       : bcd_sqrt_pipe_top
@@ -59,7 +59,7 @@ Table of Contents
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | No           | No                    | No                     |               0 |            0 |
-| No           | No                    | Yes                    |             221 |          115 |
+| No           | No                    | Yes                    |             221 |           99 |
 | No           | Yes                   | No                     |               0 |            0 |
 | Yes          | No                    | No                     |               0 |            0 |
 | Yes          | No                    | Yes                    |               0 |            0 |
@@ -73,7 +73,7 @@ Table of Contents
 +----------------+---------------+-------------------+------------------+----------------+--------------+
 |  Clock Signal  | Enable Signal |  Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
 +----------------+---------------+-------------------+------------------+----------------+--------------+
-|  clk_IBUF_BUFG |               | rst_n_IBUF_inst/O |              115 |            221 |         1.92 |
+|  clk_IBUF_BUFG |               | rst_n_IBUF_inst/O |               99 |            221 |         2.23 |
 +----------------+---------------+-------------------+------------------+----------------+--------------+
 
 

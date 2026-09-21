@@ -6,8 +6,8 @@ module bcd_sqrt_pipe_top #(
     input  wire                 clk,
     input  wire                 rst_n,
     input  wire [4*P-1:0]       radicand_in,
-    output reg  [4*P-1:0]       root_out,
-    output reg  [4*(P+2)-1:0]   rem_out
+    output wire [4*P-1:0]       root_out,
+    output wire [4*(P+2)-1:0]   rem_out
 );
 
     wire [7:0] v_top2 = radicand_in[4*P-1 : 4*(P-2)];
@@ -49,116 +49,44 @@ module bcd_sqrt_pipe_top #(
         end
     end
 
-    wire [7:0]         comb_y_2;
-    wire [4*(P+2)-1:0] comb_r_2;
+    genvar k;
+    generate
+        for (k = 2; k <= P; k = k + 1) begin : gen_pipe_stage
+            wire [4*k-1:0]       comb_y;
+            wire [4*(P+2)-1:0]   comb_r;
 
-    bcd_sqrt_comb_stage #(.P(P), .K(2)) u_stage2 (
-        .r_in  (pipe_r_1),
-        .y_in  (pipe_y_1),
-        .y_out (comb_y_2),
-        .r_out (comb_r_2)
-    );
+            if (k == 2) begin : gen_first_pipe
+                bcd_sqrt_comb_stage #(.P(P), .K(k)) u_stage (
+                    .r_in  (pipe_r_1),
+                    .y_in  (pipe_y_1),
+                    .y_out (comb_y),
+                    .r_out (comb_r)
+                );
+            end else begin : gen_other_pipe
+                bcd_sqrt_comb_stage #(.P(P), .K(k)) u_stage (
+                    .r_in  (gen_pipe_stage[k-1].r_pipe_r),
+                    .y_in  (gen_pipe_stage[k-1].r_pipe_y),
+                    .y_out (comb_y),
+                    .r_out (comb_r)
+                );
+            end
 
-    reg [7:0]         pipe_y_2;
-    reg [4*(P+2)-1:0] pipe_r_2;
+            reg [4*k-1:0]       r_pipe_y;
+            reg [4*(P+2)-1:0]   r_pipe_r;
 
-    always @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
-            pipe_y_2 <= 8'd0;
-            pipe_r_2 <= { (4*(P+2)){1'b0} };
-        end else begin
-            pipe_y_2 <= comb_y_2;
-            pipe_r_2 <= comb_r_2;
+            always @(posedge clk or negedge rst_n) begin
+                if (!rst_n) begin
+                    r_pipe_y <= { (4*k){1'b0} };
+                    r_pipe_r <= { (4*(P+2)){1'b0} };
+                end else begin
+                    r_pipe_y <= comb_y;
+                    r_pipe_r <= comb_r;
+                end
+            end
         end
-    end
+    endgenerate
 
-    wire [11:0]        comb_y_3;
-    wire [4*(P+2)-1:0] comb_r_3;
-
-    bcd_sqrt_comb_stage #(.P(P), .K(3)) u_stage3 (
-        .r_in  (pipe_r_2),
-        .y_in  (pipe_y_2),
-        .y_out (comb_y_3),
-        .r_out (comb_r_3)
-    );
-
-    reg [11:0]        pipe_y_3;
-    reg [4*(P+2)-1:0] pipe_r_3;
-
-    always @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
-            pipe_y_3 <= 12'd0;
-            pipe_r_3 <= { (4*(P+2)){1'b0} };
-        end else begin
-            pipe_y_3 <= comb_y_3;
-            pipe_r_3 <= comb_r_3;
-        end
-    end
-
-    wire [15:0]        comb_y_4;
-    wire [4*(P+2)-1:0] comb_r_4;
-
-    bcd_sqrt_comb_stage #(.P(P), .K(4)) u_stage4 (
-        .r_in  (pipe_r_3),
-        .y_in  (pipe_y_3),
-        .y_out (comb_y_4),
-        .r_out (comb_r_4)
-    );
-
-    reg [15:0]        pipe_y_4;
-    reg [4*(P+2)-1:0] pipe_r_4;
-
-    always @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
-            pipe_y_4 <= 16'd0;
-            pipe_r_4 <= { (4*(P+2)){1'b0} };
-        end else begin
-            pipe_y_4 <= comb_y_4;
-            pipe_r_4 <= comb_r_4;
-        end
-    end
-
-    wire [19:0]        comb_y_5;
-    wire [4*(P+2)-1:0] comb_r_5;
-
-    bcd_sqrt_comb_stage #(.P(P), .K(5)) u_stage5 (
-        .r_in  (pipe_r_4),
-        .y_in  (pipe_y_4),
-        .y_out (comb_y_5),
-        .r_out (comb_r_5)
-    );
-
-    reg [19:0]        pipe_y_5;
-    reg [4*(P+2)-1:0] pipe_r_5;
-
-    always @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
-            pipe_y_5 <= 20'd0;
-            pipe_r_5 <= { (4*(P+2)){1'b0} };
-        end else begin
-            pipe_y_5 <= comb_y_5;
-            pipe_r_5 <= comb_r_5;
-        end
-    end
-
-    wire [23:0]        comb_y_6;
-    wire [4*(P+2)-1:0] comb_r_6;
-
-    bcd_sqrt_comb_stage #(.P(P), .K(6)) u_stage6 (
-        .r_in  (pipe_r_5),
-        .y_in  (pipe_y_5),
-        .y_out (comb_y_6),
-        .r_out (comb_r_6)
-    );
-
-    always @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
-            root_out <= { (4*P){1'b0} };
-            rem_out  <= { (4*(P+2)){1'b0} };
-        end else begin
-            root_out <= comb_y_6;
-            rem_out  <= comb_r_6;
-        end
-    end
+    assign root_out = gen_pipe_stage[P].r_pipe_y;
+    assign rem_out  = gen_pipe_stage[P].r_pipe_r;
 
 endmodule
