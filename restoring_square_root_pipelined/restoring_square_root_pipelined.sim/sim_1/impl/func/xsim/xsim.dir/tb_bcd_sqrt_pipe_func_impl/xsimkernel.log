@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_bcd_sqrt_pipe_func_impl/xsimk.exe -simmode gui -wdb tb_bcd_sqrt_pipe_func_impl.wdb -simrunnum 0 -socket 51243
+Design successfully loaded
+Design Loading Memory Usage: 42692 KB (Peak: 42692 KB)
+Design Loading CPU Usage: 577 ms
+Simulation completed
+Simulation Memory Usage: 45236 KB (Peak: 45236 KB)
+Simulation CPU Usage: 827 ms

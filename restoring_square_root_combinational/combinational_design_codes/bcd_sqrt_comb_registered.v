@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module bcd_sqrt_comb_registered #(
-    parameter P = 6
+    parameter P = 7
 )(
     input  wire                 clk,
     input  wire [4*P-1:0]       radicand_in,

@@ -127,6 +127,20 @@ proc find_optimal_tclk_adaptive { {clk_port "clk"} {initial_tclk 23.603} {target
         set cur_tclk $next_tclk
     }
 
+    if {$cur_tclk != $best_period || $wns < 0.0} {
+        puts [format "\nFinalizing implementation at Optimal Tclk = %.3f ns..." $best_period]
+        if {$constr_file != ""} {
+            set fh [open $constr_file w]
+            puts $fh [format "create_clock -period %.3f -name clk \[get_ports %s\]" $best_period $clk_port]
+            close $fh
+        }
+        reset_run impl_1
+        launch_runs impl_1 -to_step route_design
+        wait_on_run impl_1
+        close_design -quiet
+        open_run impl_1
+    }
+
     set fmax [expr {1000.0 / $best_period}]
     puts "---------------------------------------------------------"
     puts [format "Optimal Tclk : %.3f ns" $best_period]

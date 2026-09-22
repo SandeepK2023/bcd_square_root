@@ -1,90 +1,118 @@
 import os
 import re
+import glob
 
 dirs = [
-    ("Sequential", 7, "seq_p7"),
-    ("Sequential", 16, "seq_p16"),
-    ("Sequential", 34, "seq_p34"),
-    ("Combinational", 7, "comb_p7"),
+    # ("Sequential",    7,  "seq_p7"),   # P=7 extracted separately via extract_results_p7.py
+    ("Sequential",    16, "seq_p16"),
+    ("Sequential",    34, "seq_p34"),
+    # ("Combinational", 7,  "comb_p7"),  # P=7 extracted separately via extract_results_p7.py
     ("Combinational", 16, "comb_p16"),
     ("Combinational", 34, "comb_p34"),
-    ("Pipelined", 7, "pipe_p7"),
-    ("Pipelined", 16, "pipe_p16"),
-    ("Pipelined", 34, "pipe_p34")
+    # ("Pipelined",     7,  "pipe_p7"),  # P=7 extracted separately via extract_results_p7.py
+    ("Pipelined",     16, "pipe_p16"),
+    ("Pipelined",     34, "pipe_p34")
 ]
+
+def parse_utilization(rpt_path):
+    luts = clbs = ffs = "N/A"
+    if not os.path.exists(rpt_path):
+        return luts, ffs, clbs
+    with open(rpt_path, "r", errors="ignore") as f:
+        for line in f:
+            line = line.rstrip()
+            if not line.startswith("|"):
+                continue
+            if luts == "N/A":
+                m = re.match(r"\|\s*CLB LUTs\s*\|\s*(\d+)", line)
+                if m:
+                    luts = m.group(1)
+                    continue
+            if ffs == "N/A":
+                m = re.match(r"\|\s*CLB Registers\s*\|\s*(\d+)", line)
+                if m:
+                    ffs = m.group(1)
+                    continue
+            if clbs == "N/A":
+                m = re.match(r"\|\s*CLB\s*\|\s*(\d+)", line)
+                if m:
+                    clbs = m.group(1)
+            if luts != "N/A" and ffs != "N/A" and clbs != "N/A":
+                break
+    return luts, ffs, clbs
+
+def parse_power(pwr_path):
+    clk_pwr = logic_pwr = signal_pwr = io_pwr = "N/A"
+    if not os.path.exists(pwr_path):
+        return clk_pwr, logic_pwr, signal_pwr, io_pwr
+    with open(pwr_path, "r", errors="ignore") as f:
+        for line in f:
+            line = line.rstrip()
+            if not line.startswith("|"):
+                continue
+            parts = [p.strip() for p in line.split("|")]
+            if len(parts) < 3:
+                continue
+            lbl = parts[1]
+            val = parts[2]
+            if not re.match(r"[0-9<]", val):
+                continue
+            if lbl == "Clocks":
+                clk_pwr = val + " W"
+            elif lbl == "CLB Logic":
+                logic_pwr = val + " W"
+            elif lbl == "Signals":
+                signal_pwr = val + " W"
+            elif lbl == "I/O":
+                io_pwr = val + " W"
+    return clk_pwr, logic_pwr, signal_pwr, io_pwr
 
 results = []
 
 for arch, p, folder in dirs:
     log_path = os.path.join(folder, "run.log")
+    if not os.path.exists(log_path):
+        v_log = os.path.join(folder, "vivado.log")
+        if os.path.exists(v_log):
+            log_path = v_log
+
     rpt_path = os.path.join(folder, "final_utilization.rpt")
-    
-    tclk = "N/A"
-    wns = "N/A"
-    freq = "N/A"
-    luts = "N/A"
-    ffs = "N/A"
-    clbs = "N/A"
-    clk_pwr = "N/A"
-    logic_pwr = "N/A"
-    signal_pwr = "N/A"
-    io_pwr = "N/A"
-    
+    if not os.path.exists(rpt_path):
+        matches = glob.glob(os.path.join(folder, "**", "*utilization_placed.rpt"), recursive=True)
+        if not matches:
+            matches = glob.glob(os.path.join(folder, "**", "*utilization*.rpt"), recursive=True)
+        rpt_path = matches[0] if matches else rpt_path
+
+    tclk = wns = freq = "N/A"
+    latest_iter_info = None
+
     if os.path.exists(log_path):
         with open(log_path, "r", errors="ignore") as f:
             for line in f:
-                if "Optimal Tclk :" in line:
-                    m = re.search(r"Optimal Tclk\s*:\s*([0-9\.]+)\s*ns", line)
-                    if m:
-                        tclk = m.group(1) + " ns"
-                elif "Final WNS    :" in line:
-                    m = re.search(r"Final WNS\s*:\s*([+\-0-9\.]+)\s*ns", line)
-                    if m:
-                        wns = m.group(1) + " ns"
-                elif "Max Freq     :" in line:
-                    m = re.search(r"Max Freq\s*:\s*([0-9\.]+)\s*MHz", line)
-                    if m:
-                        freq = m.group(1) + " MHz"
-                        
-    if os.path.exists(rpt_path):
-        with open(rpt_path, "r", errors="ignore") as f:
-            for line in f:
-                if "| CLB LUTs" in line:
-                    parts = [p_str.strip() for p_str in line.split("|")]
-                    if len(parts) > 3:
-                        luts = parts[2]
-                elif "| CLB Registers" in line:
-                    parts = [p_str.strip() for p_str in line.split("|")]
-                    if len(parts) > 3:
-                        ffs = parts[2]
-                elif "| CLB " in line and not "CLB LUTs" in line and not "CLB Registers" in line:
-                    parts = [p_str.strip() for p_str in line.split("|")]
-                    if len(parts) > 3 and parts[1] == "CLB":
-                        clbs = parts[2]
+                m_iter = re.search(r"Iteration\s+(\d+)\s+Result:\s*Tclk\s*=\s*([0-9.]+)\s*ns\s*\|\s*Routed WNS\s*=\s*([+\-0-9.]+)\s*ns", line)
+                if m_iter:
+                    latest_iter_info = (m_iter.group(2) + " ns", m_iter.group(3) + " ns", f"iter {m_iter.group(1)}")
+                m = re.search(r"Optimal Tclk\s*:\s*([0-9.]+)\s*ns", line)
+                if m:
+                    tclk = m.group(1) + " ns"
+                m = re.search(r"Final WNS\s*:\s*([+\-0-9.]+)\s*ns", line)
+                if m:
+                    wns = m.group(1) + " ns"
+                m = re.search(r"Max Freq\s*:\s*([0-9.]+)\s*MHz", line)
+                if m:
+                    freq = m.group(1) + " MHz"
+        if tclk == "N/A" and latest_iter_info:
+            tclk = f"{latest_iter_info[0]} ({latest_iter_info[2]})"
+            wns = latest_iter_info[1]
+
+    luts, ffs, clbs = parse_utilization(rpt_path)
 
     pwr_path = os.path.join(folder, "final_power.rpt")
-    if not os.path.exists(pwr_path) and os.path.exists(folder):
-        for root, dirs_list, files in os.walk(folder):
-            for file in files:
-                if file.endswith("power_routed.rpt"):
-                    pwr_path = os.path.join(root, file)
-                    break
-            if os.path.exists(pwr_path):
-                break
+    if not os.path.exists(pwr_path):
+        matches = glob.glob(os.path.join(folder, "**", "*power_routed.rpt"), recursive=True)
+        pwr_path = matches[0] if matches else pwr_path
 
-    if os.path.exists(pwr_path):
-        with open(pwr_path, "r", errors="ignore") as f:
-            for line in f:
-                parts = [p_str.strip() for p_str in line.split("|")]
-                if len(parts) > 2:
-                    if parts[1] == "Clocks":
-                        clk_pwr = parts[2] + " W"
-                    elif parts[1] == "CLB Logic":
-                        logic_pwr = parts[2] + " W"
-                    elif parts[1] == "Signals":
-                        signal_pwr = parts[2] + " W"
-                    elif parts[1] == "I/O":
-                        io_pwr = parts[2] + " W"
+    clk_pwr, logic_pwr, signal_pwr, io_pwr = parse_power(pwr_path)
 
     results.append((arch, str(p), tclk, freq, wns, clbs, luts, ffs, clk_pwr, logic_pwr, signal_pwr, io_pwr))
 

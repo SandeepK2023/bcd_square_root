@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module bcd_sqrt_comb_stage #(
-    parameter P = 6,
+    parameter P = 7,
     parameter K = 2
 )(
     input  wire [4*(P+2)-1:0]   r_in,
@@ -68,13 +68,21 @@ module bcd_sqrt_comb_stage #(
         .prod (prod_right)
     );
 
-    wire [4*(P+2)-1:0] sub_op_left  = {prod_left,  {(P - K){4'd0}}};
-    wire [4*(P+2)-1:0] sub_op_right = {prod_right, {(P - K){4'd0}}};
+    wire [4*(P+2)-1:0] sub_op_left;
+    wire [4*(P+2)-1:0] sub_op_right;
+    generate
+        if (P > K) begin : gen_pad
+            assign sub_op_left  = {prod_left,  {(P - K){4'd0}}};
+            assign sub_op_right = {prod_right, {(P - K){4'd0}}};
+        end else begin : gen_no_pad
+            assign sub_op_left  = prod_left;
+            assign sub_op_right = prod_right;
+        end
+    endgenerate
 
     wire [4*(P+2)-1:0] diff_left;
-    wire               borrow_left;
     wire [4*(P+2)-1:0] diff_right;
-    wire               borrow_right;
+    wire               borrow_left;
 
     bcd_sub_n #(.DIGITS(P+2)) u_sub_l (
         .a    (r_x10),
@@ -89,11 +97,11 @@ module bcd_sqrt_comb_stage #(
         .b    (sub_op_right),
         .bin  (1'b0),
         .diff (diff_right),
-        .bout (borrow_right)
+        .bout ()
     );
 
-    wire [3:0]         sel_digit = borrow_left ? cand_right : cand_left;
-    wire [4*(P+2)-1:0] sel_diff  = borrow_left ? diff_right : diff_left;
+    wire [3:0]         sel_digit   = borrow_left ? cand_right : cand_left;
+    wire [4*(P+2)-1:0] sel_diff    = borrow_left ? diff_right : diff_left;
 
     assign y_out = {y_in, sel_digit};
     assign r_out = sel_diff;

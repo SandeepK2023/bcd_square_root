@@ -1,0 +1,51 @@
+Time resolution is 1 ps
+------------------------------------------------------------------
+Starting 7-Stage Pipelined Radix-10 Restoring Square Root TB
+------------------------------------------------------------------
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8210817  (Expected: 0.8210817)
+Final Remainder  = 0.014192511 (Expected: 0.014192511)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.5048680  (Expected: 0.5048680)
+Final Remainder  = 0.004257600 (Expected: 0.000257600)
+>>> TEST FAILED! <<<
+  Remainder Mismatch: Expected 0.000257600, Got 0.004257600
+=======================================================
+
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9052251  (Expected: 0.9052251)
+Final Remainder  = 0.011832999 (Expected: 0.011832999)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.3806549  (Expected: 0.3801291)
+Final Remainder  = 0.004710599 (Expected: 0.006733319)
+>>> TEST FAILED! <<<
+  Root Mismatch: Expected 0.3801291, Got 0.3806549
+  Remainder Mismatch: Expected 0.006733319, Got 0.004710599
+=======================================================
+
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9938079  (Expected: 0.9938079)
+Final Remainder  = 0.015789759 (Expected: 0.015789759)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.5982578  (Expected: 0.5982578)
+Final Remainder  = 0.000473916 (Expected: 0.000473916)
+>>> TEST PASSED <<<
+=======================================================
+
+All pipelined test vectors executed.
+$finish called at time : 525762 ps : File "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/pipelined_simulation_codes/tb_bcd_sqrt_pipe.v" Line 74

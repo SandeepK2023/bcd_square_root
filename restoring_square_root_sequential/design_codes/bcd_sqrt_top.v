@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module bcd_sqrt_top #(
-    parameter P = 6
+    parameter P = 7
 )(
     input  wire                 clk,
     input  wire                 rst_n,

@@ -2,7 +2,7 @@
 
 module tb_bcd_sqrt;
 
-    localparam P = 6;
+    localparam P = 7;
 
     reg                 clk;
     reg                 rst_n;
@@ -13,7 +13,7 @@ module tb_bcd_sqrt;
     wire [4*P-1:0]      root_out;
     wire [4*(P+1)-1:0]  rem_out;
 
-    bcd_sqrt_top uut (
+    bcd_sqrt_top #(.P(P)) uut (
         .clk         (clk),
         .rst_n       (rst_n),
         .start       (start),
@@ -24,7 +24,7 @@ module tb_bcd_sqrt;
         .rem_out     (rem_out)
     );
 
-    always #5 clk = ~clk;
+    always #2.400 clk = ~clk;
 
     task test_sqrt(
         input [4*P-1:0]     test_v,
@@ -32,15 +32,13 @@ module tb_bcd_sqrt;
         input [4*(P+1)-1:0] expected_rem
     );
     begin
-        wait(ready == 1'b1);
-        @(posedge clk);
-        
+        @(negedge clk);
         radicand_in = test_v;
         start       = 1'b1;
-        @(posedge clk);
+        @(negedge clk);
         start       = 1'b0;
 
-        @(posedge done);
+        wait(done == 1'b1);
         @(negedge clk);
 
         $display("=======================================================");
@@ -55,7 +53,7 @@ module tb_bcd_sqrt;
         end
         $display("=======================================================\n");
 
-        repeat(2) @(posedge clk);
+        repeat(2) @(negedge clk);
     end
     endtask
 
@@ -65,19 +63,21 @@ module tb_bcd_sqrt;
         start       = 0;
         radicand_in = 0;
 
-        #100;
+        #200;
+        @(negedge clk);
         rst_n = 1;
-        repeat(4) @(posedge clk);
+        repeat(20) @(negedge clk);
 
         $display("------------------------------------------------------------------");
         $display("Starting Radix-10 Restoring Square Root Sequential Architecture TB");
         $display("------------------------------------------------------------------");
 
-        test_sqrt(24'h674175, 24'h821081, 28'h0991439);
-        test_sqrt(24'h250000, 24'h500000, 28'h0000000);
-        test_sqrt(24'h810000, 24'h900000, 28'h0000000);
-        test_sqrt(24'h100000, 24'h316227, 28'h0483871);
-        test_sqrt(24'h144400, 24'h380000, 28'h0000000);
+        test_sqrt(28'h6741753, 28'h8210817, 32'h14192511);
+        test_sqrt(28'h2548917, 28'h5048680, 32'h00257600);
+        test_sqrt(28'h8194326, 28'h9052251, 32'h11832999);
+        test_sqrt(28'h1444982, 28'h3801291, 32'h06733319);
+        test_sqrt(28'h9876543, 28'h9938079, 32'h15789759);
+        test_sqrt(28'h3579124, 28'h5982578, 32'h00109916);
 
         #50;
         $display("All test vectors executed.");

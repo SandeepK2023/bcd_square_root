@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module bcd_sqrt_comb_stage #(
-    parameter P = 6,
+    parameter P = 7,
     parameter K = 2
 )(
     input  wire [4*(P+2)-1:0]   r_in,
@@ -68,8 +68,17 @@ module bcd_sqrt_comb_stage #(
         .prod (prod_right)
     );
 
-    wire [4*(P+2)-1:0] sub_op_left  = {prod_left,  {(P - K){4'd0}}};
-    wire [4*(P+2)-1:0] sub_op_right = {prod_right, {(P - K){4'd0}}};
+    wire [4*(P+2)-1:0] sub_op_left;
+    wire [4*(P+2)-1:0] sub_op_right;
+    generate
+        if (P > K) begin : gen_pad
+            assign sub_op_left  = {prod_left,  {(P - K){4'd0}}};
+            assign sub_op_right = {prod_right, {(P - K){4'd0}}};
+        end else begin : gen_no_pad
+            assign sub_op_left  = prod_left;
+            assign sub_op_right = prod_right;
+        end
+    endgenerate
 
     wire [4*(P+2)-1:0] diff_left;
     wire               borrow_left;

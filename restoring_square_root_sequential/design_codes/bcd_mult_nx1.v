@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module bcd_mult_nx1 #(
-    parameter P = 6,
+    parameter P = 7,
     parameter DIGITS = P + 1
 )(
     input  wire [4*DIGITS-1:0]     a,

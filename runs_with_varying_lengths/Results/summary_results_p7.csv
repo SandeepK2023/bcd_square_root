@@ -1,0 +1,4 @@
+Architecture,P,Optimal_Tclk,Max_Freq,Final_WNS,CLBs,LUTs,FFs,Clk_Power,Logic_Power,Signal_Power,IO_Power
+Sequential,7,4.580 ns,218.341 MHz,0.108 ns,124,831,111,0.003 W,0.012 W,0.014 W,0.067 W
+Pipelined,7,3.998 ns,250.125 MHz,0.063 ns,437,2886,292,0.009 W,0.060 W,0.068 W,0.209 W
+Combinational,7,23.157 ns,43.183 MHz,0.034 ns,436,2939,92,<0.001 W,0.014 W,0.017 W,0.051 W

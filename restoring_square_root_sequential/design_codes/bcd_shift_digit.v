@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module bcd_shift_digit #(
-    parameter P = 6
+    parameter P = 7
 )(
     input  wire [3:0]         digit,
     input  wire [5:0]         step_i,
