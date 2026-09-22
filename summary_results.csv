@@ -1,0 +1,7 @@
+Architecture,P,Optimal_Tclk,Max_Freq,Final_WNS,CLBs,LUTs,FFs,Clk_Power,Logic_Power,Signal_Power,IO_Power
+Sequential,16,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Sequential,34,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Combinational,16,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Combinational,34,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Pipelined,16,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Pipelined,34,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

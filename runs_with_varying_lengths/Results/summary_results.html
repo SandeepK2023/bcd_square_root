@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>BCD Square Root Implementation Benchmark Results</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background-color: #f8fafc; color: #1e293b; padding: 30px; }
+  h2 { color: #0f172a; margin-bottom: 8px; }
+  p { color: #64748b; margin-top: 0; margin-bottom: 20px; }
+  table { border-collapse: collapse; width: 100%; max-width: 1200px; background: #ffffff; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
+  th { background-color: #1e293b; color: #ffffff; text-align: center; padding: 12px 14px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; }
+  td { padding: 12px 14px; text-align: center; border-bottom: 1px solid #e2e8f0; font-size: 13px; }
+  tr:nth-child(even) { background-color: #f1f5f9; }
+  tr:hover { background-color: #e2e8f0; }
+  .arch { font-weight: 600; text-align: left; }
+  .tclk { font-weight: 600; color: #2563eb; }
+  .freq { font-weight: 600; color: #16a34a; }
+  .pwr { font-weight: 500; color: #7c3aed; }
+</style>
+</head>
+<body>
+<h2>Radix-10 Restoring Square Root: Multi-Architecture Benchmark</h2>
+<p>Target Device: Xilinx Virtex UltraScale+ (xcvu9p-flga2104-3-e)</p>
+<table>
+  <thead>
+    <tr>
+      <th style="text-align:left;">Architecture</th>
+      <th>P</th>
+      <th>Optimal Tclk</th>
+      <th>Max Frequency</th>
+      <th>Final WNS</th>
+      <th>CLBs</th>
+      <th>CLB LUTs</th>
+      <th>CLB Registers</th>
+      <th>Clk Power</th>
+      <th>Logic Power</th>
+      <th>Signal Power</th>
+      <th>I/O Power</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="arch">Sequential</td>
+      <td>16</td>
+      <td class="tclk">4.990 ns</td>
+      <td class="freq">200.40 MHz</td>
+      <td>+0.0040 ns</td>
+      <td>241</td>
+      <td>1743</td>
+      <td>235</td>
+      <td class="pwr">0.004 W</td>
+      <td class="pwr">0.025 W</td>
+      <td class="pwr">0.036 W</td>
+      <td class="pwr">0.141 W</td>
+    </tr>
+    <tr>
+      <td class="arch">Sequential</td>
+      <td>34</td>
+      <td class="tclk">5.743 ns</td>
+      <td class="freq">174.13 MHz</td>
+      <td>+0.0000 ns</td>
+      <td>426</td>
+      <td>2972</td>
+      <td>489</td>
+      <td class="pwr">0.006 W</td>
+      <td class="pwr">0.041 W</td>
+      <td class="pwr">0.068 W</td>
+      <td class="pwr">0.268 W</td>
+    </tr>
+    <tr>
+      <td class="arch">Combinational</td>
+      <td>16</td>
+      <td class="tclk">65.458 ns</td>
+      <td class="freq">15.28 MHz</td>
+      <td>+0.0010 ns</td>
+      <td>1630</td>
+      <td>11069</td>
+      <td>200</td>
+      <td class="pwr"><0.001 W</td>
+      <td class="pwr">0.021 W</td>
+      <td class="pwr">0.027 W</td>
+      <td class="pwr">0.065 W</td>
+    </tr>
+    <tr>
+      <td class="arch">Combinational</td>
+      <td>34</td>
+      <td class="tclk">174.537 ns</td>
+      <td class="freq">5.73 MHz</td>
+      <td>+0.6470 ns</td>
+      <td>N/A</td>
+      <td>N/A</td>
+      <td>416</td>
+      <td class="pwr">N/A</td>
+      <td class="pwr">N/A</td>
+      <td class="pwr">N/A</td>
+      <td class="pwr">N/A</td>
+    </tr>
+    <tr>
+      <td class="arch">Pipelined</td>
+      <td>16</td>
+      <td class="tclk">4.554 ns</td>
+      <td class="freq">219.59 MHz</td>
+      <td>+0.0000 ns</td>
+      <td>1697</td>
+      <td>11246</td>
+      <td>1290</td>
+      <td class="pwr">0.030 W</td>
+      <td class="pwr">0.245 W</td>
+      <td class="pwr">0.280 W</td>
+      <td class="pwr">0.391 W</td>
+    </tr>
+    <tr>
+      <td class="arch">Pipelined</td>
+      <td>34</td>
+      <td class="tclk">5.348 ns</td>
+      <td class="freq">186.99 MHz</td>
+      <td>+0.0110 ns</td>
+      <td>6459</td>
+      <td>44248</td>
+      <td>5228</td>
+      <td class="pwr">0.087 W</td>
+      <td class="pwr">0.883 W</td>
+      <td class="pwr">0.993 W</td>
+      <td class="pwr">0.685 W</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

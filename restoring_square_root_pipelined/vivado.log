@@ -386,3 +386,6 @@ INFO: [USF-XSim-97] XSim simulation ran for 1000ns
 launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:28 . Memory (MB): peak = 3791.848 ; gain = 27.855
 close_sim
 INFO: [Simtcl 6-16] Simulation closed
+ERROR: [Vivado 12-106] *** Exception: com.google.protobuf.InvalidProtocolBufferException: Protocol message contained an invalid tag (zero). (See C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/vivado_pid19852.debug)
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Sep 22 18:20:20 2026...

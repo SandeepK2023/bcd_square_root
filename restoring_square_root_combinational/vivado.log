@@ -365,3 +365,5 @@ INFO: [Common 17-344] 'open_run' was cancelled
 INFO: [Vivado 12-5357] 'setup' step aborted
 launch_simulation: Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 4352.633 ; gain = 0.000
 INFO: [Common 17-344] 'launch_simulation' was cancelled
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Sep 22 18:20:20 2026...
