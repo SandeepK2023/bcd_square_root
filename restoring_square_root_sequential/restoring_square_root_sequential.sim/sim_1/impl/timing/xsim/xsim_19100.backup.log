@@ -1,0 +1,76 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Sep 29 01:11:30 2026
+# Process ID         : 19100
+# Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/tb_sim_codes/xsim_script.tcl}
+# Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim/xsim.log
+# Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim\xsim.jou
+# Running On         : KS
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 9 185H
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 22
+# Host memory        : 33945 MB
+# Swap memory        : 14558 MB
+# Total Virtual      : 48504 MB
+# Available Virtual  : 7377 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_sim_codes/xsim_script.tcl
+# xsim {tb_sim_codes} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+------------------------------------------------------------------
+Starting Radix-10 Restoring Square Root Sequential Architecture TB
+------------------------------------------------------------------
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8210817  (Expected: 0.8210817)
+Final Remainder  = 0.14192511 (Expected: 0.14192511)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.5048680  (Expected: 0.5048680)
+Final Remainder  = 0.00257600 (Expected: 0.00257600)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9052251  (Expected: 0.9052251)
+Final Remainder  = 0.11832999 (Expected: 0.11832999)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.3801291  (Expected: 0.3801291)
+Final Remainder  = 0.06733319 (Expected: 0.06733319)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9938079  (Expected: 0.9938079)
+Final Remainder  = 0.15789759 (Expected: 0.15789759)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.5982578  (Expected: 0.5982578)
+Final Remainder  = 0.00473916 (Expected: 0.00109916)
+>>> TEST PASSED <<<
+=======================================================
+
+All test vectors executed.
+$finish called at time : 710 ns : File "c:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/simulation_codes/tb_bcd_sqrt.v" Line 83
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Sep 29 01:11:32 2026...

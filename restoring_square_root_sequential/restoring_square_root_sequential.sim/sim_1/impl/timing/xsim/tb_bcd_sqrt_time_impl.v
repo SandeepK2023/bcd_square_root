@@ -2,7 +2,7 @@
 // Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-// Date        : Tue Sep 29 00:40:10 2026
+// Date        : Tue Sep 29 01:31:38 2026
 // Host        : KS running 64-bit major release  (build 9200)
 // Command     : write_verilog -mode timesim -nolib -sdf_anno true -force -file {C:/SANDEEP/IIT Bhubaneswar/4th
 //               year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim/tb_bcd_sqrt_time_impl.v}
@@ -44,7 +44,7 @@ module IBUF_UNIQ_BASE_
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD151
+module IBUF_HD1
    (O,
     I);
   output O;
@@ -74,7 +74,7 @@ module IBUF_HD151
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD152
+module IBUF_HD10
    (O,
     I);
   output O;
@@ -104,7 +104,7 @@ module IBUF_HD152
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD153
+module IBUF_HD11
    (O,
     I);
   output O;
@@ -134,7 +134,7 @@ module IBUF_HD153
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD154
+module IBUF_HD12
    (O,
     I);
   output O;
@@ -164,7 +164,7 @@ module IBUF_HD154
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD155
+module IBUF_HD13
    (O,
     I);
   output O;
@@ -194,7 +194,7 @@ module IBUF_HD155
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD156
+module IBUF_HD14
    (O,
     I);
   output O;
@@ -224,7 +224,7 @@ module IBUF_HD156
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD157
+module IBUF_HD15
    (O,
     I);
   output O;
@@ -254,7 +254,7 @@ module IBUF_HD157
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD158
+module IBUF_HD16
    (O,
     I);
   output O;
@@ -284,7 +284,7 @@ module IBUF_HD158
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD159
+module IBUF_HD17
    (O,
     I);
   output O;
@@ -314,7 +314,7 @@ module IBUF_HD159
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD160
+module IBUF_HD18
    (O,
     I);
   output O;
@@ -344,7 +344,7 @@ module IBUF_HD160
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD161
+module IBUF_HD19
    (O,
     I);
   output O;
@@ -374,7 +374,7 @@ module IBUF_HD161
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD162
+module IBUF_HD2
    (O,
     I);
   output O;
@@ -404,7 +404,7 @@ module IBUF_HD162
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD163
+module IBUF_HD20
    (O,
     I);
   output O;
@@ -434,7 +434,7 @@ module IBUF_HD163
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD164
+module IBUF_HD21
    (O,
     I);
   output O;
@@ -464,7 +464,7 @@ module IBUF_HD164
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD165
+module IBUF_HD22
    (O,
     I);
   output O;
@@ -494,7 +494,7 @@ module IBUF_HD165
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD166
+module IBUF_HD23
    (O,
     I);
   output O;
@@ -524,7 +524,7 @@ module IBUF_HD166
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD167
+module IBUF_HD24
    (O,
     I);
   output O;
@@ -554,7 +554,7 @@ module IBUF_HD167
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD168
+module IBUF_HD25
    (O,
     I);
   output O;
@@ -584,7 +584,7 @@ module IBUF_HD168
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD169
+module IBUF_HD26
    (O,
     I);
   output O;
@@ -614,7 +614,7 @@ module IBUF_HD169
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD170
+module IBUF_HD27
    (O,
     I);
   output O;
@@ -644,7 +644,7 @@ module IBUF_HD170
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD171
+module IBUF_HD28
    (O,
     I);
   output O;
@@ -674,7 +674,7 @@ module IBUF_HD171
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD172
+module IBUF_HD29
    (O,
     I);
   output O;
@@ -704,7 +704,7 @@ module IBUF_HD172
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD173
+module IBUF_HD3
    (O,
     I);
   output O;
@@ -734,7 +734,7 @@ module IBUF_HD173
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD174
+module IBUF_HD30
    (O,
     I);
   output O;
@@ -764,7 +764,7 @@ module IBUF_HD174
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD175
+module IBUF_HD4
    (O,
     I);
   output O;
@@ -794,7 +794,7 @@ module IBUF_HD175
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD176
+module IBUF_HD5
    (O,
     I);
   output O;
@@ -824,7 +824,7 @@ module IBUF_HD176
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD177
+module IBUF_HD6
    (O,
     I);
   output O;
@@ -854,7 +854,7 @@ module IBUF_HD177
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD178
+module IBUF_HD7
    (O,
     I);
   output O;
@@ -884,7 +884,7 @@ module IBUF_HD178
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD179
+module IBUF_HD8
    (O,
     I);
   output O;
@@ -914,7 +914,7 @@ module IBUF_HD179
         .VREF(NLW_INBUF_INST_VREF_UNCONNECTED));
 endmodule
 
-module IBUF_HD180
+module IBUF_HD9
    (O,
     I);
   output O;
@@ -8441,88 +8441,88 @@ end
   OBUF done_OBUF_inst
        (.I(done_OBUF),
         .O(done));
-  IBUF_HD151 \radicand_in_IBUF[0]_inst 
+  IBUF_HD1 \radicand_in_IBUF[0]_inst 
        (.I(radicand_in[0]),
         .O(radicand_in_IBUF[0]));
-  IBUF_HD152 \radicand_in_IBUF[10]_inst 
+  IBUF_HD2 \radicand_in_IBUF[10]_inst 
        (.I(radicand_in[10]),
         .O(radicand_in_IBUF[10]));
-  IBUF_HD153 \radicand_in_IBUF[11]_inst 
+  IBUF_HD3 \radicand_in_IBUF[11]_inst 
        (.I(radicand_in[11]),
         .O(radicand_in_IBUF[11]));
-  IBUF_HD154 \radicand_in_IBUF[12]_inst 
+  IBUF_HD4 \radicand_in_IBUF[12]_inst 
        (.I(radicand_in[12]),
         .O(radicand_in_IBUF[12]));
-  IBUF_HD155 \radicand_in_IBUF[13]_inst 
+  IBUF_HD5 \radicand_in_IBUF[13]_inst 
        (.I(radicand_in[13]),
         .O(radicand_in_IBUF[13]));
-  IBUF_HD156 \radicand_in_IBUF[14]_inst 
+  IBUF_HD6 \radicand_in_IBUF[14]_inst 
        (.I(radicand_in[14]),
         .O(radicand_in_IBUF[14]));
-  IBUF_HD157 \radicand_in_IBUF[15]_inst 
+  IBUF_HD7 \radicand_in_IBUF[15]_inst 
        (.I(radicand_in[15]),
         .O(radicand_in_IBUF[15]));
-  IBUF_HD158 \radicand_in_IBUF[16]_inst 
+  IBUF_HD8 \radicand_in_IBUF[16]_inst 
        (.I(radicand_in[16]),
         .O(radicand_in_IBUF[16]));
-  IBUF_HD159 \radicand_in_IBUF[17]_inst 
+  IBUF_HD9 \radicand_in_IBUF[17]_inst 
        (.I(radicand_in[17]),
         .O(radicand_in_IBUF[17]));
-  IBUF_HD160 \radicand_in_IBUF[18]_inst 
+  IBUF_HD10 \radicand_in_IBUF[18]_inst 
        (.I(radicand_in[18]),
         .O(radicand_in_IBUF[18]));
-  IBUF_HD161 \radicand_in_IBUF[19]_inst 
+  IBUF_HD11 \radicand_in_IBUF[19]_inst 
        (.I(radicand_in[19]),
         .O(radicand_in_IBUF[19]));
-  IBUF_HD162 \radicand_in_IBUF[1]_inst 
+  IBUF_HD12 \radicand_in_IBUF[1]_inst 
        (.I(radicand_in[1]),
         .O(radicand_in_IBUF[1]));
-  IBUF_HD163 \radicand_in_IBUF[20]_inst 
+  IBUF_HD13 \radicand_in_IBUF[20]_inst 
        (.I(radicand_in[20]),
         .O(radicand_in_IBUF[20]));
-  IBUF_HD164 \radicand_in_IBUF[21]_inst 
+  IBUF_HD14 \radicand_in_IBUF[21]_inst 
        (.I(radicand_in[21]),
         .O(radicand_in_IBUF[21]));
-  IBUF_HD165 \radicand_in_IBUF[22]_inst 
+  IBUF_HD15 \radicand_in_IBUF[22]_inst 
        (.I(radicand_in[22]),
         .O(radicand_in_IBUF[22]));
-  IBUF_HD166 \radicand_in_IBUF[23]_inst 
+  IBUF_HD16 \radicand_in_IBUF[23]_inst 
        (.I(radicand_in[23]),
         .O(radicand_in_IBUF[23]));
-  IBUF_HD167 \radicand_in_IBUF[24]_inst 
+  IBUF_HD17 \radicand_in_IBUF[24]_inst 
        (.I(radicand_in[24]),
         .O(radicand_in_IBUF[24]));
-  IBUF_HD168 \radicand_in_IBUF[25]_inst 
+  IBUF_HD18 \radicand_in_IBUF[25]_inst 
        (.I(radicand_in[25]),
         .O(radicand_in_IBUF[25]));
-  IBUF_HD169 \radicand_in_IBUF[26]_inst 
+  IBUF_HD19 \radicand_in_IBUF[26]_inst 
        (.I(radicand_in[26]),
         .O(radicand_in_IBUF[26]));
-  IBUF_HD170 \radicand_in_IBUF[27]_inst 
+  IBUF_HD20 \radicand_in_IBUF[27]_inst 
        (.I(radicand_in[27]),
         .O(radicand_in_IBUF[27]));
-  IBUF_HD171 \radicand_in_IBUF[2]_inst 
+  IBUF_HD21 \radicand_in_IBUF[2]_inst 
        (.I(radicand_in[2]),
         .O(radicand_in_IBUF[2]));
-  IBUF_HD172 \radicand_in_IBUF[3]_inst 
+  IBUF_HD22 \radicand_in_IBUF[3]_inst 
        (.I(radicand_in[3]),
         .O(radicand_in_IBUF[3]));
-  IBUF_HD173 \radicand_in_IBUF[4]_inst 
+  IBUF_HD23 \radicand_in_IBUF[4]_inst 
        (.I(radicand_in[4]),
         .O(radicand_in_IBUF[4]));
-  IBUF_HD174 \radicand_in_IBUF[5]_inst 
+  IBUF_HD24 \radicand_in_IBUF[5]_inst 
        (.I(radicand_in[5]),
         .O(radicand_in_IBUF[5]));
-  IBUF_HD175 \radicand_in_IBUF[6]_inst 
+  IBUF_HD25 \radicand_in_IBUF[6]_inst 
        (.I(radicand_in[6]),
         .O(radicand_in_IBUF[6]));
-  IBUF_HD176 \radicand_in_IBUF[7]_inst 
+  IBUF_HD26 \radicand_in_IBUF[7]_inst 
        (.I(radicand_in[7]),
         .O(radicand_in_IBUF[7]));
-  IBUF_HD177 \radicand_in_IBUF[8]_inst 
+  IBUF_HD27 \radicand_in_IBUF[8]_inst 
        (.I(radicand_in[8]),
         .O(radicand_in_IBUF[8]));
-  IBUF_HD178 \radicand_in_IBUF[9]_inst 
+  IBUF_HD28 \radicand_in_IBUF[9]_inst 
        (.I(radicand_in[9]),
         .O(radicand_in_IBUF[9]));
   OBUF ready_OBUF_inst
@@ -9866,10 +9866,10 @@ end
   OBUF \root_out_OBUF[9]_inst 
        (.I(\reg_y_reg[9]_lopt_replica_1 ),
         .O(root_out[9]));
-  IBUF_HD179 rst_n_IBUF_inst
+  IBUF_HD29 rst_n_IBUF_inst
        (.I(rst_n),
         .O(rst_n_IBUF));
-  IBUF_HD180 start_IBUF_inst
+  IBUF_HD30 start_IBUF_inst
        (.I(start),
         .O(start_IBUF));
   (* SOFT_HLUTNM = "soft_lutpair6" *) 

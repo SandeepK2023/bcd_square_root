@@ -1,0 +1,76 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Sep 29 01:10:30 2026
+# Process ID         : 43688
+# Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/tb_test_10ns/xsim_script.tcl}
+# Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim/xsim.log
+# Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim\xsim.jou
+# Running On         : KS
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 9 185H
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 22
+# Host memory        : 33945 MB
+# Swap memory        : 14558 MB
+# Total Virtual      : 48504 MB
+# Available Virtual  : 7206 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_test_10ns/xsim_script.tcl
+# xsim {tb_test_10ns} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+------------------------------------------------------------------
+Starting Radix-10 Restoring Square Root Sequential Architecture TB (Slow 10ns)
+------------------------------------------------------------------
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8211305  (Expected: 0.8210817)
+Final Remainder  = 0.00196975 (Expected: 0.14192511)
+>>> TEST FAILED! Expected Root: 0.8210817, Got: 0.8211305 <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.5048689  (Expected: 0.5048680)
+Final Remainder  = 0.09381279 (Expected: 0.00257600)
+>>> TEST FAILED! Expected Root: 0.5048680, Got: 0.5048689 <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9052636  (Expected: 0.9052251)
+Final Remainder  = 0.05451504 (Expected: 0.11832999)
+>>> TEST FAILED! Expected Root: 0.9052251, Got: 0.9052636 <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.3801802  (Expected: 0.3801291)
+Final Remainder  = 0.01552796 (Expected: 0.06733319)
+>>> TEST FAILED! Expected Root: 0.3801291, Got: 0.3801802 <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9938057  (Expected: 0.9938079)
+Final Remainder  = 0.13064751 (Expected: 0.15789759)
+>>> TEST FAILED! Expected Root: 0.9938079, Got: 0.9938057 <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.5982628  (Expected: 0.5982578)
+Final Remainder  = 0.02213616 (Expected: 0.00109916)
+>>> TEST FAILED! Expected Root: 0.5982578, Got: 0.5982628 <<<
+=======================================================
+
+All test vectors executed.
+$finish called at time : 1110 ns : File "C:/Users/sande/.gemini/antigravity-ide/brain/c8829880-da45-4e99-985a-5bacf40b39b5/scratch/tb_bcd_sqrt_slow.v" Line 83
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Sep 29 01:10:32 2026...

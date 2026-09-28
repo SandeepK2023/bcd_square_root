@@ -3,10 +3,10 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Mon Sep 28 14:54:11 2026
-# Process ID         : 11176
+# Start of session at: Tue Sep 29 01:28:12 2026
+# Process ID         : 46164
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent39332 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent552 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential\vivado.jou
 # Running On         : KS
@@ -17,93 +17,14 @@
 # CPU Physical cores : 16
 # CPU Logical cores  : 22
 # Host memory        : 33945 MB
-# Swap memory        : 6315 MB
-# Total Virtual      : 40261 MB
-# Available Virtual  : 16742 MB
+# Swap memory        : 14558 MB
+# Total Virtual      : 48504 MB
+# Available Virtual  : 12560 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.xpr}
 update_compile_order -fileset sources_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-update_compile_order -fileset sources_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
+reset_property {xsim.elaborate.xelab.more_options} [get_filesets sim_1]
 launch_simulation -mode post-implementation -type timing
-source tb_bcd_sqrt.tcl
-launch_simulation -mode post-implementation -type functional
-close_sim
-launch_simulation -mode post-implementation -type functional
-close_design
-launch_simulation -mode post-implementation -type functional
-source tb_bcd_sqrt.tcl
-launch_simulation -mode post-synthesis -type timing
-source tb_bcd_sqrt.tcl
-close_sim
-close_sim
+set_property -name {xsim.elaborate.xelab.more_options} -value {} -objects [get_filesets sim_1]
 launch_simulation -mode post-implementation -type timing
-current_design synth_1
-close_design
-launch_simulation -mode post-implementation -type timing
-close_design
-launch_simulation -mode post-implementation -type timing
-source tb_bcd_sqrt.tcl
-launch_simulation -mode post-implementation -type functional
-update_compile_order -fileset sim_1
-update_compile_order -fileset sim_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-close_sim
-close_design
-launch_simulation -mode post-synthesis -type timing
-close_design
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-launch_simulation -mode post-implementation -type timing
-source tb_bcd_sqrt.tcl

@@ -2,7 +2,7 @@
 // Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-// Date        : Mon Sep 28 22:56:16 2026
+// Date        : Tue Sep 29 01:42:24 2026
 // Host        : KS running 64-bit major release  (build 9200)
 // Command     : write_verilog -mode funcsim -nolib -force -file {C:/SANDEEP/IIT Bhubaneswar/4th
 //               year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/func/xsim/tb_bcd_sqrt_func_impl.v}
@@ -6911,7 +6911,7 @@ module bcd_mult_nx1_0
         .\step_reg[5] (\step_reg[5] ));
 endmodule
 
-(* ECO_CHECKSUM = "e3ebc382" *) (* P = "7" *) (* S_CALC = "2'b01" *) 
+(* ECO_CHECKSUM = "77c8d047" *) (* P = "7" *) (* S_CALC = "2'b01" *) 
 (* S_DONE = "2'b10" *) (* S_IDLE = "2'b00" *) 
 (* NotValidForBitStream *)
 (* \DesignAttr:ENABLE_NOC_NETLIST_VIEW  *) 
@@ -6938,7 +6938,6 @@ module bcd_sqrt_top
   wire \FSM_onehot_state[2]_i_3_n_0 ;
   wire \FSM_onehot_state_reg_n_0_[0] ;
   wire \FSM_onehot_state_reg_n_0_[1] ;
-  wire \FSM_onehot_state_reg_n_0_[2] ;
   wire [3:1]a_biased0__0;
   wire [3:1]a_biased0__0_15;
   wire [3:2]a_biased0__1;
@@ -6981,7 +6980,6 @@ module bcd_sqrt_top
   wire [3:2]div_b;
   wire done;
   wire done_OBUF;
-  wire done_i_1_n_0;
   wire [0:0]\gen_digits[1].d_nibble ;
   wire [1:1]\gen_digits[1].s_nibble ;
   wire [1:1]\gen_digits[1].s_nibble_31 ;
@@ -7442,13 +7440,13 @@ module bcd_sqrt_top
   wire yl_sign;
 
   LUT5 #(
-    .INIT(32'hFFAEAEAE)) 
+    .INIT(32'hEAFFEAEA)) 
     \FSM_onehot_state[2]_i_1 
-       (.I0(\FSM_onehot_state_reg_n_0_[2] ),
-        .I1(\FSM_onehot_state_reg_n_0_[1] ),
-        .I2(\FSM_onehot_state[2]_i_3_n_0 ),
-        .I3(\FSM_onehot_state_reg_n_0_[0] ),
-        .I4(start_IBUF),
+       (.I0(done_OBUF),
+        .I1(start_IBUF),
+        .I2(\FSM_onehot_state_reg_n_0_[0] ),
+        .I3(\FSM_onehot_state[2]_i_3_n_0 ),
+        .I4(\FSM_onehot_state_reg_n_0_[1] ),
         .O(\FSM_onehot_state[2]_i_1_n_0 ));
   LUT6 #(
     .INIT(64'hFFFFFFFFFFFFFF7F)) 
@@ -7468,7 +7466,7 @@ module bcd_sqrt_top
     \FSM_onehot_state_reg[0] 
        (.C(clk_IBUF_BUFG),
         .CE(\FSM_onehot_state[2]_i_1_n_0 ),
-        .D(\FSM_onehot_state_reg_n_0_[2] ),
+        .D(done_OBUF),
         .PRE(rst_n_IBUF),
         .Q(\FSM_onehot_state_reg_n_0_[0] ));
   (* FSM_ENCODED_STATES = "S_IDLE:001,S_CALC:010,S_DONE:100," *) 
@@ -7492,7 +7490,7 @@ module bcd_sqrt_top
         .CE(\FSM_onehot_state[2]_i_1_n_0 ),
         .CLR(rst_n_IBUF),
         .D(\FSM_onehot_state_reg_n_0_[1] ),
-        .Q(\FSM_onehot_state_reg_n_0_[2] ));
+        .Q(done_OBUF));
   (* XILINX_LEGACY_PRIM = "BUFG" *) 
   (* XILINX_TRANSFORM_PINMAP = "VCC:CE" *) 
   BUFGCE #(
@@ -7509,24 +7507,6 @@ module bcd_sqrt_top
   OBUF done_OBUF_inst
        (.I(done_OBUF),
         .O(done));
-  LUT4 #(
-    .INIT(16'hFFAE)) 
-    done_i_1
-       (.I0(\FSM_onehot_state_reg_n_0_[2] ),
-        .I1(\FSM_onehot_state_reg_n_0_[1] ),
-        .I2(\FSM_onehot_state[2]_i_3_n_0 ),
-        .I3(\FSM_onehot_state_reg_n_0_[0] ),
-        .O(done_i_1_n_0));
-  (* OPT_MODIFIED = "RETARGET" *) 
-  FDCE #(
-    .INIT(1'b0),
-    .IS_CLR_INVERTED(1'b1)) 
-    done_reg
-       (.C(clk_IBUF_BUFG),
-        .CE(done_i_1_n_0),
-        .CLR(rst_n_IBUF),
-        .D(\FSM_onehot_state_reg_n_0_[1] ),
-        .Q(done_OBUF));
   IBUF \radicand_in_IBUF[0]_inst 
        (.I(radicand_in[0]),
         .O(radicand_in_IBUF[0]));
