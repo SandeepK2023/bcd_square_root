@@ -1,1 +1,1 @@
-create_clock -period 4.580 -name clk [get_ports clk]
+create_clock -period 4.284 -name clk [get_ports clk]

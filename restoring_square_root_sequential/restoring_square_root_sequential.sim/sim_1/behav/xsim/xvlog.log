@@ -6,6 +6,7 @@ INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year
 INFO: [VRFC 10-311] analyzing module bcd_lut_root
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module bcd_mult_nx1
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/design_codes/bcd_selector.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module bcd_selector
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v" into library xil_defaultlib

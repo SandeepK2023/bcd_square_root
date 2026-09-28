@@ -1,20 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1790073399" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/bcd_sqrt_top.dcp">
+<GenRun Id="synth_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1790622092" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/bcd_sqrt_top.dcp">
+  <File Type="PA-TCL" Name="bcd_sqrt_top.tcl"/>
   <File Type="REPORTS-TCL" Name="bcd_sqrt_top_reports.tcl"/>
+  <File Type="RDS-RDS" Name="bcd_sqrt_top.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="bcd_sqrt_top_drc_synth.rpt"/>
   <File Type="RDS-UTIL" Name="bcd_sqrt_top_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="bcd_sqrt_top_utilization_synth.pb"/>
-  <File Type="PA-TCL" Name="bcd_sqrt_top.tcl"/>
-  <File Type="RDS-RDS" Name="bcd_sqrt_top.vds"/>
   <File Type="RDS-DCP" Name="bcd_sqrt_top.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="bcd_sqrt_top_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="bcd_sqrt_top_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
-    <File Path="$PPRDIR/design_codes/bcd_adder_n.v">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
     <File Path="$PPRDIR/design_codes/bcd_div_est.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -59,6 +55,14 @@
     </File>
     <File Path="$PPRDIR/design_codes/bcd_sqrt_top.v">
       <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/design_codes/bcd_adder_n.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>

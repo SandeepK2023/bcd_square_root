@@ -1,12 +1,12 @@
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/func/xsim/tb_bcd_sqrt_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n_2
 INFO: [VRFC 10-311] analyzing module bcd_div_est
 INFO: [VRFC 10-311] analyzing module bcd_mult_nx1
 INFO: [VRFC 10-311] analyzing module bcd_mult_nx1_0
 INFO: [VRFC 10-311] analyzing module bcd_sqrt_top
 INFO: [VRFC 10-311] analyzing module bcd_sub_n
 INFO: [VRFC 10-311] analyzing module bcd_sub_n_1
-INFO: [VRFC 10-311] analyzing module bcd_sub_n_2
-INFO: [VRFC 10-311] analyzing module bcd_sub_n_3
 INFO: [VRFC 10-311] analyzing module glbl
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/simulation_codes/tb_bcd_sqrt.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module tb_bcd_sqrt

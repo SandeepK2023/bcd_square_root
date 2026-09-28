@@ -1,0 +1,108 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Sep 28 23:15:59 2026
+# Process ID         : 38776
+# Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/tb_bcd_sqrt_test/xsim_script.tcl}
+# Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim/xsim.log
+# Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.sim/sim_1/impl/timing/xsim\xsim.jou
+# Running On         : KS
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 9 185H
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 22
+# Host memory        : 33945 MB
+# Swap memory        : 6315 MB
+# Total Virtual      : 40261 MB
+# Available Virtual  : 1579 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_bcd_sqrt_test/xsim_script.tcl
+# xsim {tb_bcd_sqrt_test} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+------------------------------------------------------------------
+Starting Radix-10 Restoring Square Root Sequential Architecture TB
+------------------------------------------------------------------
+BEFORE test_sqrt at 287000 ps: rst_n=1 done=0 ready=1
+[287000 ps] ENTER test_sqrt: done=0 step=0
+[291000 ps] ASSERT start=1: done=0 step=0
+[296000 ps] DEASSERT start=0: done=0 step=1
+[297000 ps] C=0 CE=0 D=1 Q(done)=1 step=1
+[299000 ps] C=1 CE=0 D=1 Q(done)=1 step=1
+[299000 ps] C=1 CE=0 D=1 Q(done)=1 step=2
+[300000 ps] IN LOOP: done=1 root=8000000 uut.step=2
+[300000 ps] EXITED LOOP: done=1 root=8000000 uut.step=2
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8000000  (Expected: 0.8210817)
+Final Remainder  = 0.03413530 (Expected: 0.14192511)
+>>> TEST FAILED! Expected Root: 0.8210817, Got: 0.8000000 <<<
+=======================================================
+
+[301000 ps] C=0 CE=0 D=1 Q(done)=1 step=2
+[308000 ps] ENTER test_sqrt: done=1 step=4
+[313000 ps] ASSERT start=1: done=1 step=5
+[317000 ps] DEASSERT start=0: done=1 step=6
+[317000 ps] EXITED LOOP: done=1 root=8210500 uut.step=6
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.8210500  (Expected: 0.5048680)
+Final Remainder  = 0.12197500 (Expected: 0.00257600)
+>>> TEST FAILED! Expected Root: 0.5048680, Got: 0.8210500 <<<
+=======================================================
+
+[326000 ps] ENTER test_sqrt: done=1 step=7
+[330000 ps] ASSERT start=1: done=0 step=7
+[334000 ps] DEASSERT start=0: done=0 step=1
+[338000 ps] IN LOOP: done=1 root=9000000 uut.step=2
+[338000 ps] EXITED LOOP: done=1 root=9000000 uut.step=2
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9000000  (Expected: 0.9052251)
+Final Remainder  = 0.00943260 (Expected: 0.11832999)
+>>> TEST FAILED! Expected Root: 0.9052251, Got: 0.9000000 <<<
+=======================================================
+
+[347000 ps] ENTER test_sqrt: done=1 step=4
+[351000 ps] ASSERT start=1: done=1 step=5
+[356000 ps] DEASSERT start=0: done=1 step=6
+[356000 ps] EXITED LOOP: done=1 root=9052200 uut.step=6
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.9052200  (Expected: 0.3801291)
+Final Remainder  = 0.08951600 (Expected: 0.06733319)
+>>> TEST FAILED! Expected Root: 0.3801291, Got: 0.9052200 <<<
+=======================================================
+
+[364000 ps] ENTER test_sqrt: done=1 step=7
+[368000 ps] ASSERT start=1: done=0 step=7
+[373000 ps] DEASSERT start=0: done=0 step=1
+[377000 ps] IN LOOP: done=1 root=9000000 uut.step=2
+[377000 ps] EXITED LOOP: done=1 root=9000000 uut.step=2
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9000000  (Expected: 0.9938079)
+Final Remainder  = 0.17765430 (Expected: 0.15789759)
+>>> TEST FAILED! Expected Root: 0.9938079, Got: 0.9000000 <<<
+=======================================================
+
+[386000 ps] ENTER test_sqrt: done=1 step=4
+[390000 ps] ASSERT start=1: done=1 step=5
+[394000 ps] DEASSERT start=0: done=1 step=6
+[394000 ps] EXITED LOOP: done=1 root=9936700 uut.step=6
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.9936700  (Expected: 0.5982578)
+Final Remainder  = 0.14291100 (Expected: 0.00109916)
+>>> TEST FAILED! Expected Root: 0.5982578, Got: 0.9936700 <<<
+=======================================================
+
+All test vectors executed.
+$finish called at time : 452696 ps : File "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/simulation_codes/tb_bcd_sqrt.v" Line 99
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Sep 28 23:16:02 2026...

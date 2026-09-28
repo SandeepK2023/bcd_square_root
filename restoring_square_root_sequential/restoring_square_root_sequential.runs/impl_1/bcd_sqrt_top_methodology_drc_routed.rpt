@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Tue Sep 22 16:16:54 2026
+| Date         : Tue Sep 29 00:38:10 2026
 | Host         : KS running 64-bit major release  (build 9200)
 | Command      : report_methodology -file bcd_sqrt_top_methodology_drc_routed.rpt -pb bcd_sqrt_top_methodology_drc_routed.pb -rpx bcd_sqrt_top_methodology_drc_routed.rpx
 | Design       : bcd_sqrt_top

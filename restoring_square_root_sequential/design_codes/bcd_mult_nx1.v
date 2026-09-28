@@ -30,15 +30,15 @@ module bcd_mult_nx1 #(
     assign x2[4*(DIGITS+1)-1 : 4*DIGITS] = {3'b000, carry_x2[DIGITS]};
 
     wire [4*(DIGITS+1)-1:0] x5;
-    wire [4*(DIGITS+2)-1:0] x10_ext;
-    assign x10_ext = {4'd0, x10};
+    assign x5[3:0] = a[0] ? 4'd5 : 4'd0;
 
-    genvar i;
+    genvar i_x5;
     generate
-        for (i = 0; i < (DIGITS + 1); i = i + 1) begin : gen_div2
-            assign x5[4*i +: 4] = (x10[4*i +: 4] >> 1) + (x10_ext[4*(i+1)] ? 4'd5 : 4'd0);
+        for (i_x5 = 1; i_x5 < DIGITS; i_x5 = i_x5 + 1) begin : gen_x5_digits
+            assign x5[4*i_x5 +: 4] = (a[4*(i_x5-1) +: 4] >> 1) + (a[4*i_x5] ? 4'd5 : 4'd0);
         end
     endgenerate
+    assign x5[4*DIGITS +: 4] = a[4*(DIGITS-1) +: 4] >> 1;
 
     wire [1:0] yu;
     wire [2:0] yl_mag;
@@ -60,24 +60,54 @@ module bcd_mult_nx1 #(
     assign ppl_mag = (yl_mag == 3'd2) ? x2 :
                      (yl_mag == 3'd1) ? x1 : {4*(DIGITS+1){1'b0}};
 
-    wire [4*(DIGITS+1)-1:0] sum_pp;
-    bcd_adder_n #(.P(P), .DIGITS(DIGITS+1)) u_add_pp (
-        .a    (ppu),
-        .b    (ppl_mag),
-        .cin  (1'b0),
-        .sum  (sum_pp),
-        .cout ()
+    bcd_addsub_n #(.P(P), .DIGITS(DIGITS+1)) u_addsub_pp (
+        .a      (ppu),
+        .b      (ppl_mag),
+        .is_sub (yl_sign),
+        .result (prod),
+        .cout   ()
     );
 
-    wire [4*(DIGITS+1)-1:0] diff_pp;
-    bcd_sub_n #(.P(P), .DIGITS(DIGITS+1)) u_sub_pp (
-        .a    (ppu),
-        .b    (ppl_mag),
-        .bin  (1'b0),
-        .diff (diff_pp),
-        .bout ()
-    );
+endmodule
 
-    assign prod = yl_sign ? diff_pp : sum_pp;
+module bcd_addsub_n #(
+    parameter P = 7,
+    parameter DIGITS = P + 1
+)(
+    input  wire [4*DIGITS-1:0] a,
+    input  wire [4*DIGITS-1:0] b,
+    input  wire                is_sub,
+    output wire [4*DIGITS-1:0] result,
+    output wire                cout
+);
+
+    wire [4*DIGITS-1:0] a_biased;
+    wire [4*DIGITS-1:0] b_eff;
+    genvar i;
+    generate
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_bias
+            assign a_biased[4*i +: 4] = a[4*i +: 4] + 4'd6;
+            assign b_eff[4*i +: 4]    = is_sub ? (4'd9 - b[4*i +: 4]) : b[4*i +: 4];
+        end
+    endgenerate
+
+    wire [4*DIGITS:0] raw_sum;
+    assign raw_sum = {1'b0, a_biased} + {1'b0, b_eff} + is_sub;
+
+    generate
+        for (i = 0; i < DIGITS; i = i + 1) begin : gen_digits
+            wire carry_i;
+            if (i < DIGITS - 1) begin
+                assign carry_i = a_biased[4*(i+1)] ^ b_eff[4*(i+1)] ^ raw_sum[4*(i+1)];
+            end else begin
+                assign carry_i = raw_sum[4*DIGITS];
+            end
+
+            wire [3:0] s_nibble = raw_sum[4*i +: 4];
+            assign result[4*i +: 4] = carry_i ? s_nibble : (s_nibble - 4'd6);
+        end
+    endgenerate
+
+    assign cout = raw_sum[4*DIGITS];
 
 endmodule

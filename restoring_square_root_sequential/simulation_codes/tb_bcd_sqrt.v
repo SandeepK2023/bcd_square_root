@@ -24,7 +24,7 @@ module tb_bcd_sqrt;
         .rem_out     (rem_out)
     );
 
-    always #2.400 clk = ~clk;
+    always #2.142 clk = ~clk;
 
     task test_sqrt(
         input [4*P-1:0]     test_v,
@@ -38,8 +38,7 @@ module tb_bcd_sqrt;
         @(negedge clk);
         start       = 1'b0;
 
-        wait(done == 1'b1);
-        @(negedge clk);
+        while (done !== 1'b1) @(negedge clk);
 
         $display("=======================================================");
         $display("Input Radicand v = 0.%h", test_v);

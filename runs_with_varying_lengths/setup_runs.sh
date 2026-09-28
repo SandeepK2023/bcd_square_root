@@ -14,14 +14,14 @@ cp -r ../restoring_square_root_pipelined pipe_p16
 cp -r ../restoring_square_root_pipelined pipe_p34
 
 # cp find_optimal_tclk_adaptive.tcl seq_p7/
-cp find_optimal_tclk_adaptive.tcl seq_p16/
-cp find_optimal_tclk_adaptive.tcl seq_p34/
-# cp find_optimal_tclk_adaptive.tcl comb_p7/
-cp find_optimal_tclk_adaptive.tcl comb_p16/
-cp find_optimal_tclk_adaptive.tcl comb_p34/
-# cp find_optimal_tclk_adaptive.tcl pipe_p7/
-cp find_optimal_tclk_adaptive.tcl pipe_p16/
-cp find_optimal_tclk_adaptive.tcl pipe_p34/
+cp find_best_tclk.tcl seq_p16/
+cp find_best_tclk.tcl seq_p34/
+# cp find_best_tclk.tcl comb_p7/
+cp find_best_tclk.tcl comb_p16/
+cp find_best_tclk.tcl comb_p34/
+# cp find_best_tclk.tcl pipe_p7/
+cp find_best_tclk.tcl pipe_p16/
+cp find_best_tclk.tcl pipe_p34/
 
 # cat << 'EOF' > seq_p7/run.tcl
 # open_project restoring_square_root_sequential.xpr
@@ -29,8 +29,8 @@ cp find_optimal_tclk_adaptive.tcl pipe_p34/
 # catch {reset_run synth_1}
 # launch_runs synth_1
 # wait_on_run synth_1
-# source find_optimal_tclk_adaptive.tcl
-# find_optimal_tclk_adaptive clk 6.0 0.000 0.010 50
+# source find_best_tclk.tcl
+# find_best_tclk 6.0
 # open_run impl_1
 # report_utilization -file final_utilization.rpt
 # report_power -file final_power.rpt
@@ -42,8 +42,8 @@ set_property generic P=16 [get_filesets sources_1]
 catch {reset_run synth_1}
 launch_runs synth_1
 wait_on_run synth_1
-source find_optimal_tclk_adaptive.tcl
-find_optimal_tclk_adaptive clk 5.5 0.000 0.010 50
+source find_best_tclk.tcl
+find_best_tclk 5.5
 open_run impl_1
 report_utilization -file final_utilization.rpt
 report_power -file final_power.rpt
@@ -55,8 +55,8 @@ set_property generic P=34 [get_filesets sources_1]
 catch {reset_run synth_1}
 launch_runs synth_1
 wait_on_run synth_1
-source find_optimal_tclk_adaptive.tcl
-find_optimal_tclk_adaptive clk 6.0 0.000 0.010 50
+source find_best_tclk.tcl
+find_best_tclk 6.0
 open_run impl_1
 report_utilization -file final_utilization.rpt
 report_power -file final_power.rpt
@@ -68,8 +68,8 @@ EOF
 # catch {reset_run synth_1}
 # launch_runs synth_1
 # wait_on_run synth_1
-# source find_optimal_tclk_adaptive.tcl
-# find_optimal_tclk_adaptive clk 25.0 0.000 0.010 50
+# source find_best_tclk.tcl
+# find_best_tclk 25.0
 # open_run impl_1
 # report_utilization -file final_utilization.rpt
 # report_power -file final_power.rpt
@@ -81,8 +81,8 @@ set_property generic P=16 [get_filesets sources_1]
 catch {reset_run synth_1}
 launch_runs synth_1
 wait_on_run synth_1
-source find_optimal_tclk_adaptive.tcl
-find_optimal_tclk_adaptive clk 80.0 0.000 0.010 50
+source find_best_tclk.tcl
+find_best_tclk 80.0
 open_run impl_1
 report_utilization -file final_utilization.rpt
 report_power -file final_power.rpt
@@ -94,8 +94,8 @@ set_property generic P=34 [get_filesets sources_1]
 catch {reset_run synth_1}
 launch_runs synth_1
 wait_on_run synth_1
-source find_optimal_tclk_adaptive.tcl
-find_optimal_tclk_adaptive clk 200.0 0.000 0.010 50
+source find_best_tclk.tcl
+find_best_tclk 200.0
 open_run impl_1
 report_utilization -file final_utilization.rpt
 report_power -file final_power.rpt
@@ -107,8 +107,8 @@ EOF
 # catch {reset_run synth_1}
 # launch_runs synth_1
 # wait_on_run synth_1
-# source find_optimal_tclk_adaptive.tcl
-# find_optimal_tclk_adaptive clk 4.5 0.000 0.010 50
+# source find_best_tclk.tcl
+# find_best_tclk 4.5
 # open_run impl_1
 # report_utilization -file final_utilization.rpt
 # report_power -file final_power.rpt
@@ -120,8 +120,8 @@ set_property generic P=16 [get_filesets sources_1]
 catch {reset_run synth_1}
 launch_runs synth_1
 wait_on_run synth_1
-source find_optimal_tclk_adaptive.tcl
-find_optimal_tclk_adaptive clk 5.0 0.000 0.010 50
+source find_best_tclk.tcl
+find_best_tclk 5.0
 open_run impl_1
 report_utilization -file final_utilization.rpt
 report_power -file final_power.rpt
@@ -133,8 +133,8 @@ set_property generic P=34 [get_filesets sources_1]
 catch {reset_run synth_1}
 launch_runs synth_1
 wait_on_run synth_1
-source find_optimal_tclk_adaptive.tcl
-find_optimal_tclk_adaptive clk 5.5 0.000 0.010 50
+source find_best_tclk.tcl
+find_best_tclk 5.5
 open_run impl_1
 report_utilization -file final_utilization.rpt
 report_power -file final_power.rpt

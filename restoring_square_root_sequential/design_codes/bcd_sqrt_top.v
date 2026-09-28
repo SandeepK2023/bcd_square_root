@@ -8,7 +8,7 @@ module bcd_sqrt_top #(
     input  wire                 start,
     input  wire [4*P-1:0]       radicand_in,
     output reg                  ready,
-    output reg                  done,
+    output wire                 done,
     output wire [4*P-1:0]       root_out,
     output wire [4*(P+1)-1:0]   rem_out
 );
@@ -57,7 +57,7 @@ module bcd_sqrt_top #(
     );
 
     wire [11:0] div_a = reg_w_x10[4*(P+2)-1 : 4*(P-1)];
-    wire [7:0]  div_b = reg_y_x2[4*(P+1)-1  : 4*(P-1)];
+    wire [4:0]  div_b = reg_y_x2[4*(P-1) +: 5];
     wire [3:0]  div_q;
 
     bcd_div_est u_div (
@@ -133,11 +133,9 @@ module bcd_sqrt_top #(
             reg_w   <= {(4*(P+1)){1'b0}};
             reg_y   <= {(4*P){1'b0}};
             ready   <= 1'b1;
-            done    <= 1'b0;
         end else begin
             case (state)
                 S_IDLE: begin
-                    done <= 1'b0;
                     if (start) begin
                         ready <= 1'b0;
                         state <= S_CALC;
@@ -159,7 +157,6 @@ module bcd_sqrt_top #(
 
                     if (step == P) begin
                         state <= S_DONE;
-                        done  <= 1'b1;
                         ready <= 1'b1;
                     end else begin
                         step <= step + 6'd1;
@@ -167,7 +164,6 @@ module bcd_sqrt_top #(
                 end
 
                 S_DONE: begin
-                    done  <= 1'b0;
                     state <= S_IDLE;
                 end
 
@@ -176,6 +172,7 @@ module bcd_sqrt_top #(
         end
     end
 
+    assign done     = (state == S_DONE);
     assign root_out = reg_y;
     assign rem_out  = reg_w;
 
