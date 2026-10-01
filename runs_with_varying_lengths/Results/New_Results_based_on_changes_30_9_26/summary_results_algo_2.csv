@@ -1,0 +1,3 @@
+Architecture,P,Optimal_Tclk,Max_Freq,Final_WNS,CLBs,LUTs,FFs,Clk_Power,Logic_Power,Signal_Power,IO_Power
+Sequential Algo 2,16,4.052 ns,246.79 MHz,+0.0090 ns,341,2397,231,0.006 W,0.036 W,0.053 W,0.161 W
+Sequential Algo 2,34,4.794 ns,208.59 MHz,+0.0000 ns,693,4971,486,0.007 W,0.062 W,0.112 W,0.291 W

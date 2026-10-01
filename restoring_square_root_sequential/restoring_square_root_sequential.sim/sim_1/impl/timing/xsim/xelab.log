@@ -1,7 +1,7 @@
 Vivado Simulator v2024.2.0
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: C:\Xilinx\Vivado\2024.2\bin\unwrapped\win64.o\xelab.exe --relax --mt 2 --maxdelay -transport_int_delays -pulse_r 100 -pulse_int_r 100 -pulse_e 100 -pulse_int_e 100 -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_snap_100 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl 
+Running: C:\Xilinx\Vivado\2024.2\bin\unwrapped\win64.o\xelab.exe --relax --mt 2 --maxdelay -transport_int_delays -pulse_r 1 -pulse_int_r 1 -pulse_e 1 -pulse_int_e 1 -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_snap_1 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl 
 Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
@@ -68,4 +68,4 @@ Compiling module xil_defaultlib.bcd_sub_n_1
 Compiling module xil_defaultlib.bcd_sqrt_top
 Compiling module xil_defaultlib.tb_bcd_sqrt
 Compiling module xil_defaultlib.glbl
-Built simulation snapshot tb_snap_100
+Built simulation snapshot tb_snap_1

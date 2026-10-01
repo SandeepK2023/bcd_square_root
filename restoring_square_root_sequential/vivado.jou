@@ -3,10 +3,10 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Tue Sep 29 01:28:12 2026
-# Process ID         : 46164
+# Start of session at: Wed Sep 30 20:50:30 2026
+# Process ID         : 40656
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent552 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent18204 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential\vivado.jou
 # Running On         : KS
@@ -17,14 +17,18 @@
 # CPU Physical cores : 16
 # CPU Logical cores  : 22
 # Host memory        : 33945 MB
-# Swap memory        : 14558 MB
-# Total Virtual      : 48504 MB
-# Available Virtual  : 12560 MB
+# Swap memory        : 8761 MB
+# Total Virtual      : 42707 MB
+# Available Virtual  : 10989 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.xpr}
 update_compile_order -fileset sources_1
-reset_property {xsim.elaborate.xelab.more_options} [get_filesets sim_1]
-launch_simulation -mode post-implementation -type timing
-set_property -name {xsim.elaborate.xelab.more_options} -value {} -objects [get_filesets sim_1]
-launch_simulation -mode post-implementation -type timing
+synth_design -top bcd_sqrt_top -part xcvu9p-flga2104-3-e -lint 
+get_cells -hierarchical -filter {PRIMITIVE_SUBGROUP == latch} top/my_module/sub_block/*
+open_run impl_1
+get_cells -hierarchical -filter {PRIMITIVE_SUBGROUP == latch} top/my_module/sub_block/*
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+close_design
