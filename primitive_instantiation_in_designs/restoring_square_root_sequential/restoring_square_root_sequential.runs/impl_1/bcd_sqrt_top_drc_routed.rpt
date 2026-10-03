@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Sat Oct  3 13:20:28 2026
+| Date         : Sat Oct  3 14:06:57 2026
 | Host         : KS running 64-bit major release  (build 9200)
 | Command      : report_drc -file bcd_sqrt_top_drc_routed.rpt -pb bcd_sqrt_top_drc_routed.pb -rpx bcd_sqrt_top_drc_routed.rpx
 | Design       : bcd_sqrt_top
@@ -49,7 +49,7 @@ Related violations: <none>
 
 PDRC-136#1 Warning
 SLICE_PairEqSame_C6C5_WARN  
-Luts C6LUT and C5LUT in use in site SLICE_X114Y510 with different equations without A6 pin connected to Global Logic High.
+Luts C6LUT and C5LUT in use in site SLICE_X112Y469 with different equations without A6 pin connected to Global Logic High.
 Related violations: <none>
 
 

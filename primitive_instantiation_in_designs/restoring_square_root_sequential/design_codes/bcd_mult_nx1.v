@@ -87,7 +87,10 @@ module bcd_addsub_n #(
     genvar i;
     generate
         for (i = 0; i < DIGITS; i = i + 1) begin : gen_beff
-            assign b_eff[4*i +: 4] = is_sub ? (4'd9 - b[4*i +: 4]) : b[4*i +: 4];
+            assign b_eff[4*i + 0] = b[4*i + 0] ^ is_sub;
+            assign b_eff[4*i + 1] = b[4*i + 1];
+            assign b_eff[4*i + 2] = b[4*i + 2] ^ (is_sub & b[4*i + 1]);
+            assign b_eff[4*i + 3] = is_sub ? (~(b[4*i + 3] | b[4*i + 2] | b[4*i + 1])) : b[4*i + 3];
         end
     endgenerate
 
@@ -103,57 +106,44 @@ module bcd_addsub_n #(
             wire [3:0] w = a[4*d +: 4];
             wire [3:0] z = b_eff[4*d +: 4];
 
-            assign di_all[4*d] = z[0];
-            assign di_all[4*d + 1] = z[1];
+            assign di_all[4*d + 0] = z[0];
+            assign di_all[4*d + 1] = b[4*d + 1];
             assign di_all[4*d + 2] = z[2];
             assign di_all[4*d + 3] = z[3];
 
-            LUT6 #(
-                .INIT(64'h6666666666666666)
+            LUT2 #(
+                .INIT(4'h6)
             ) lut_p0 (
                 .O  (s_all[4*d + 0]),
                 .I0 (w[0]),
-                .I1 (z[0]),
-                .I2 (1'b0),
-                .I3 (1'b0),
-                .I4 (1'b0),
-                .I5 (1'b0)
+                .I1 (z[0])
             );
 
-            LUT6 #(
-                .INIT(64'h9999999999999999)
+            LUT2 #(
+                .INIT(4'h9)
             ) lut_p1 (
                 .O  (s_all[4*d + 1]),
                 .I0 (w[1]),
-                .I1 (z[1]),
-                .I2 (1'b0),
-                .I3 (1'b0),
-                .I4 (1'b0),
-                .I5 (1'b0)
+                .I1 (b[4*d + 1])
             );
 
-            LUT6 #(
-                .INIT(64'h6969696969696969)
+            LUT3 #(
+                .INIT(8'h69)
             ) lut_p2 (
                 .O  (s_all[4*d + 2]),
                 .I0 (w[1]),
                 .I1 (w[2]),
-                .I2 (z[2]),
-                .I3 (1'b0),
-                .I4 (1'b0),
-                .I5 (1'b0)
+                .I2 (z[2])
             );
 
-            LUT6 #(
-                .INIT(64'hE11EE11EE11EE11E)
+            LUT4 #(
+                .INIT(16'hE11E)
             ) lut_p3 (
                 .O  (s_all[4*d + 3]),
                 .I0 (w[1]),
                 .I1 (w[2]),
                 .I2 (w[3]),
-                .I3 (z[3]),
-                .I4 (1'b0),
-                .I5 (1'b0)
+                .I3 (z[3])
             );
         end
     endgenerate
@@ -209,16 +199,14 @@ module bcd_addsub_n #(
                 .I5 (1'b1)
             );
 
-            LUT6 #(
-                .INIT(64'hF080F080F080F080)
+            LUT4 #(
+                .INIT(16'hF080)
             ) lut_corr3 (
                 .O  (sbcd3),
                 .I0 (s_k[1]),
                 .I1 (s_k[2]),
                 .I2 (s_k[3]),
-                .I3 (isbcd),
-                .I4 (1'b0),
-                .I5 (1'b0)
+                .I3 (isbcd)
             );
 
             assign result[4*k +: 4] = {sbcd3, sbcd2, sbcd1, sbcd0};
