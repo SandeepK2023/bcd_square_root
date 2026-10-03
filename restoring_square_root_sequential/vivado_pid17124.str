@@ -242,3 +242,8 @@ selectCodeEditor("clock_constraints.xdc", 378, 263); // ae (clock_constraints.xd
 selectCodeEditor("clock_constraints.xdc", 358, 24); // ae (clock_constraints.xdc)
 selectCodeEditor("clock_constraints.xdc", 348, 20); // ae (clock_constraints.xdc)
 selectCodeEditor("clock_constraints.xdc", 364, 17); // ae (clock_constraints.xdc)
+// Elapsed time: 678 seconds
+selectCodeEditor("clock_constraints.xdc", 357, 22); // ae (clock_constraints.xdc)
+selectCodeEditor("clock_constraints.xdc", 357, 22, false, false, false, false, true); // ae (clock_constraints.xdc) - Double Click
+selectCodeEditor("clock_constraints.xdc", 364, 23); // ae (clock_constraints.xdc)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,101 MB. GUI used memory: 67 MB. Current time: 10/3/26, 3:56:35 PM IST
