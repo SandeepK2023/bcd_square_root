@@ -1,0 +1,7 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"tb_bcd_sqrt_func_impl.v" \
+"../../../../../simulation_codes/tb_bcd_sqrt.v" \
+
+# Do not sort compile order
+nosort
