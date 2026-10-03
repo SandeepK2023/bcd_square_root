@@ -3,10 +3,10 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Wed Sep 30 20:50:30 2026
-# Process ID         : 40656
+# Start of session at: Thu Oct  1 17:22:45 2026
+# Process ID         : 20056
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent18204 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent54972 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential\vivado.jou
 # Running On         : KS
@@ -19,16 +19,8 @@
 # Host memory        : 33945 MB
 # Swap memory        : 8761 MB
 # Total Virtual      : 42707 MB
-# Available Virtual  : 10989 MB
+# Available Virtual  : 11164 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential/restoring_square_root_sequential.xpr}
 update_compile_order -fileset sources_1
-synth_design -top bcd_sqrt_top -part xcvu9p-flga2104-3-e -lint 
-get_cells -hierarchical -filter {PRIMITIVE_SUBGROUP == latch} top/my_module/sub_block/*
-open_run impl_1
-get_cells -hierarchical -filter {PRIMITIVE_SUBGROUP == latch} top/my_module/sub_block/*
-reset_run synth_1
-launch_runs impl_1 -jobs 21
-wait_on_run impl_1
-close_design
