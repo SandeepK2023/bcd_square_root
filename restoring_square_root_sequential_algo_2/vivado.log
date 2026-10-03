@@ -3,10 +3,10 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sat Oct  3 13:53:45 2026
-# Process ID         : 32332
+# Start of session at: Sat Oct  3 16:18:15 2026
+# Process ID         : 55180
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent22540 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_2\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent52476 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_2\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2\vivado.jou
 # Running On         : KS
@@ -17,20 +17,14 @@
 # CPU Physical cores : 16
 # CPU Logical cores  : 22
 # Host memory        : 33945 MB
-# Swap memory        : 11770 MB
-# Total Virtual      : 45715 MB
-# Available Virtual  : 6211 MB
+# Swap memory        : 16811 MB
+# Total Virtual      : 50757 MB
+# Available Virtual  : 7588 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.xpr}
 INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
 Current project path is 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2'
-INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.gen/sources_1'.
-Scanning sources...
-Finished scanning sources
-INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1704] No user IP repositories specified
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
 WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-10:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/arty-z7-10/A.0/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-20:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/arty-z7-20/A.0/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cora-z7-07s:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/cora-z7-07s/B.0/board.xml as part xc7z007sclg400-1 specified in board_part file is either invalid or not available
@@ -42,7 +36,46 @@ WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-10:part0:1.
 WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-20:part0:1.2 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zybo-z7-20/A.0/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo:part0:1.0 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zybo/B.3/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo:part0:2.0 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zybo/B.4/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
-open_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:12 . Memory (MB): peak = 1339.852 ; gain = 263.289
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:35 ; elapsed = 00:00:30 . Memory (MB): peak = 1332.297 ; gain = 229.617
 update_compile_order -fileset sources_1
-exit
-INFO: [Common 17-206] Exiting Vivado at Sat Oct  3 14:00:21 2026...
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+launch_runs impl_1 -jobs 21
+[Sat Oct  3 17:41:58 2026] Launched synth_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/runme.log
+[Sat Oct  3 17:41:58 2026] Launched impl_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+launch_runs impl_1 -jobs 21
+[Sat Oct  3 18:25:35 2026] Launched synth_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/runme.log
+[Sat Oct  3 18:25:35 2026] Launched impl_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+launch_runs impl_1 -jobs 21
+[Sat Oct  3 18:40:07 2026] Launched synth_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/runme.log
+[Sat Oct  3 18:40:07 2026] Launched impl_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+launch_runs impl_1 -jobs 21
+[Sat Oct  3 20:17:16 2026] Launched synth_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/runme.log
+[Sat Oct  3 20:17:16 2026] Launched impl_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+launch_runs impl_1 -jobs 21
+[Sat Oct  3 20:57:38 2026] Launched synth_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/runme.log
+[Sat Oct  3 20:57:38 2026] Launched impl_1...
+Run output will be captured here: C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/impl_1/runme.log
