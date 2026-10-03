@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Wed Sep 30 23:38:32 2026
+| Date         : Sat Oct  3 14:10:32 2026
 | Host         : KS running 64-bit major release  (build 9200)
 | Command      : report_drc -file bcd_sqrt_top_drc_routed.rpt -pb bcd_sqrt_top_drc_routed.pb -rpx bcd_sqrt_top_drc_routed.rpx
 | Design       : bcd_sqrt_top
@@ -30,7 +30,7 @@ Table of Contents
 +----------+------------------+----------------------------+--------+
 | NSTD-1   | Critical Warning | Unspecified I/O Standard   | 1      |
 | UCIO-1   | Critical Warning | Unconstrained Logical Port | 1      |
-| PDRC-140 | Warning          | SLICE_PairEqSame_A6A5_WARN | 1      |
+| PDRC-132 | Warning          | SLICE_PairEqSame_A6A5_WARN | 1      |
 +----------+------------------+----------------------------+--------+
 
 2. REPORT DETAILS
@@ -47,9 +47,9 @@ Unconstrained Logical Port
 start.
 Related violations: <none>
 
-PDRC-140#1 Warning
+PDRC-132#1 Warning
 SLICE_PairEqSame_A6A5_WARN  
-Luts A6LUT and A5LUT in use in site SLICE_X107Y515 with different equations without A6 pin connected to Global Logic High.
+Luts A6LUT and A5LUT in use in site SLICE_X112Y509 with different equations without A6 pin connected to Global Logic High.
 Related violations: <none>
 
 

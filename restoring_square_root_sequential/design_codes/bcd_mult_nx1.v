@@ -87,7 +87,10 @@ module bcd_addsub_n #(
     generate
         for (i = 0; i < DIGITS; i = i + 1) begin : gen_bias
             assign a_biased[4*i +: 4] = a[4*i +: 4] + 4'd6;
-            assign b_eff[4*i +: 4]    = is_sub ? (4'd9 - b[4*i +: 4]) : b[4*i +: 4];
+            assign b_eff[4*i + 0]     = b[4*i + 0] ^ is_sub;
+            assign b_eff[4*i + 1]     = b[4*i + 1];
+            assign b_eff[4*i + 2]     = b[4*i + 2] ^ (is_sub & b[4*i + 1]);
+            assign b_eff[4*i + 3]     = is_sub ? (~(b[4*i + 3] | b[4*i + 2] | b[4*i + 1])) : b[4*i + 3];
         end
     endgenerate
 
