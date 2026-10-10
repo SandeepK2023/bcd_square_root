@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Sat Oct  3 20:33:35 2026
-| Host         : KS running 64-bit major release  (build 9200)
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sat Oct 10 20:29:05 2026
+| Host         : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
 | Command      : report_drc -file bcd_sqrt_top_drc_routed.rpt -pb bcd_sqrt_top_drc_routed.pb -rpx bcd_sqrt_top_drc_routed.rpx
 | Design       : bcd_sqrt_top
 | Device       : xcvu9p-flga2104-3-e
@@ -24,14 +24,13 @@ Table of Contents
       Design limits: <entire design considered>
            Ruledeck: default
              Max checks: <unlimited>
-             Checks found: 4
+             Checks found: 3
 +----------+------------------+----------------------------+--------+
 | Rule     | Severity         | Description                | Checks |
 +----------+------------------+----------------------------+--------+
 | NSTD-1   | Critical Warning | Unspecified I/O Standard   | 1      |
 | UCIO-1   | Critical Warning | Unconstrained Logical Port | 1      |
 | PDRC-132 | Warning          | SLICE_PairEqSame_A6A5_WARN | 1      |
-| PDRC-134 | Warning          | SLICE_PairEqSame_B6B5_WARN | 1      |
 +----------+------------------+----------------------------+--------+
 
 2. REPORT DETAILS
@@ -50,12 +49,7 @@ Related violations: <none>
 
 PDRC-132#1 Warning
 SLICE_PairEqSame_A6A5_WARN  
-Luts A6LUT and A5LUT in use in site SLICE_X112Y521 with different equations without A6 pin connected to Global Logic High.
-Related violations: <none>
-
-PDRC-134#1 Warning
-SLICE_PairEqSame_B6B5_WARN  
-Luts B6LUT and B5LUT in use in site SLICE_X114Y519 with different equations without A6 pin connected to Global Logic High.
+Luts A6LUT and A5LUT in use in site SLICE_X115Y522 with different equations without A6 pin connected to Global Logic High.
 Related violations: <none>
 
 

@@ -25,20 +25,19 @@ module bcd_sqrt_top #(
 
     wire [4*(P+2)-1:0] reg_w_x10 = {reg_w, 4'd0};
 
-    wire [P:0] carry_2y;
-    assign carry_2y[0] = 1'b0;
-
     wire [4*(P+1)-1:0] reg_y_x2;
 
     genvar i_2y;
     generate
         for (i_2y = 0; i_2y < P; i_2y = i_2y + 1) begin : gen_double_digits
-            assign carry_2y[i_2y+1] = (reg_y[4*i_2y +: 4] >= 4'd5);
-            wire [4:0] doubled_val = (reg_y[4*i_2y +: 4] << 1) + carry_2y[i_2y];
-            assign reg_y_x2[4*i_2y +: 4] = (doubled_val >= 5'd10) ? (doubled_val - 5'd10) : doubled_val[3:0];
+            wire [3:0] cur_y = reg_y[4*i_2y +: 4];
+            assign reg_y_x2[4*i_2y + 0] = (i_2y == 0) ? 1'b0 : (reg_y[4*(i_2y-1) +: 4] >= 4'd5);
+            assign reg_y_x2[4*i_2y + 1] = (cur_y == 4'd1 || cur_y == 4'd3 || cur_y == 4'd6 || cur_y == 4'd8);
+            assign reg_y_x2[4*i_2y + 2] = (cur_y == 4'd2 || cur_y == 4'd3 || cur_y == 4'd7 || cur_y == 4'd8);
+            assign reg_y_x2[4*i_2y + 3] = (cur_y == 4'd4 || cur_y == 4'd9);
         end
     endgenerate
-    assign reg_y_x2[4*(P+1)-1 : 4*P] = {3'b000, carry_2y[P]};
+    assign reg_y_x2[4*(P+1)-1 : 4*P] = {3'b000, (reg_y[4*(P-1) +: 4] >= 4'd5)};
 
     wire [3:0] lut_root_digit;
     bcd_lut_root u_lut_root (

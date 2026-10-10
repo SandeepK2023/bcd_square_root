@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date             : Sat Oct  3 20:33:55 2026
-| Host             : KS running 64-bit major release  (build 9200)
+| Tool Version     : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date             : Sat Oct 10 20:29:09 2026
+| Host             : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
 | Command          : report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 | Design           : bcd_sqrt_top
 | Device           : xcvu9p-flga2104-3-e
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.669        |
+| Total On-Chip Power (W)  | 2.671        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.099        |
+| Dynamic (W)              | 0.101        |
 | Device Static (W)        | 2.570        |
 | Effective TJA (C/W)      | 0.5          |
 | Max Ambient (C)          | 98.5         |
@@ -53,15 +53,15 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.002 |        3 |       --- |             --- |
-| CLB Logic      |     0.009 |      799 |       --- |             --- |
-|   LUT as Logic |     0.009 |      592 |   1182240 |            0.05 |
+| CLB Logic      |     0.009 |      800 |       --- |             --- |
+|   LUT as Logic |     0.009 |      596 |   1182240 |            0.05 |
 |   CARRY8       |    <0.001 |       29 |    147780 |            0.02 |
 |   Register     |    <0.001 |      109 |   2364480 |           <0.01 |
 |   Others       |     0.000 |       13 |       --- |             --- |
-| Signals        |     0.010 |      705 |       --- |             --- |
-| I/O            |     0.077 |       93 |       832 |           11.18 |
+| Signals        |     0.011 |      707 |       --- |             --- |
+| I/O            |     0.079 |       93 |       832 |           11.18 |
 | Static Power   |     2.570 |          |           |                 |
-| Total          |     2.669 |          |           |                 |
+| Total          |     2.671 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -130,7 +130,7 @@ Table of Contents
 +-------+--------+-----------------+
 | Clock | Domain | Constraint (ns) |
 +-------+--------+-----------------+
-| clk   | clk    |             4.1 |
+| clk   | clk    |             4.0 |
 +-------+--------+-----------------+
 
 
@@ -143,8 +143,8 @@ Table of Contents
 +-----------------+-----------+
 | Name            | Power (W) |
 +-----------------+-----------+
-| bcd_sqrt_top    |     0.099 |
-|   u_div         |     0.007 |
+| bcd_sqrt_top    |     0.101 |
+|   u_div         |     0.008 |
 |   u_mult_left   |     0.002 |
 |     u_addsub_pp |     0.002 |
 |   u_mult_right  |     0.003 |
