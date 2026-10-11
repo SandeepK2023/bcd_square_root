@@ -103,7 +103,7 @@ proc run_grid_sweep { clk_port cand_list grid_jobs tag } {
     return [list $best_tclk $best_wns]
 }
 
-proc find_best_tclk { {clk_port "clk"} {initial_tclk 23.603} {target_min_wns 0.000} {target_max_wns 0.010} {max_iters 30} {grid_jobs 30} } {
+proc find_best_tclk { {clk_port "clk"} {initial_tclk 23.603} {target_min_wns 0.000} {target_max_wns 0.010} {max_iters 30} {grid_jobs 31} } {
     if {[string is double -strict $clk_port]} {
         set initial_tclk $clk_port
         set clk_port "clk"
@@ -122,6 +122,16 @@ proc find_best_tclk { {clk_port "clk"} {initial_tclk 23.603} {target_min_wns 0.0
     if {$constr_file == ""} {
         set constr_file [lindex [get_files -of_objects [current_fileset -constrset] *.xdc] 0]
     }
+
+    puts [format "\nPreparing fresh synthesis with initial Tclk = %.3f ns..." $cur_tclk]
+    if {$constr_file != ""} {
+        set fh [open $constr_file w]
+        puts $fh [format "create_clock -period %.3f -name clk \[get_ports %s\]" $cur_tclk $clk_port]
+        close $fh
+    }
+    reset_run synth_1
+    launch_runs synth_1
+    wait_on_run synth_1
 
     while {$iter < $max_iters} {
         incr iter
@@ -207,8 +217,7 @@ proc find_best_tclk { {clk_port "clk"} {initial_tclk 23.603} {target_min_wns 0.0
 
     puts [format "\n--- Starting Phase 2: Parallel Grid (Step: 0.010 ns) around %.3f ns ---" $best_period]
     set cand_list_g1 [list]
-    for {set k -15} {$k <= 15} {incr k} {
-        if {$k == 0} continue
+    for {set k -25} {$k <= 5} {incr k} {
         set cand [expr {round(($best_period + $k * 0.010) * 1000.0) / 1000.0}]
         if {$cand > 0.05} {
             lappend cand_list_g1 $cand
@@ -236,8 +245,7 @@ proc find_best_tclk { {clk_port "clk"} {initial_tclk 23.603} {target_min_wns 0.0
     } else {
         puts [format "\n--- Starting Phase 3: Fine Parallel Grid (Step: 0.001 ns) around %.3f ns ---" $best_g1_tclk]
         set cand_list_g2 [list]
-        for {set k -15} {$k <= 15} {incr k} {
-            if {$k == 0} continue
+        for {set k -25} {$k <= 5} {incr k} {
             set cand [expr {round(($best_g1_tclk + $k * 0.001) * 1000.0) / 1000.0}]
             if {$cand > 0.05} {
                 lappend cand_list_g2 $cand
