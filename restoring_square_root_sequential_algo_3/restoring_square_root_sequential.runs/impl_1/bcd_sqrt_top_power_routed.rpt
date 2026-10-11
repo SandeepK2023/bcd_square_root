@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date             : Sat Oct  3 22:08:19 2026
+| Date             : Mon Oct 12 01:04:58 2026
 | Host             : KS running 64-bit major release  (build 9200)
 | Command          : report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 | Design           : bcd_sqrt_top
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.721        |
+| Total On-Chip Power (W)  | 2.724        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.151        |
+| Dynamic (W)              | 0.153        |
 | Device Static (W)        | 2.571        |
 | Effective TJA (C/W)      | 0.5          |
 | Max Ambient (C)          | 98.5         |
@@ -52,17 +52,17 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Clocks         |     0.004 |        3 |       --- |             --- |
-| CLB Logic      |     0.026 |     1439 |       --- |             --- |
-|   LUT as Logic |     0.024 |     1107 |   1182240 |            0.09 |
+| Clocks         |     0.006 |        3 |       --- |             --- |
+| CLB Logic      |     0.026 |     1442 |       --- |             --- |
+|   LUT as Logic |     0.023 |     1120 |   1182240 |            0.09 |
 |   CARRY8       |     0.002 |       79 |    147780 |            0.05 |
-|   Register     |    <0.001 |      133 |   2364480 |           <0.01 |
+|   Register     |    <0.001 |      136 |   2364480 |           <0.01 |
 |   Others       |     0.000 |       25 |       --- |             --- |
 |   F7/F8 Muxes  |     0.000 |       28 |   1182240 |           <0.01 |
-| Signals        |     0.032 |     1314 |       --- |             --- |
-| I/O            |     0.089 |       93 |       832 |           11.18 |
+| Signals        |     0.032 |     1313 |       --- |             --- |
+| I/O            |     0.090 |       93 |       832 |           11.18 |
 | Static Power   |     2.571 |          |           |                 |
-| Total          |     2.721 |          |           |                 |
+| Total          |     2.724 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -72,7 +72,7 @@ Table of Contents
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source     | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint     |       0.900 |     0.918 |       0.068 |      0.850 |       NA    | Unspecified | NA         |
+| Vccint     |       0.900 |     0.921 |       0.071 |      0.850 |       NA    | Unspecified | NA         |
 | Vccint_io  |       0.900 |     0.275 |       0.004 |      0.271 |       NA    | Unspecified | NA         |
 | Vccbram    |       0.900 |     0.016 |       0.000 |      0.016 |       NA    | Unspecified | NA         |
 | Vccaux     |       1.800 |     0.651 |       0.000 |      0.651 |       NA    | Unspecified | NA         |
@@ -144,13 +144,13 @@ Table of Contents
 +-------------------------------+-----------+
 | Name                          | Power (W) |
 +-------------------------------+-----------+
-| bcd_sqrt_top                  |     0.151 |
+| bcd_sqrt_top                  |     0.153 |
 |   gen_cand_ops[1].u_mult_cand |     0.003 |
 |     u_add_pp                  |     0.003 |
 |   gen_cand_ops[2].u_mult_cand |     0.015 |
 |     u_add_pp                  |     0.015 |
-|   gen_cand_ops[3].u_mult_cand |     0.008 |
-|     u_sub_pp                  |     0.008 |
+|   gen_cand_ops[3].u_mult_cand |     0.007 |
+|     u_sub_pp                  |     0.007 |
 |   gen_cand_ops[4].u_mult_cand |     0.005 |
 |     u_sub_pp                  |     0.005 |
 |   gen_cand_ops[6].u_mult_cand |     0.004 |

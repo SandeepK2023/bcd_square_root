@@ -3,10 +3,10 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Mon Oct  5 19:05:30 2026
-# Process ID         : 35296
+# Start of session at: Sun Oct 11 18:38:06 2026
+# Process ID         : 27340
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent3924 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_2\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent1956 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_2\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2\vivado.jou
 # Running On         : KS
@@ -17,10 +17,15 @@
 # CPU Physical cores : 16
 # CPU Logical cores  : 22
 # Host memory        : 33945 MB
-# Swap memory        : 11062 MB
-# Total Virtual      : 45007 MB
-# Available Virtual  : 12061 MB
+# Swap memory        : 10961 MB
+# Total Virtual      : 44907 MB
+# Available Virtual  : 13398 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.xpr}
 update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+open_run impl_1
+report_utilization -name utilization_1

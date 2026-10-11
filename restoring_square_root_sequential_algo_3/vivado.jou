@@ -3,10 +3,10 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sat Oct 10 16:13:43 2026
-# Process ID         : 14968
+# Start of session at: Sun Oct 11 13:46:04 2026
+# Process ID         : 61328
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent19048 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_3\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent57868 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_3\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3\vivado.jou
 # Running On         : KS
@@ -19,8 +19,68 @@
 # Host memory        : 33945 MB
 # Swap memory        : 10961 MB
 # Total Virtual      : 44907 MB
-# Available Virtual  : 11712 MB
+# Available Virtual  : 15344 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.xpr}
 update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run impl_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+open_run impl_1
+open_run impl_1
+report_utilization -name utilization_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 21
+wait_on_run impl_1
+reset_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 22
+wait_on_run impl_1
