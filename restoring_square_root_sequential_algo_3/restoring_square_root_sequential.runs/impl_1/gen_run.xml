@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1791745823">
+<GenRun Id="impl_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1791809396">
   <File Type="PA-TCL" Name="bcd_sqrt_top.tcl"/>
   <File Type="REPORTS-TCL" Name="bcd_sqrt_top_reports.tcl"/>
   <File Type="INIT-TIMING" Name="bcd_sqrt_top_timing_summary_init.rpt"/>
@@ -93,13 +93,6 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PPRDIR/design_codes/bcd_lut_root.v">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
     <File Path="$PPRDIR/design_codes/bcd_mult_nx1.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -116,6 +109,14 @@
     </File>
     <File Path="$PPRDIR/design_codes/bcd_sqrt_top.v">
       <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/design_codes/bcd_lut_root.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>

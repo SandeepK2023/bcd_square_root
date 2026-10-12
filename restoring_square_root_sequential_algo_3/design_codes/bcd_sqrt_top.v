@@ -39,13 +39,6 @@ module bcd_sqrt_top #(
     endgenerate
     assign reg_y_x2[4*(P+1)-1 : 4*P] = {3'b000, (reg_y[4*(P-1) +: 4] >= 4'd5)};
 
-    wire [3:0] lut_root_digit;
-    bcd_lut_root u_lut_root (
-        .v_in       (reg_w[4*P-1 : 4*(P-2)]),
-        .root_digit (lut_root_digit)
-    );
-
-    wire is_step1 = (step == 6'd1);
 
     wire [4*(P+2)-1:0] sub_diff_cand [0:9];
     wire               sub_borrow_cand [0:9];
@@ -83,28 +76,19 @@ module bcd_sqrt_top #(
     assign auto_digit[3] = ~sub_borrow_cand[8];
     assign auto_digit[2] = ~sub_borrow_cand[4] & sub_borrow_cand[8];
     assign auto_digit[1] = (~sub_borrow_cand[2] & sub_borrow_cand[4]) | (~sub_borrow_cand[6] & sub_borrow_cand[8]);
-    assign auto_digit[0] = ~(sub_borrow_cand[1] ^ sub_borrow_cand[2] ^ sub_borrow_cand[3] ^ 
-                             sub_borrow_cand[4] ^ sub_borrow_cand[5] ^ sub_borrow_cand[6] ^ 
-                             sub_borrow_cand[7] ^ sub_borrow_cand[8] ^ sub_borrow_cand[9]);
+    assign auto_digit[0] = sub_borrow_cand[4] ? (sub_borrow_cand[2] ? ~sub_borrow_cand[1] : ~sub_borrow_cand[3]) :
+                           (sub_borrow_cand[8] ? (sub_borrow_cand[6] ? ~sub_borrow_cand[5] : ~sub_borrow_cand[7]) : ~sub_borrow_cand[9]);
 
-    wire [3:0] selected_digit = is_step1 ? lut_root_digit : auto_digit;
+    wire [3:0] selected_digit = auto_digit;
 
-    reg [4*(P+1)-1:0] next_w;
-    always @(*) begin
-        case (selected_digit)
-            4'd0: next_w = sub_diff_cand[0][4*(P+1)-1:0];
-            4'd1: next_w = sub_diff_cand[1][4*(P+1)-1:0];
-            4'd2: next_w = sub_diff_cand[2][4*(P+1)-1:0];
-            4'd3: next_w = sub_diff_cand[3][4*(P+1)-1:0];
-            4'd4: next_w = sub_diff_cand[4][4*(P+1)-1:0];
-            4'd5: next_w = sub_diff_cand[5][4*(P+1)-1:0];
-            4'd6: next_w = sub_diff_cand[6][4*(P+1)-1:0];
-            4'd7: next_w = sub_diff_cand[7][4*(P+1)-1:0];
-            4'd8: next_w = sub_diff_cand[8][4*(P+1)-1:0];
-            4'd9: next_w = sub_diff_cand[9][4*(P+1)-1:0];
-            default: next_w = sub_diff_cand[0][4*(P+1)-1:0];
-        endcase
-    end
+    wire [4*(P+1)-1:0] pair_w_0 = sub_borrow_cand[1] ? sub_diff_cand[0][4*(P+1)-1:0] : sub_diff_cand[1][4*(P+1)-1:0];
+    wire [4*(P+1)-1:0] pair_w_1 = sub_borrow_cand[3] ? sub_diff_cand[2][4*(P+1)-1:0] : sub_diff_cand[3][4*(P+1)-1:0];
+    wire [4*(P+1)-1:0] pair_w_2 = sub_borrow_cand[5] ? sub_diff_cand[4][4*(P+1)-1:0] : sub_diff_cand[5][4*(P+1)-1:0];
+    wire [4*(P+1)-1:0] pair_w_3 = sub_borrow_cand[7] ? sub_diff_cand[6][4*(P+1)-1:0] : sub_diff_cand[7][4*(P+1)-1:0];
+    wire [4*(P+1)-1:0] pair_w_4 = sub_borrow_cand[9] ? sub_diff_cand[8][4*(P+1)-1:0] : sub_diff_cand[9][4*(P+1)-1:0];
+
+    wire [4*(P+1)-1:0] next_w = sub_borrow_cand[4] ? (sub_borrow_cand[2] ? pair_w_0 : pair_w_1) :
+                                (sub_borrow_cand[8] ? (sub_borrow_cand[6] ? pair_w_2 : pair_w_3) : pair_w_4);
 
     integer k;
 
