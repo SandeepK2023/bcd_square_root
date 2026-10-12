@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/UnitCtrl.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'UnitCtrl'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/sq_root_r10_opt.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'sq_root_r10_opt'

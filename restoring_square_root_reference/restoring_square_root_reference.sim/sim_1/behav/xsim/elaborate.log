@@ -1,0 +1,58 @@
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_bcd_sqrt_behav xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling package unisim.vcomponents
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling architecture behavioral of entity xil_defaultlib.UnitCtrl [unitctrl_default]
+Compiling architecture behavioral of entity xil_defaultlib.cell_mult_x2 [cell_mult_x2_default]
+Compiling architecture behavioral of entity xil_defaultlib.mult_bcd_x2 [\mult_bcd_x2(p=7)\]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture behavioral of entity xil_defaultlib.CmpBCD [\CmpBCD(n=3)\]
+Compiling architecture behavioral of entity xil_defaultlib.div_custom [div_custom_default]
+Compiling architecture behavioral of entity xil_defaultlib.square_root_2 [square_root_2_default]
+Compiling architecture lut2_v of entity unisim.LUT2 [\LUT2(init="0110")(0,3)\]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000000000000000000...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000000000000000000...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000000000000000000...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000000000000000000...]
+Compiling architecture ldce_v of entity unisim.LDCE [ldce_default]
+Compiling architecture behavioral of entity xil_defaultlib.Sum4Vaz [sum4vaz_default]
+Compiling architecture behavioral of entity xil_defaultlib.sumNVaz [\sumNVaz(ndigit=8)\]
+Compiling architecture behavioral of entity xil_defaultlib.adder_BCD_L6 [\adder_BCD_L6(tadd=2,ndigit=8)\]
+Compiling architecture lut6_2_v of entity unisim.LUT6_2 [\LUT6_2(init="000000000000000011...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000000000000000000...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000000000000000000...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000000000000000000...]
+Compiling architecture lut6_2_v of entity unisim.LUT6_2 [\LUT6_2(init="000000110101000000...]
+Compiling architecture lut6_2_v of entity unisim.LUT6_2 [\LUT6_2(init="000000110000000000...]
+Compiling architecture lut6_2_v of entity unisim.LUT6_2 [\LUT6_2(init="000000110001100000...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="00000010010100100000...]
+Compiling architecture behavioral of entity xil_defaultlib.SignedRx5Recoder [signedrx5recoder_default]
+Compiling architecture behavioral of entity xil_defaultlib.mult_bcd_x2 [mult_bcd_x2_default]
+Compiling architecture behavioral of entity xil_defaultlib.sumNVaz [\sumNVaz(ndigit=9)\]
+Compiling architecture behavioral of entity xil_defaultlib.adder_BCD_L6 [\adder_BCD_L6(tadd=2,ndigit=9)\]
+Compiling architecture behavioral of entity xil_defaultlib.Mult_Nx1_vaz [\Mult_Nx1_vaz(ndigit=8)\]
+Compiling architecture lut6_2_v of entity unisim.LUT6_2 [\LUT6_2(init="000000000000000000...]
+Compiling architecture lut6_2_v of entity unisim.LUT6_2 [\LUT6_2(init="000000000000000000...]
+Compiling architecture behavioral of entity xil_defaultlib.SubBCD [\SubBCD(n=9)\]
+Compiling architecture behavioral of entity xil_defaultlib.sq_root_r10_opt [sq_root_r10_opt_default]
+Compiling module xil_defaultlib.tb_bcd_sqrt
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_bcd_sqrt_behav
