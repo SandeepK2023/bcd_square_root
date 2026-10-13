@@ -1,20 +1,10 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="60880" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado" Owner="23EC01043" Host="vlsi-srv.iitbbs.ac.in" Pid="1654981" HostCore="112" HostMemory="394409532">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="43328" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="26792" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="53628" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado" Owner="23EC01043" Host="vlsi-srv.iitbbs.ac.in" Pid="1694719" HostCore="112" HostMemory="394409532">
     </Process>
 </ProcessHandle>

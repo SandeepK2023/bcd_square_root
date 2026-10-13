@@ -40,10 +40,10 @@ module bcd_sqrt_top #(
     assign reg_y_x2[4*(P+1)-1 : 4*P] = {3'b000, (reg_y[4*(P-1) +: 4] >= 4'd5)};
 
 
-    wire [4*(P+2)-1:0] sub_diff_cand [0:9];
+    wire [4*(P+1)-1:0] sub_diff_cand [0:9];
     wire               sub_borrow_cand [0:9];
 
-    assign sub_diff_cand[0]   = reg_w_x10;
+    assign sub_diff_cand[0]   = reg_w_x10[4*(P+1)-1:0];
     assign sub_borrow_cand[0] = 1'b0;
 
     genvar d_idx, p_idx;
@@ -56,13 +56,13 @@ module bcd_sqrt_top #(
             assign cand_val[4*(P+1)-1 : 4*P] = reg_y_x2[4*(P+1)-1 : 4*P];
 
             wire [4*(P+2)-1:0] mult_out;
-            bcd_mult_nx1 #(.P(P), .DIGITS(P+1)) u_mult_cand (
+            bcd_mult_nx1 #(.P(P), .DIGITS(P+1), .D_CONST(d_idx[3:0])) u_mult_cand (
                 .a    (cand_val),
                 .d    (d_idx[3:0]),
                 .prod (mult_out)
             );
 
-            bcd_sub_n #(.P(P), .DIGITS(P+2)) u_sub_cand (
+            bcd_sub_n #(.P(P), .DIGITS(P+2), .DIFF_DIGITS(P+1)) u_sub_cand (
                 .a    (reg_w_x10),
                 .b    (mult_out),
                 .bin  (1'b0),
@@ -81,11 +81,11 @@ module bcd_sqrt_top #(
 
     wire [3:0] selected_digit = auto_digit;
 
-    wire [4*(P+1)-1:0] pair_w_0 = sub_borrow_cand[1] ? sub_diff_cand[0][4*(P+1)-1:0] : sub_diff_cand[1][4*(P+1)-1:0];
-    wire [4*(P+1)-1:0] pair_w_1 = sub_borrow_cand[3] ? sub_diff_cand[2][4*(P+1)-1:0] : sub_diff_cand[3][4*(P+1)-1:0];
-    wire [4*(P+1)-1:0] pair_w_2 = sub_borrow_cand[5] ? sub_diff_cand[4][4*(P+1)-1:0] : sub_diff_cand[5][4*(P+1)-1:0];
-    wire [4*(P+1)-1:0] pair_w_3 = sub_borrow_cand[7] ? sub_diff_cand[6][4*(P+1)-1:0] : sub_diff_cand[7][4*(P+1)-1:0];
-    wire [4*(P+1)-1:0] pair_w_4 = sub_borrow_cand[9] ? sub_diff_cand[8][4*(P+1)-1:0] : sub_diff_cand[9][4*(P+1)-1:0];
+    wire [4*(P+1)-1:0] pair_w_0 = sub_borrow_cand[1] ? sub_diff_cand[0] : sub_diff_cand[1];
+    wire [4*(P+1)-1:0] pair_w_1 = sub_borrow_cand[3] ? sub_diff_cand[2] : sub_diff_cand[3];
+    wire [4*(P+1)-1:0] pair_w_2 = sub_borrow_cand[5] ? sub_diff_cand[4] : sub_diff_cand[5];
+    wire [4*(P+1)-1:0] pair_w_3 = sub_borrow_cand[7] ? sub_diff_cand[6] : sub_diff_cand[7];
+    wire [4*(P+1)-1:0] pair_w_4 = sub_borrow_cand[9] ? sub_diff_cand[8] : sub_diff_cand[9];
 
     wire [4*(P+1)-1:0] next_w = sub_borrow_cand[4] ? (sub_borrow_cand[2] ? pair_w_0 : pair_w_1) :
                                 (sub_borrow_cand[8] ? (sub_borrow_cand[6] ? pair_w_2 : pair_w_3) : pair_w_4);

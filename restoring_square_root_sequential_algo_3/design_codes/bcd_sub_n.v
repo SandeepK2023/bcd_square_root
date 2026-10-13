@@ -2,13 +2,14 @@
 
 module bcd_sub_n #(
     parameter P = 7,
-    parameter DIGITS = P + 2
+    parameter DIGITS = P + 2,
+    parameter DIFF_DIGITS = DIGITS
 )(
-    input  wire [4*DIGITS-1:0] a,
-    input  wire [4*DIGITS-1:0] b,
-    input  wire                bin,
-    output wire [4*DIGITS-1:0] diff,
-    output wire                bout
+    input  wire [4*DIGITS-1:0]      a,
+    input  wire [4*DIGITS-1:0]      b,
+    input  wire                     bin,
+    output wire [4*DIFF_DIGITS-1:0] diff,
+    output wire                     bout
 );
 
     wire [4*DIGITS:0] raw_diff;
@@ -16,7 +17,7 @@ module bcd_sub_n #(
 
     genvar i;
     generate
-        for (i = 0; i < DIGITS; i = i + 1) begin : gen_digits
+        for (i = 0; i < DIFF_DIGITS; i = i + 1) begin : gen_digits
             wire borrow_i;
             if (i < DIGITS - 1) begin
                 assign borrow_i = a[4*(i+1)] ^ b[4*(i+1)] ^ raw_diff[4*(i+1)];

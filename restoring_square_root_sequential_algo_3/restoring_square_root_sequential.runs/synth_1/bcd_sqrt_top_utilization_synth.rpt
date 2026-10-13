@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Mon Oct 12 18:21:18 2026
-| Host         : KS running 64-bit major release  (build 9200)
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed Oct 14 01:08:38 2026
+| Host         : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
 | Command      : report_utilization -file bcd_sqrt_top_utilization_synth.rpt -pb bcd_sqrt_top_utilization_synth.pb
 | Design       : bcd_sqrt_top
 | Device       : xcvu9p-flga2104-3-e
@@ -35,13 +35,13 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               | 1150 |     0 |          0 |   1182240 |  0.10 |
-|   LUT as Logic          | 1150 |     0 |          0 |   1182240 |  0.10 |
+| CLB LUTs*               | 1074 |     0 |          0 |   1182240 |  0.09 |
+|   LUT as Logic          | 1074 |     0 |          0 |   1182240 |  0.09 |
 |   LUT as Memory         |    0 |     0 |          0 |    591840 |  0.00 |
 | CLB Registers           |   71 |     0 |          0 |   2364480 | <0.01 |
 |   Register as Flip Flop |   71 |     0 |          0 |   2364480 | <0.01 |
 |   Register as Latch     |    0 |     0 |          0 |   2364480 |  0.00 |
-| CARRY8                  |   79 |     0 |          0 |    147780 |  0.05 |
+| CARRY8                  |   74 |     0 |          0 |    147780 |  0.05 |
 | F7 Muxes                |    0 |     0 |          0 |    591120 |  0.00 |
 | F8 Muxes                |    0 |     0 |          0 |    295560 |  0.00 |
 | F9 Muxes                |    0 |     0 |          0 |    147780 |  0.00 |
@@ -159,15 +159,15 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT6     |  469 |                 CLB |
-| LUT5     |  397 |                 CLB |
-| LUT4     |  152 |                 CLB |
-| LUT2     |   88 |                 CLB |
-| CARRY8   |   79 |                 CLB |
+| LUT5     |  399 |                 CLB |
+| LUT6     |  397 |                 CLB |
+| LUT4     |  158 |                 CLB |
+| CARRY8   |   74 |                 CLB |
+| LUT2     |   73 |                 CLB |
 | FDCE     |   69 |            Register |
 | OBUF     |   62 |                 I/O |
 | LUT3     |   57 |                 CLB |
-| LUT1     |   33 |                 CLB |
+| LUT1     |   35 |                 CLB |
 | INBUF    |   31 |                 I/O |
 | IBUFCTRL |   31 |              Others |
 | FDPE     |    2 |            Register |
