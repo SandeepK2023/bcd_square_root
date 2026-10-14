@@ -1,0 +1,77 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Oct 14 20:44:35 2026
+# Process ID         : 2045097
+# Current directory  : /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3
+# Command line       : vivado restoring_square_root_sequential.xpr
+# Log file           : /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/vivado.log
+# Journal file       : /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/vivado.jou
+# Running On         : vlsi-srv.iitbbs.ac.in
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux 9.6 (Plow)
+# Processor Detail   : INTEL(R) XEON(R) GOLD 5520+
+# CPU Frequency      : 3953.710 MHz
+# CPU Physical cores : 56
+# CPU Logical cores  : 112
+# Host memory        : 403875 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 408170 MB
+# Available Virtual  : 367369 MB
+#-----------------------------------------------------------
+start_gui
+open_project restoring_square_root_sequential.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [Project 1-313] Project file moved from 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:06 . Memory (MB): peak = 8347.062 ; gain = 509.570 ; free physical = 313746 ; free virtual = 349235
+update_compile_order -fileset sources_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+launch_runs impl_1 -jobs 56
+[Wed Oct 14 20:45:05 2026] Launched synth_1...
+Run output will be captured here: /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/runme.log
+[Wed Oct 14 20:45:05 2026] Launched impl_1...
+Run output will be captured here: /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 9352.875 ; gain = 0.000 ; free physical = 312649 ; free virtual = 348147
+INFO: [Netlist 29-17] Analyzing 103 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 9352.875 ; gain = 0.000 ; free physical = 312652 ; free virtual = 348149
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9751.734 ; gain = 0.000 ; free physical = 312355 ; free virtual = 347855
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 9751.734 ; gain = 0.000 ; free physical = 312352 ; free virtual = 347852
+Read PlaceDB: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 9751.734 ; gain = 0.000 ; free physical = 312352 ; free virtual = 347852
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9751.734 ; gain = 0.000 ; free physical = 312352 ; free virtual = 347852
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 10026.945 ; gain = 275.211 ; free physical = 312081 ; free virtual = 347581
+Read Physdb Files: Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 10026.945 ; gain = 275.211 ; free physical = 312081 ; free virtual = 347581
+Restored from archive | CPU: 3.720000 secs | Memory: 262.895813 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 10026.945 ; gain = 275.211 ; free physical = 312081 ; free virtual = 347581
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10026.945 ; gain = 0.000 ; free physical = 312081 ; free virtual = 347580
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 31 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 31 instances
+
+open_run: Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 10586.664 ; gain = 2183.430 ; free physical = 311185 ; free virtual = 346711
+report_utilization -name utilization_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Oct 14 20:51:37 2026...

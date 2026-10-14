@@ -18,7 +18,7 @@ module bcd_sqrt_top #(
     localparam S_DONE = 2'd2;
 
     reg [1:0] state;
-    reg [5:0] step;
+    reg [P-1:0] step_mask;
 
     reg [4*(P+1)-1:0] reg_w;
     reg [4*P-1:0]     reg_y;
@@ -39,7 +39,7 @@ module bcd_sqrt_top #(
         for (d_idx = 1; d_idx <= 9; d_idx = d_idx + 1) begin : gen_cand_ops
             wire [4*(P+1)-1:0] cand_val;
             for (p_idx = 0; p_idx < P; p_idx = p_idx + 1) begin : gen_cand_digits
-                assign cand_val[4*p_idx +: 4] = (step == (P - p_idx)) ? d_idx[3:0] : reg_2y[4*p_idx +: 4];
+                assign cand_val[4*p_idx +: 4] = step_mask[p_idx] ? d_idx[3:0] : reg_2y[4*p_idx +: 4];
             end
             assign cand_val[4*(P+1)-1 : 4*P] = reg_2y[4*(P+1)-1 : 4*P];
 
@@ -82,8 +82,8 @@ module bcd_sqrt_top #(
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            state   <= S_IDLE;
-            step    <= 6'd0;
+            state     <= S_IDLE;
+            step_mask <= {P{1'b0}};
             reg_w   <= {(4*(P+1)){1'b0}};
             reg_y   <= {(4*P){1'b0}};
             reg_2y  <= {(4*(P+1)){1'b0}};
@@ -95,8 +95,8 @@ module bcd_sqrt_top #(
                     done <= 1'b0;
                     if (start) begin
                         ready <= 1'b0;
-                        state <= S_CALC;
-                        step  <= 6'd1;
+                        state     <= S_CALC;
+                        step_mask <= {1'b1, {(P-1){1'b0}}};
                         reg_w <= {4'd0, radicand_in};
                         reg_y <= {(4*P){1'b0}};
                         reg_2y <= {(4*(P+1)){1'b0}};
@@ -108,7 +108,7 @@ module bcd_sqrt_top #(
                 S_CALC: begin
                     reg_w <= next_w;
                     for (k = 0; k < P; k = k + 1) begin
-                        if (step == (P - k)) begin
+                        if (step_mask[k]) begin
                             reg_y[4*k +: 4] <= selected_digit;
                             reg_2y[4*k + 0] <= 1'b0;
                             reg_2y[4*k + 1] <= (selected_digit == 4'd1 || selected_digit == 4'd3 || selected_digit == 4'd6 || selected_digit == 4'd8);
@@ -119,16 +119,16 @@ module bcd_sqrt_top #(
                             end
                         end
                     end
-                    if (step == 6'd1) begin
+                    if (step_mask[P-1]) begin
                         reg_2y[4*P +: 4] <= {3'b000, (selected_digit >= 4'd5)};
                     end
 
-                    if (step == P) begin
+                    if (step_mask[0]) begin
                         state <= S_DONE;
                         done  <= 1'b1;
                         ready <= 1'b1;
                     end else begin
-                        step <= step + 6'd1;
+                        step_mask <= {1'b0, step_mask[P-1:1]};
                     end
                 end
 
