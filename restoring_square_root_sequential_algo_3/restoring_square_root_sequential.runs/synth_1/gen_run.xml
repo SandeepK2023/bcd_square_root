@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1791920281" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/bcd_sqrt_top.dcp">
-  <File Type="VDS-TIMINGSUMMARY" Name="bcd_sqrt_top_timing_summary_synth.rpt"/>
-  <File Type="RDS-DCP" Name="bcd_sqrt_top.dcp"/>
-  <File Type="RDS-UTIL-PB" Name="bcd_sqrt_top_utilization_synth.pb"/>
-  <File Type="RDS-UTIL" Name="bcd_sqrt_top_utilization_synth.rpt"/>
-  <File Type="RDS-PROPCONSTRS" Name="bcd_sqrt_top_drc_synth.rpt"/>
-  <File Type="RDS-RDS" Name="bcd_sqrt_top.vds"/>
-  <File Type="REPORTS-TCL" Name="bcd_sqrt_top_reports.tcl"/>
-  <File Type="VDS-TIMING-PB" Name="bcd_sqrt_top_timing_summary_synth.pb"/>
+<GenRun Id="synth_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1791953208" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/bcd_sqrt_top.dcp">
   <File Type="PA-TCL" Name="bcd_sqrt_top.tcl"/>
+  <File Type="REPORTS-TCL" Name="bcd_sqrt_top_reports.tcl"/>
+  <File Type="RDS-RDS" Name="bcd_sqrt_top.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="bcd_sqrt_top_drc_synth.rpt"/>
+  <File Type="RDS-UTIL" Name="bcd_sqrt_top_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="bcd_sqrt_top_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="bcd_sqrt_top.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="bcd_sqrt_top_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="bcd_sqrt_top_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PPRDIR/design_codes/bcd_adder_n.v">
@@ -120,14 +120,6 @@
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedInSteps" Val="synth_1"/>
-        <Attr Name="AutoDcp" Val="1"/>
-      </FileInfo>
-    </File>
-    <File Path="$PSRCDIR/utils_1/imports/impl_1/bcd_sqrt_top_routed.dcp">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedInSteps" Val="impl_1"/>
         <Attr Name="AutoDcp" Val="1"/>
       </FileInfo>
     </File>

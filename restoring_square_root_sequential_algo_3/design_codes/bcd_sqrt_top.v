@@ -25,19 +25,7 @@ module bcd_sqrt_top #(
 
     wire [4*(P+2)-1:0] reg_w_x10 = {reg_w, 4'd0};
 
-    wire [4*(P+1)-1:0] reg_y_x2;
-
-    genvar i_2y;
-    generate
-        for (i_2y = 0; i_2y < P; i_2y = i_2y + 1) begin : gen_double_digits
-            wire [3:0] cur_y = reg_y[4*i_2y +: 4];
-            assign reg_y_x2[4*i_2y + 0] = (i_2y == 0) ? 1'b0 : (reg_y[4*(i_2y-1) +: 4] >= 4'd5);
-            assign reg_y_x2[4*i_2y + 1] = (cur_y == 4'd1 || cur_y == 4'd3 || cur_y == 4'd6 || cur_y == 4'd8);
-            assign reg_y_x2[4*i_2y + 2] = (cur_y == 4'd2 || cur_y == 4'd3 || cur_y == 4'd7 || cur_y == 4'd8);
-            assign reg_y_x2[4*i_2y + 3] = (cur_y == 4'd4 || cur_y == 4'd9);
-        end
-    endgenerate
-    assign reg_y_x2[4*(P+1)-1 : 4*P] = {3'b000, (reg_y[4*(P-1) +: 4] >= 4'd5)};
+    reg [4*(P+1)-1:0] reg_2y;
 
 
     wire [4*(P+1)-1:0] sub_diff_cand [0:9];
@@ -51,9 +39,9 @@ module bcd_sqrt_top #(
         for (d_idx = 1; d_idx <= 9; d_idx = d_idx + 1) begin : gen_cand_ops
             wire [4*(P+1)-1:0] cand_val;
             for (p_idx = 0; p_idx < P; p_idx = p_idx + 1) begin : gen_cand_digits
-                assign cand_val[4*p_idx +: 4] = (step == (P - p_idx)) ? d_idx[3:0] : reg_y_x2[4*p_idx +: 4];
+                assign cand_val[4*p_idx +: 4] = (step == (P - p_idx)) ? d_idx[3:0] : reg_2y[4*p_idx +: 4];
             end
-            assign cand_val[4*(P+1)-1 : 4*P] = reg_y_x2[4*(P+1)-1 : 4*P];
+            assign cand_val[4*(P+1)-1 : 4*P] = reg_2y[4*(P+1)-1 : 4*P];
 
             wire [4*(P+2)-1:0] mult_out;
             bcd_mult_nx1 #(.P(P), .DIGITS(P+1), .D_CONST(d_idx[3:0])) u_mult_cand (
@@ -98,6 +86,7 @@ module bcd_sqrt_top #(
             step    <= 6'd0;
             reg_w   <= {(4*(P+1)){1'b0}};
             reg_y   <= {(4*P){1'b0}};
+            reg_2y  <= {(4*(P+1)){1'b0}};
             ready   <= 1'b1;
             done    <= 1'b0;
         end else begin
@@ -110,6 +99,7 @@ module bcd_sqrt_top #(
                         step  <= 6'd1;
                         reg_w <= {4'd0, radicand_in};
                         reg_y <= {(4*P){1'b0}};
+                        reg_2y <= {(4*(P+1)){1'b0}};
                     end else begin
                         ready <= 1'b1;
                     end
@@ -120,7 +110,17 @@ module bcd_sqrt_top #(
                     for (k = 0; k < P; k = k + 1) begin
                         if (step == (P - k)) begin
                             reg_y[4*k +: 4] <= selected_digit;
+                            reg_2y[4*k + 0] <= 1'b0;
+                            reg_2y[4*k + 1] <= (selected_digit == 4'd1 || selected_digit == 4'd3 || selected_digit == 4'd6 || selected_digit == 4'd8);
+                            reg_2y[4*k + 2] <= (selected_digit == 4'd2 || selected_digit == 4'd3 || selected_digit == 4'd7 || selected_digit == 4'd8);
+                            reg_2y[4*k + 3] <= (selected_digit == 4'd4 || selected_digit == 4'd9);
+                            if (k < P - 1) begin
+                                reg_2y[4*(k+1) + 0] <= (selected_digit >= 4'd5);
+                            end
                         end
+                    end
+                    if (step == 6'd1) begin
+                        reg_2y[4*P +: 4] <= {3'b000, (selected_digit >= 4'd5)};
                     end
 
                     if (step == P) begin

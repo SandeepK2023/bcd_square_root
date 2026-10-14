@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version     : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date             : Wed Oct 14 01:09:40 2026
-| Host             : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
+| Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date             : Wed Oct 14 10:30:44 2026
+| Host             : KS running 64-bit major release  (build 9200)
 | Command          : report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 | Design           : bcd_sqrt_top
 | Device           : xcvu9p-flga2104-3-e
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.735        |
+| Total On-Chip Power (W)  | 2.739        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.164        |
+| Dynamic (W)              | 0.168        |
 | Device Static (W)        | 2.571        |
 | Effective TJA (C/W)      | 0.5          |
 | Max Ambient (C)          | 98.5         |
@@ -53,15 +53,15 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.005 |        3 |       --- |             --- |
-| CLB Logic      |     0.024 |     1338 |       --- |             --- |
-|   LUT as Logic |     0.022 |     1081 |   1182240 |            0.09 |
-|   CARRY8       |     0.002 |       74 |    147780 |            0.05 |
+| CLB Logic      |     0.023 |     1393 |       --- |             --- |
+|   LUT as Logic |     0.021 |     1072 |   1182240 |            0.09 |
+|   CARRY8       |     0.002 |       73 |    147780 |            0.05 |
 |   Register     |    <0.001 |      116 |   2364480 |           <0.01 |
 |   Others       |     0.000 |       22 |       --- |             --- |
-| Signals        |     0.031 |     1276 |       --- |             --- |
-| I/O            |     0.104 |       93 |       832 |           11.18 |
+| Signals        |     0.031 |     1283 |       --- |             --- |
+| I/O            |     0.108 |       93 |       832 |           11.18 |
 | Static Power   |     2.571 |          |           |                 |
-| Total          |     2.735 |          |           |                 |
+| Total          |     2.739 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -71,14 +71,14 @@ Table of Contents
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source     | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint     |       0.900 |     0.917 |       0.066 |      0.850 |       NA    | Unspecified | NA         |
+| Vccint     |       0.900 |     0.917 |       0.067 |      0.850 |       NA    | Unspecified | NA         |
 | Vccint_io  |       0.900 |     0.276 |       0.005 |      0.271 |       NA    | Unspecified | NA         |
 | Vccbram    |       0.900 |     0.016 |       0.000 |      0.016 |       NA    | Unspecified | NA         |
 | Vccaux     |       1.800 |     0.651 |       0.000 |      0.651 |       NA    | Unspecified | NA         |
 | Vccaux_io  |       1.800 |     0.205 |       0.020 |      0.185 |       NA    | Unspecified | NA         |
 | Vcco33     |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25     |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco18     |       1.800 |     0.036 |       0.036 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18     |       1.800 |     0.037 |       0.037 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco15     |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco135    |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12     |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -130,7 +130,7 @@ Table of Contents
 +-------+--------+-----------------+
 | Clock | Domain | Constraint (ns) |
 +-------+--------+-----------------+
-| clk   | clk    |             3.0 |
+| clk   | clk    |             2.9 |
 +-------+--------+-----------------+
 
 
@@ -143,19 +143,19 @@ Table of Contents
 +-------------------------------+-----------+
 | Name                          | Power (W) |
 +-------------------------------+-----------+
-| bcd_sqrt_top                  |     0.164 |
-|   gen_cand_ops[3].u_mult_cand |     0.007 |
-|     gen_d3.u_sub3             |     0.007 |
+| bcd_sqrt_top                  |     0.168 |
+|   gen_cand_ops[3].u_mult_cand |     0.005 |
+|     gen_d3.u_sub3             |     0.005 |
 |   gen_cand_ops[4].u_mult_cand |     0.013 |
 |     gen_d4.u_sub4             |     0.013 |
 |   gen_cand_ops[6].u_mult_cand |     0.007 |
 |     gen_d6.u_add6             |     0.007 |
-|   gen_cand_ops[7].u_mult_cand |     0.006 |
-|     gen_d7.u_add7             |     0.006 |
-|   gen_cand_ops[8].u_mult_cand |     0.006 |
-|     gen_d8.u_sub8             |     0.006 |
-|   gen_cand_ops[9].u_mult_cand |     0.005 |
-|     gen_d9.u_sub9             |     0.005 |
+|   gen_cand_ops[7].u_mult_cand |     0.007 |
+|     gen_d7.u_add7             |     0.007 |
+|   gen_cand_ops[8].u_mult_cand |     0.007 |
+|     gen_d8.u_sub8             |     0.007 |
+|   gen_cand_ops[9].u_mult_cand |     0.004 |
+|     gen_d9.u_sub9             |     0.004 |
 +-------------------------------+-----------+
 
 

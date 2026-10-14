@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "/home/23EC01043/can_remove_2/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top.tcl"
+  variable script "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top.tcl"
   variable category "vivado_impl"
 }
 
@@ -104,23 +104,23 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
-  set_param chipscope.maxJobs 28
-  set_param runs.launchOptions { -jobs 56  }
+  set_param chipscope.maxJobs 5
+  set_param runs.launchOptions { -jobs 22  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xcvu9p-flga2104-3-e
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir /home/23EC01043/can_remove_2/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/wt [current_project]
-  set_property parent.project_path /home/23EC01043/can_remove_2/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.xpr [current_project]
-  set_property ip_output_repo /home/23EC01043/can_remove_2/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/ip [current_project]
+  set_property webtalk.parent_dir {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/wt} [current_project]
+  set_property parent.project_path {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.xpr} [current_project]
+  set_property ip_output_repo {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/ip}} [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet /home/23EC01043/can_remove_2/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+  add_files -quiet {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp}}
 OPTRACE "read constraints: implementation" START { }
-  read_xdc /home/23EC01043/can_remove_2/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc
+  read_xdc {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc}}
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }
@@ -183,10 +183,6 @@ set rc [catch {
   create_msg_db place_design.pb
 OPTRACE "read constraints: place_design" START { }
 OPTRACE "read constraints: place_design" END { }
-OPTRACE "read incremental checkpoint" START { }
-  read_checkpoint -auto_incremental  -incremental /home/23EC01043/can_remove_2/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/utils_1/imports/impl_1/bcd_sqrt_top_routed.dcp
-  catch { report_incremental_reuse -file bcd_sqrt_top_incremental_reuse_pre_placed.rpt }
-OPTRACE "read incremental checkpoint" END { }
   if { [llength [get_debug_cores -quiet] ] > 0 }  { 
 OPTRACE "implement_debug_core" START { }
     implement_debug_core 
