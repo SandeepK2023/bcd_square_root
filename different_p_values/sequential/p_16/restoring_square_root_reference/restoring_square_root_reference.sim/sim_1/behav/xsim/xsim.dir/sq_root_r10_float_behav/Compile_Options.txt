@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "sq_root_r10_float_behav" "xil_defaultlib.sq_root_r10_float" -log "elaborate.log" 

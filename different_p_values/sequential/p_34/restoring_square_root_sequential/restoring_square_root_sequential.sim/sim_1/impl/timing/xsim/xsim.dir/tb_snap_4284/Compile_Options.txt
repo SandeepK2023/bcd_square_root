@@ -1,0 +1,1 @@
+--relax --mt "2" --maxdelay -L "xil_defaultlib" -L "simprims_ver" -L "secureip" --snapshot "tb_snap_4284" "xil_defaultlib.tb_bcd_sqrt" "xil_defaultlib.glbl" 

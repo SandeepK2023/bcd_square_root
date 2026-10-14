@@ -1,0 +1,1 @@
+--relax --mt "2" --maxdelay -transport_int_delays -pulse_r "1" -pulse_int_r "1" -pulse_e "1" -pulse_int_e "1" -L "xil_defaultlib" -L "simprims_ver" -L "secureip" --snapshot "tb_snap_1" "xil_defaultlib.tb_bcd_sqrt" "xil_defaultlib.glbl" 

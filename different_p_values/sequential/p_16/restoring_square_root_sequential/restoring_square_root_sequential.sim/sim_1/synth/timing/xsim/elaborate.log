@@ -1,0 +1,70 @@
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 --maxdelay -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_bcd_sqrt_time_synth -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "tb_bcd_sqrt_time_synth.sdf", for root module "tb_bcd_sqrt/uut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "tb_bcd_sqrt_time_synth.sdf", for root module "tb_bcd_sqrt/uut".
+Time Resolution for simulation is 1ps
+Compiling module simprims_ver.LUT4
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1
+Compiling module simprims_ver.FDPE_default
+Compiling module simprims_ver.FDCE_default
+Compiling module simprims_ver.BUFGCE(CE_TYPE="ASYNC",SIM_DEVIC...
+Compiling module simprims_ver.IBUFCTRL_default
+Compiling module simprims_ver.INBUF_default
+Compiling module xil_defaultlib.IBUF_UNIQ_BASE_
+Compiling module simprims_ver.OBUF
+Compiling module simprims_ver.LUT6
+Compiling module xil_defaultlib.IBUF_HD121
+Compiling module xil_defaultlib.IBUF_HD122
+Compiling module xil_defaultlib.IBUF_HD123
+Compiling module xil_defaultlib.IBUF_HD124
+Compiling module xil_defaultlib.IBUF_HD125
+Compiling module xil_defaultlib.IBUF_HD126
+Compiling module xil_defaultlib.IBUF_HD127
+Compiling module xil_defaultlib.IBUF_HD128
+Compiling module xil_defaultlib.IBUF_HD129
+Compiling module xil_defaultlib.IBUF_HD130
+Compiling module xil_defaultlib.IBUF_HD131
+Compiling module xil_defaultlib.IBUF_HD132
+Compiling module xil_defaultlib.IBUF_HD133
+Compiling module xil_defaultlib.IBUF_HD134
+Compiling module xil_defaultlib.IBUF_HD135
+Compiling module xil_defaultlib.IBUF_HD136
+Compiling module xil_defaultlib.IBUF_HD137
+Compiling module xil_defaultlib.IBUF_HD138
+Compiling module xil_defaultlib.IBUF_HD139
+Compiling module xil_defaultlib.IBUF_HD140
+Compiling module xil_defaultlib.IBUF_HD141
+Compiling module xil_defaultlib.IBUF_HD142
+Compiling module xil_defaultlib.IBUF_HD143
+Compiling module xil_defaultlib.IBUF_HD144
+Compiling module xil_defaultlib.IBUF_HD145
+Compiling module xil_defaultlib.IBUF_HD146
+Compiling module xil_defaultlib.IBUF_HD147
+Compiling module xil_defaultlib.IBUF_HD148
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3
+Compiling module xil_defaultlib.IBUF_HD149
+Compiling module xil_defaultlib.IBUF_HD150
+Compiling module simprims_ver.LUT5
+Compiling module simprims_ver.x_lut2_mux4
+Compiling module simprims_ver.LUT2
+Compiling module simprims_ver.CARRY8
+Compiling module xil_defaultlib.bcd_div_est
+Compiling module xil_defaultlib.bcd_addsub_n_2
+Compiling module xil_defaultlib.bcd_mult_nx1
+Compiling module xil_defaultlib.bcd_addsub_n
+Compiling module xil_defaultlib.bcd_mult_nx1_0
+Compiling module xil_defaultlib.bcd_sub_n
+Compiling module xil_defaultlib.bcd_sub_n_1
+Compiling module xil_defaultlib.bcd_sqrt_top
+Compiling module xil_defaultlib.tb_bcd_sqrt
+Compiling module xil_defaultlib.glbl

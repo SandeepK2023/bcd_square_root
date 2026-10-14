@@ -1,0 +1,1 @@
+create_clock -period 5.586 -name clk [get_ports clk]

@@ -1,0 +1,42 @@
+Time resolution is 1 ps
+------------------------------------------------------------------
+Starting Reference Paper Radix-10 Restoring Square Root Simulation
+------------------------------------------------------------------
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8210817  (Expected: 0.8210817)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.5048680  (Expected: 0.5048680)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9052251  (Expected: 0.9052251)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.3801291  (Expected: 0.3801291)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9938079  (Expected: 0.9938079)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.5982578  (Expected: 0.5982578)
+>>> TEST PASSED <<<
+=======================================================
+
+All test vectors executed.
+$finish called at time : 960 ns : File "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.srcs/sim_1/imports/simulation_codes/tb_bcd_sqrt.v" Line 81

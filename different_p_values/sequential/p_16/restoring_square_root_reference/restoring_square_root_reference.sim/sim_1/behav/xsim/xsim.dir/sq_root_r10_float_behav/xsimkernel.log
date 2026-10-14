@@ -1,0 +1,7 @@
+Running: xsim.dir/sq_root_r10_float_behav/xsimk.exe -simmode gui -wdb sq_root_r10_float_behav.wdb -simrunnum 0 -socket 49678
+Design successfully loaded
+Design Loading Memory Usage: 32312 KB (Peak: 32312 KB)
+Design Loading CPU Usage: 593 ms
+Simulation completed
+Simulation Memory Usage: 33728 KB (Peak: 33728 KB)
+Simulation CPU Usage: 655 ms

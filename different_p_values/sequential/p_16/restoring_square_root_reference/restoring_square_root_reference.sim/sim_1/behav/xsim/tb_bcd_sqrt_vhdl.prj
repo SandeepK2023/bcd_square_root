@@ -1,0 +1,22 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../design_codes_vhdl/Add4V5.vhd" \
+"../../../../design_codes_vhdl/AddBCDV5.vhd" \
+"../../../../design_codes_vhdl/AddBCDV5II.vhd" \
+"../../../../design_codes_vhdl/CmpBCD.vhd" \
+"../../../../design_codes_vhdl/GenGyPPG.vhd" \
+"../../../../design_codes_vhdl/SignedRx5Recoder.vhd" \
+"../../../../design_codes_vhdl/SubBCD.vhd" \
+"../../../../design_codes_vhdl/Sum4Vaz.vhd" \
+"../../../../design_codes_vhdl/UnitCtrl.vhd" \
+"../../../../design_codes_vhdl/adder_BCD_L6.vhd" \
+"../../../../design_codes_vhdl/cell_mult_x2.vhd" \
+"../../../../design_codes_vhdl/div_custom.vhd" \
+"../../../../design_codes_vhdl/mult_Nx1_vaz.vhd" \
+"../../../../design_codes_vhdl/mult_bcd_x2.vhd" \
+"../../../../design_codes_vhdl/sq_root_r10_opt.vhd" \
+"../../../../design_codes_vhdl/square_root_2.vhd" \
+"../../../../design_codes_vhdl/sumNVaz.vhd" \
+
+# Do not sort compile order
+nosort

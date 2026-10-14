@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../design_codes/bcd_adder_n.v" \
+"../../../../design_codes/bcd_div_est.v" \
+"../../../../design_codes/bcd_lut_root.v" \
+"../../../../design_codes/bcd_mult_nx1.v" \
+"../../../../design_codes/bcd_selector.v" \
+"../../../../design_codes/bcd_special_case_sc.v" \
+"../../../../design_codes/bcd_sqrt_top.v" \
+"../../../../design_codes/bcd_sub_n.v" \
+"../../../../simulation_codes/tb_bcd_sqrt.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
