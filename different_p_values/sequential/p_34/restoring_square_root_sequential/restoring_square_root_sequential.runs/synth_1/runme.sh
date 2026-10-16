@@ -21,7 +21,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1'
+HD_PWD='/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

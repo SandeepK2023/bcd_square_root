@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Sat Oct 10 20:26:00 2026
+| Date         : Thu Oct 15 20:02:00 2026
 | Host         : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
 | Command      : report_utilization -file bcd_sqrt_top_utilization_synth.rpt -pb bcd_sqrt_top_utilization_synth.pb
 | Design       : bcd_sqrt_top
@@ -35,14 +35,14 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               |  615 |     0 |          0 |   1182240 |  0.05 |
-|   LUT as Logic          |  615 |     0 |          0 |   1182240 |  0.05 |
+| CLB LUTs*               | 2255 |     0 |          0 |   1182240 |  0.19 |
+|   LUT as Logic          | 2255 |     0 |          0 |   1182240 |  0.19 |
 |   LUT as Memory         |    0 |     0 |          0 |    591840 |  0.00 |
-| CLB Registers           |   70 |     0 |          0 |   2364480 | <0.01 |
-|   Register as Flip Flop |   70 |     0 |          0 |   2364480 | <0.01 |
+| CLB Registers           |  288 |     0 |          0 |   2364480 |  0.01 |
+|   Register as Flip Flop |  288 |     0 |          0 |   2364480 |  0.01 |
 |   Register as Latch     |    0 |     0 |          0 |   2364480 |  0.00 |
-| CARRY8                  |   29 |     0 |          0 |    147780 |  0.02 |
-| F7 Muxes                |    0 |     0 |          0 |    591120 |  0.00 |
+| CARRY8                  |   82 |     0 |          0 |    147780 |  0.06 |
+| F7 Muxes                |    1 |     0 |          0 |    591120 | <0.01 |
 | F8 Muxes                |    0 |     0 |          0 |    295560 |  0.00 |
 | F9 Muxes                |    0 |     0 |          0 |    147780 |  0.00 |
 +-------------------------+------+-------+------------+-----------+-------+
@@ -64,7 +64,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
 | 2     |          Yes |           - |          Set |
-| 68    |          Yes |           - |        Reset |
+| 286   |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
 | 0     |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
@@ -100,7 +100,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| Bonded IOB |   93 |     0 |          0 |       832 | 11.18 |
+| Bonded IOB |  417 |     0 |          0 |       832 | 50.12 |
 +------------+------+-------+------------+-----------+-------+
 
 
@@ -159,18 +159,19 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT6     |  290 |                 CLB |
-| LUT5     |  139 |                 CLB |
-| LUT4     |  136 |                 CLB |
-| FDCE     |   68 |            Register |
-| OBUF     |   62 |                 I/O |
-| LUT2     |   49 |                 CLB |
-| LUT3     |   33 |                 CLB |
-| INBUF    |   31 |                 I/O |
-| IBUFCTRL |   31 |              Others |
-| CARRY8   |   29 |                 CLB |
+| LUT6     | 1488 |                 CLB |
+| LUT4     |  377 |                 CLB |
+| FDCE     |  286 |            Register |
+| OBUF     |  278 |                 I/O |
+| LUT5     |  236 |                 CLB |
+| LUT2     |  213 |                 CLB |
+| INBUF    |  139 |                 I/O |
+| IBUFCTRL |  139 |              Others |
+| CARRY8   |   82 |                 CLB |
+| LUT3     |   59 |                 CLB |
 | LUT1     |    3 |                 CLB |
 | FDPE     |    2 |            Register |
+| MUXF7    |    1 |                 CLB |
 | BUFGCE   |    1 |               Clock |
 +----------+------+---------------------+
 

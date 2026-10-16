@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date             : Wed Oct 14 20:49:48 2026
+| Date             : Thu Oct 15 20:01:37 2026
 | Host             : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
 | Command          : report_power -file bcd_sqrt_top_power_routed.rpt -pb bcd_sqrt_top_power_summary_routed.pb -rpx bcd_sqrt_top_power_routed.rpx
 | Design           : bcd_sqrt_top
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.748        |
+| Total On-Chip Power (W)  | 3.141        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.177        |
-| Device Static (W)        | 2.571        |
+| Dynamic (W)              | 0.564        |
+| Device Static (W)        | 2.577        |
 | Effective TJA (C/W)      | 0.5          |
-| Max Ambient (C)          | 98.5         |
-| Junction Temperature (C) | 26.5         |
+| Max Ambient (C)          | 98.3         |
+| Junction Temperature (C) | 26.7         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,16 +52,16 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Clocks         |     0.008 |        3 |       --- |             --- |
-| CLB Logic      |     0.023 |     1399 |       --- |             --- |
-|   LUT as Logic |     0.021 |     1035 |   1182240 |            0.09 |
-|   CARRY8       |     0.002 |       72 |    147780 |            0.05 |
-|   Register     |    <0.001 |      122 |   2364480 |           <0.01 |
-|   Others       |     0.000 |       35 |       --- |             --- |
-| Signals        |     0.033 |     1270 |       --- |             --- |
-| I/O            |     0.112 |       93 |       832 |           11.18 |
-| Static Power   |     2.571 |          |           |                 |
-| Total          |     2.748 |          |           |                 |
+| Clocks         |     0.013 |        3 |       --- |             --- |
+| CLB Logic      |     0.069 |     5931 |       --- |             --- |
+|   LUT as Logic |     0.063 |     4565 |   1182240 |            0.39 |
+|   CARRY8       |     0.006 |      270 |    147780 |            0.18 |
+|   Register     |    <0.001 |      500 |   2364480 |            0.02 |
+|   Others       |     0.000 |       20 |       --- |             --- |
+| Signals        |     0.136 |     5644 |       --- |             --- |
+| I/O            |     0.345 |      417 |       832 |           50.12 |
+| Static Power   |     2.577 |          |           |                 |
+| Total          |     3.141 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -71,14 +71,14 @@ Table of Contents
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source     | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint     |       0.900 |     0.923 |       0.072 |      0.850 |       NA    | Unspecified | NA         |
-| Vccint_io  |       0.900 |     0.276 |       0.005 |      0.271 |       NA    | Unspecified | NA         |
+| Vccint     |       0.900 |     1.101 |       0.243 |      0.858 |       NA    | Unspecified | NA         |
+| Vccint_io  |       0.900 |     0.286 |       0.014 |      0.272 |       NA    | Unspecified | NA         |
 | Vccbram    |       0.900 |     0.016 |       0.000 |      0.016 |       NA    | Unspecified | NA         |
-| Vccaux     |       1.800 |     0.651 |       0.000 |      0.651 |       NA    | Unspecified | NA         |
-| Vccaux_io  |       1.800 |     0.206 |       0.021 |      0.185 |       NA    | Unspecified | NA         |
+| Vccaux     |       1.800 |     0.650 |       0.000 |      0.650 |       NA    | Unspecified | NA         |
+| Vccaux_io  |       1.800 |     0.260 |       0.075 |      0.185 |       NA    | Unspecified | NA         |
 | Vcco33     |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25     |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco18     |       1.800 |     0.039 |       0.039 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18     |       1.800 |     0.110 |       0.110 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco15     |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco135    |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12     |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -130,7 +130,7 @@ Table of Contents
 +-------+--------+-----------------+
 | Clock | Domain | Constraint (ns) |
 +-------+--------+-----------------+
-| clk   | clk    |             2.7 |
+| clk   | clk    |             4.1 |
 +-------+--------+-----------------+
 
 
@@ -143,26 +143,19 @@ Table of Contents
 +-------------------------------+-----------+
 | Name                          | Power (W) |
 +-------------------------------+-----------+
-| bcd_sqrt_top                  |     0.177 |
-|   gen_cand_ops[1].u_sub_cand  |     0.007 |
-|   gen_cand_ops[2].u_sub_cand  |     0.003 |
-|   gen_cand_ops[3].u_mult_cand |     0.003 |
-|     gen_d3.u_sub3             |     0.003 |
-|   gen_cand_ops[3].u_sub_cand  |     0.004 |
-|   gen_cand_ops[4].u_mult_cand |     0.002 |
-|     gen_d4.u_sub4             |     0.002 |
-|   gen_cand_ops[4].u_sub_cand  |     0.003 |
-|   gen_cand_ops[5].u_sub_cand  |     0.003 |
-|   gen_cand_ops[6].u_mult_cand |     0.002 |
-|     gen_d6.u_add6             |     0.002 |
-|   gen_cand_ops[6].u_sub_cand  |     0.003 |
-|   gen_cand_ops[7].u_mult_cand |     0.003 |
-|     gen_d7.u_add7             |     0.003 |
-|   gen_cand_ops[7].u_sub_cand  |     0.004 |
-|   gen_cand_ops[8].u_mult_cand |     0.002 |
-|     gen_d8.u_sub8             |     0.002 |
-|   gen_cand_ops[8].u_sub_cand  |     0.004 |
-|   gen_cand_ops[9].u_sub_cand  |     0.003 |
+| bcd_sqrt_top                  |     0.564 |
+|   gen_cand_ops[3].u_mult_cand |     0.028 |
+|     gen_d3.u_sub3             |     0.028 |
+|   gen_cand_ops[4].u_mult_cand |     0.046 |
+|     gen_d4.u_sub4             |     0.046 |
+|   gen_cand_ops[6].u_mult_cand |     0.035 |
+|     gen_d6.u_add6             |     0.035 |
+|   gen_cand_ops[7].u_mult_cand |     0.020 |
+|     gen_d7.u_add7             |     0.020 |
+|   gen_cand_ops[8].u_mult_cand |     0.019 |
+|     gen_d8.u_sub8             |     0.019 |
+|   gen_cand_ops[9].u_mult_cand |     0.016 |
+|     gen_d9.u_sub9             |     0.016 |
 +-------------------------------+-----------+
 
 

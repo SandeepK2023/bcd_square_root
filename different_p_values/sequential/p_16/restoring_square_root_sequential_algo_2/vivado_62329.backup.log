@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Oct 15 19:57:51 2026
+# Process ID         : 62329
+# Current directory  : /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2
+# Command line       : vivado restoring_square_root_sequential.xpr
+# Log file           : /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2/vivado.log
+# Journal file       : /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2/vivado.jou
+# Running On         : vlsi-srv.iitbbs.ac.in
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux 9.6 (Plow)
+# Processor Detail   : INTEL(R) XEON(R) GOLD 5520+
+# CPU Frequency      : 3948.057 MHz
+# CPU Physical cores : 56
+# CPU Logical cores  : 112
+# Host memory        : 403875 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 408170 MB
+# Available Virtual  : 386000 MB
+#-----------------------------------------------------------
+start_gui
+open_project restoring_square_root_sequential.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [Project 1-313] Project file moved from 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:06 . Memory (MB): peak = 8339.664 ; gain = 482.797 ; free physical = 357987 ; free virtual = 366857
+update_compile_order -fileset sources_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+launch_runs impl_1 -jobs 56
+[Thu Oct 15 19:58:49 2026] Launched synth_1...
+Run output will be captured here: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/synth_1/runme.log
+[Thu Oct 15 19:58:49 2026] Launched impl_1...
+Run output will be captured here: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.runs/impl_1/runme.log
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Oct 15 20:10:48 2026...

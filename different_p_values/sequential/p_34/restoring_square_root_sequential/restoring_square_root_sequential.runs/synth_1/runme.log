@@ -7,13 +7,13 @@
   **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
   **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
   **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Sat Oct 10 20:25:19 2026
+  **** Start of session at: Thu Oct 15 20:01:10 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source bcd_sqrt_top.tcl -notrace
-Command: read_checkpoint -auto_incremental -incremental /home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from /home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp for incremental synthesis
+Command: read_checkpoint -auto_incremental -incremental /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
 Command: synth_design -top bcd_sqrt_top -part xcvu9p-flga2104-3-e
 Starting synth_design
@@ -25,62 +25,62 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 2923568
+INFO: [Synth 8-7075] Helper process launched with PID 91200
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3080.820 ; gain = 320.863 ; free physical = 164357 ; free virtual = 192507
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3081.594 ; gain = 321.863 ; free physical = 353491 ; free virtual = 362606
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_top' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 9 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 9 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_top' (0#1) [/home/23EC01043/can_remove_2/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_top' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 35 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 36 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 36 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_top' (0#1) [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3159.758 ; gain = 399.801 ; free physical = 164279 ; free virtual = 192430
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 3174.531 ; gain = 414.801 ; free physical = 353382 ; free virtual = 362499
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3168.664 ; gain = 408.707 ; free physical = 164275 ; free virtual = 192426
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 3186.406 ; gain = 426.676 ; free physical = 353374 ; free virtual = 362490
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3168.664 ; gain = 408.707 ; free physical = 164275 ; free virtual = 192426
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 3186.406 ; gain = 426.676 ; free physical = 353374 ; free virtual = 362490
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3168.664 ; gain = 0.000 ; free physical = 164275 ; free virtual = 192426
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3186.406 ; gain = 0.000 ; free physical = 353377 ; free virtual = 362493
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [/home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
-Finished Parsing XDC File [/home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
+Parsing XDC File [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
+Finished Parsing XDC File [/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3336.727 ; gain = 0.000 ; free physical = 164195 ; free virtual = 192346
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3329.469 ; gain = 0.000 ; free physical = 353276 ; free virtual = 362393
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3336.727 ; gain = 0.000 ; free physical = 164196 ; free virtual = 192347
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3329.469 ; gain = 0.000 ; free physical = 353278 ; free virtual = 362395
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 3336.727 ; gain = 576.770 ; free physical = 164210 ; free virtual = 192359
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3329.469 ; gain = 569.738 ; free physical = 353270 ; free virtual = 362390
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -88,13 +88,13 @@ Start Loading Part and Timing Information
 Loading part: xcvu9p-flga2104-3-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 3344.730 ; gain = 584.773 ; free physical = 164210 ; free virtual = 192359
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3337.473 ; gain = 577.742 ; free physical = 353270 ; free virtual = 362390
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 3344.730 ; gain = 584.773 ; free physical = 164210 ; free virtual = 192359
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3337.473 ; gain = 577.742 ; free physical = 353270 ; free virtual = 362390
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'bcd_sqrt_top'
 ---------------------------------------------------------------------------------------------------
@@ -106,36 +106,34 @@ INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'bcd_s
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'bcd_sqrt_top'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 3344.730 ; gain = 584.773 ; free physical = 164209 ; free virtual = 192360
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 3337.473 ; gain = 577.742 ; free physical = 353262 ; free virtual = 362383
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   3 Input   37 Bit       Adders := 2     
-	   4 Input   37 Bit       Adders := 2     
+	   3 Input  145 Bit       Adders := 2     
+	   4 Input  145 Bit       Adders := 2     
 	   2 Input    6 Bit       Adders := 1     
-	   2 Input    4 Bit       Adders := 85    
+	   2 Input    4 Bit       Adders := 355   
 +---XORs : 
-	   2 Input      1 Bit         XORs := 36    
-	   3 Input      1 Bit         XORs := 32    
+	   2 Input      1 Bit         XORs := 144   
+	   3 Input      1 Bit         XORs := 140   
 +---Registers : 
-	               32 Bit    Registers := 1     
-	               28 Bit    Registers := 1     
+	              140 Bit    Registers := 1     
+	              136 Bit    Registers := 1     
 	                1 Bit    Registers := 1     
 +---Muxes : 
-	   3 Input   36 Bit        Muxes := 4     
-	   2 Input   36 Bit        Muxes := 2     
-	   2 Input   32 Bit        Muxes := 3     
-	   3 Input   32 Bit        Muxes := 1     
-	   2 Input   28 Bit        Muxes := 1     
-	   8 Input   28 Bit        Muxes := 1     
-	   3 Input   28 Bit        Muxes := 2     
+	   3 Input  144 Bit        Muxes := 4     
+	   2 Input  144 Bit        Muxes := 2     
+	   2 Input  140 Bit        Muxes := 1     
+	   3 Input  140 Bit        Muxes := 1     
+	   3 Input  136 Bit        Muxes := 2     
 	   3 Input    6 Bit        Muxes := 1     
-	   2 Input    4 Bit        Muxes := 37    
+	   2 Input    4 Bit        Muxes := 145   
 	   2 Input    2 Bit        Muxes := 4     
-	   2 Input    1 Bit        Muxes := 24    
+	   2 Input    1 Bit        Muxes := 78    
 	   3 Input    1 Bit        Muxes := 5     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
@@ -154,25 +152,25 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 3344.730 ; gain = 584.773 ; free physical = 164091 ; free virtual = 192250
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 3337.473 ; gain = 577.742 ; free physical = 353177 ; free virtual = 362308
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 3719.363 ; gain = 959.406 ; free physical = 163806 ; free virtual = 191963
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:27 . Memory (MB): peak = 3741.012 ; gain = 981.281 ; free physical = 352835 ; free virtual = 361966
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:24 . Memory (MB): peak = 3874.168 ; gain = 1114.211 ; free physical = 163670 ; free virtual = 191827
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:32 . Memory (MB): peak = 3839.801 ; gain = 1080.070 ; free physical = 352715 ; free virtual = 361853
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 3874.168 ; gain = 1114.211 ; free physical = 163670 ; free virtual = 191827
+Finished Technology Mapping : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 3889.809 ; gain = 1130.078 ; free physical = 352667 ; free virtual = 361805
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -190,37 +188,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163604 ; free virtual = 191761
+Finished IO Insertion : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 352639 ; free virtual = 361777
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163604 ; free virtual = 191761
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 352639 ; free virtual = 361777
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163604 ; free virtual = 191761
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 352635 ; free virtual = 361773
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163604 ; free virtual = 191761
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 352634 ; free virtual = 361772
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163604 ; free virtual = 191761
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 352634 ; free virtual = 361772
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163604 ; free virtual = 191761
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 352634 ; free virtual = 361772
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -237,44 +235,45 @@ Report Cell Usage:
 |      |Cell   |Count |
 +------+-------+------+
 |1     |BUFG   |     1|
-|2     |CARRY8 |    29|
+|2     |CARRY8 |    82|
 |3     |LUT1   |     3|
-|4     |LUT2   |    49|
-|5     |LUT3   |    33|
-|6     |LUT4   |   136|
-|7     |LUT5   |   139|
-|8     |LUT6   |   290|
-|9     |FDCE   |    68|
-|10    |FDPE   |     2|
-|11    |IBUF   |    31|
-|12    |OBUF   |    62|
+|4     |LUT2   |   213|
+|5     |LUT3   |    59|
+|6     |LUT4   |   377|
+|7     |LUT5   |   236|
+|8     |LUT6   |  1488|
+|9     |MUXF7  |     1|
+|10    |FDCE   |   286|
+|11    |FDPE   |     2|
+|12    |IBUF   |   139|
+|13    |OBUF   |   278|
 +------+-------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163604 ; free virtual = 191761
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 352634 ; free virtual = 361772
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 3957.980 ; gain = 1029.961 ; free physical = 163607 ; free virtual = 191764
-Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3957.980 ; gain = 1198.023 ; free physical = 163607 ; free virtual = 191764
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3946.621 ; gain = 1043.828 ; free physical = 357559 ; free virtual = 366697
+Synthesis Optimization Complete : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 3946.621 ; gain = 1186.891 ; free physical = 357559 ; free virtual = 366697
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3957.980 ; gain = 0.000 ; free physical = 163771 ; free virtual = 191928
-INFO: [Netlist 29-17] Analyzing 61 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3946.621 ; gain = 0.000 ; free physical = 357720 ; free virtual = 366858
+INFO: [Netlist 29-17] Analyzing 223 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3974.367 ; gain = 0.000 ; free physical = 163770 ; free virtual = 191927
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3963.008 ; gain = 0.000 ; free physical = 357718 ; free virtual = 366850
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 32 instances were transformed.
+  A total of 140 instances were transformed.
   BUFG => BUFGCE: 1 instance 
-  IBUF => IBUF (IBUFCTRL, INBUF): 31 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 139 instances
 
-Synth Design complete | Checksum: ace312b8
+Synth Design complete | Checksum: 8d182642
 INFO: [Common 17-83] Releasing license: Synthesis
 40 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 3974.367 ; gain = 2249.969 ; free physical = 163770 ; free virtual = 191927
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2762.095; main = 2762.095; forked = 208.524
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5248.371; main = 3974.371; forked = 1540.004
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3998.379 ; gain = 0.000 ; free physical = 163773 ; free virtual = 191929
-INFO: [Common 17-1381] The checkpoint '/home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:43 ; elapsed = 00:00:42 . Memory (MB): peak = 3963.008 ; gain = 2237.898 ; free physical = 357718 ; free virtual = 366850
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2824.467; main = 2741.761; forked = 199.636
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5379.805; main = 3963.012; forked = 1540.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3987.020 ; gain = 0.000 ; free physical = 357718 ; free virtual = 366850
+INFO: [Common 17-1381] The checkpoint '/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_top_utilization_synth.rpt -pb bcd_sqrt_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sat Oct 10 20:26:00 2026...
+INFO: [Common 17-206] Exiting Vivado at Thu Oct 15 20:02:00 2026...

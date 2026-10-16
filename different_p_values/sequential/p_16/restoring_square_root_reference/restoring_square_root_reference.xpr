@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="68" Path="C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.xpr">
+<Project Product="Vivado" Version="7" Minor="68" Path="C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="571ba81e69844d939870e45538261b35"/>

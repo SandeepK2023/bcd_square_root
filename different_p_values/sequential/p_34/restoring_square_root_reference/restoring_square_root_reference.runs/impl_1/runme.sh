@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.runs/impl_1'
+HD_PWD='C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

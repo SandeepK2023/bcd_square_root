@@ -72,6 +72,19 @@ proc linear_best_tclk_in_interval { args } {
     set synth_flow [get_property FLOW [get_runs synth_1]]
     set impl_flow  [get_property FLOW [get_runs impl_1]]
 
+    foreach r [get_runs -quiet {synth_b* impl_b*}] {
+        catch {reset_run $r}
+        catch {delete_run $r}
+    }
+    foreach c [get_filesets -quiet constrs_b*] {
+        catch {
+            set xdc_file "[pwd]/${c}.xdc"
+            file delete -force $xdc_file
+            delete_fileset $c
+        }
+    }
+    catch { file delete -force {*}[glob -nocomplain constrs_b*.xdc] }
+
     set total_runs_executed 0
     set best_eff_delay      999.0
     set best_eff_tclk       999.0

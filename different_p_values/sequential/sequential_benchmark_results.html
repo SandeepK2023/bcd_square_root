@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCD Square Root: Sequential Architecture Benchmark Results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-card-alt: #f1f5f9;
+            --border-color: #e2e8f0;
+            --border-subtle: #cbd5e1;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --primary: #2563eb;
+            --accent-clk: #0284c7;
+            --accent-freq: #2563eb;
+            --accent-lut: #b45309;
+            --accent-pwr: #7c3aed;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            padding: 32px 24px;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1520px;
+            margin: 0 auto;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .header h1 {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+        .header p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+        .header-meta {
+            text-align: right;
+            font-size: 12px;
+            color: var(--text-muted);
+            font-family: 'JetBrains Mono', monospace;
+            line-height: 1.6;
+        }
+        .table-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.03);
+        }
+        .table-responsive {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+        thead th {
+            background-color: var(--bg-card-alt);
+            color: #334155;
+            padding: 13px 12px;
+            text-align: right;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            border-bottom: 2px solid var(--border-subtle);
+            white-space: nowrap;
+        }
+        thead th:first-child { text-align: left; padding-left: 18px; }
+        thead th.th-center { text-align: center; }
+        tbody tr {
+            border-bottom: 1px solid var(--border-color);
+            transition: background-color 0.15s ease;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #fbfcfe;
+        }
+        tbody tr:hover {
+            background-color: #f1f5f9;
+        }
+        td {
+            padding: 12px 12px;
+            text-align: right;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            color: #1e293b;
+            white-space: nowrap;
+        }
+        td.col-arch {
+            text-align: left;
+            padding-left: 18px;
+            font-family: 'Inter', sans-serif;
+        }
+        .arch-name {
+            font-weight: 600;
+            color: #0f172a;
+            font-size: 13px;
+        }
+        .arch-tag {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 1px;
+        }
+        td.col-center { text-align: center; }
+        .p-pill {
+            display: inline-block;
+            background: #eff6ff;
+            color: #2563eb;
+            border: 1px solid #bfdbfe;
+            border-radius: 6px;
+            padding: 2px 8px;
+            font-weight: 600;
+            font-size: 12px;
+        }
+        .val-clk strong { color: var(--accent-clk); }
+        .val-freq strong { color: var(--accent-freq); }
+        .val-lut strong { color: var(--accent-lut); }
+        .val-pwr { color: var(--accent-pwr); }
+        .na { color: #94a3b8; font-style: italic; }
+
+        /* Percentage Difference Styling - Colors ONLY used here */
+        .pct-green {
+            color: #15803d;
+            font-weight: 700;
+            font-size: 11px;
+            margin-left: 6px;
+        }
+        .pct-red {
+            color: #dc2626;
+            font-weight: 700;
+            font-size: 11px;
+            margin-left: 6px;
+        }
+        .pct-neutral {
+            color: #64748b;
+            font-size: 11px;
+            margin-left: 6px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Radix-10 Restoring Square Root Benchmark</h1>
+                <p>Sequential Multi-Architecture & Multi-Precision Performance Report (P = 7, 16, 34)</p>
+            </div>
+            <div class="header-meta">
+                <div>Device: Xilinx Virtex UltraScale+ (xcvu9p-flga2104-3-e)</div>
+                <div>Generated: 2026-10-15 20:47:32</div>
+            </div>
+        </div>
+
+        <div class="table-card">
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Architecture</th>
+                            <th class="th-center">P</th>
+                            <th>Optimal Tclk</th>
+                            <th>Max Frequency</th>
+                            <th>Final WNS</th>
+                            <th>CLBs</th>
+                            <th>CLB LUTs</th>
+                            <th>CLB Registers</th>
+                            <th>Clk Power</th>
+                            <th>Logic Power</th>
+                            <th>Signal Power</th>
+                            <th>I/O Power</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Reference Architecture</div>
+                <div class="arch-tag">Reference</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 7</span></td>
+            <td class="col-num val-clk"><strong>5.586 ns</strong></td>
+            <td class="col-num val-freq"><strong>179.019 MHz</strong></td>
+            <td class="col-num">0.004 ns</td>
+            <td class="col-num">130</td>
+            <td class="col-num val-lut"><strong>736</strong></td>
+            <td class="col-num">161</td>
+            <td class="col-num val-pwr">0.002 W</td>
+            <td class="col-num val-pwr">0.009 W</td>
+            <td class="col-num val-pwr">0.010 W</td>
+            <td class="col-num val-pwr">0.018 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 1)</div>
+                <div class="arch-tag">Algo 1</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 7</span></td>
+            <td class="col-num val-clk"><strong>4.008 ns</strong> <span class="pct-green">(-28.2%)</span></td>
+            <td class="col-num val-freq"><strong>249.501 MHz</strong> <span class="pct-green">(+39.4%)</span></td>
+            <td class="col-num">0.047 ns</td>
+            <td class="col-num">94 <span class="pct-green">(-27.7%)</span></td>
+            <td class="col-num val-lut"><strong>596</strong> <span class="pct-green">(-19.0%)</span></td>
+            <td class="col-num">109 <span class="pct-green">(-32.3%)</span></td>
+            <td class="col-num val-pwr">0.002 W</td>
+            <td class="col-num val-pwr">0.009 W</td>
+            <td class="col-num val-pwr">0.011 W</td>
+            <td class="col-num val-pwr">0.079 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 2)</div>
+                <div class="arch-tag">Algo 2</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 7</span></td>
+            <td class="col-num val-clk"><strong>3.440 ns</strong> <span class="pct-green">(-38.4%)</span></td>
+            <td class="col-num val-freq"><strong>290.698 MHz</strong> <span class="pct-green">(+62.4%)</span></td>
+            <td class="col-num">0.035 ns</td>
+            <td class="col-num">175 <span class="pct-red">(+34.6%)</span></td>
+            <td class="col-num val-lut"><strong>1167</strong> <span class="pct-red">(+58.6%)</span></td>
+            <td class="col-num">107 <span class="pct-green">(-33.5%)</span></td>
+            <td class="col-num val-pwr">0.006 W</td>
+            <td class="col-num val-pwr">0.019 W</td>
+            <td class="col-num val-pwr">0.027 W</td>
+            <td class="col-num val-pwr">0.086 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 3)</div>
+                <div class="arch-tag">Algo 3</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 7</span></td>
+            <td class="col-num val-clk"><strong>2.700 ns</strong> <span class="pct-green">(-51.7%)</span></td>
+            <td class="col-num val-freq"><strong>370.370 MHz</strong> <span class="pct-green">(+106.9%)</span></td>
+            <td class="col-num">0.001 ns</td>
+            <td class="col-num">152 <span class="pct-red">(+16.9%)</span></td>
+            <td class="col-num val-lut"><strong>1035</strong> <span class="pct-red">(+40.6%)</span></td>
+            <td class="col-num">122 <span class="pct-green">(-24.2%)</span></td>
+            <td class="col-num val-pwr">0.008 W</td>
+            <td class="col-num val-pwr">0.023 W</td>
+            <td class="col-num val-pwr">0.033 W</td>
+            <td class="col-num val-pwr">0.112 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Reference Architecture</div>
+                <div class="arch-tag">Reference</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 16</span></td>
+            <td class="col-num val-clk"><strong>5.841 ns</strong></td>
+            <td class="col-num val-freq"><strong>171.204 MHz</strong></td>
+            <td class="col-num">0.005 ns</td>
+            <td class="col-num">230</td>
+            <td class="col-num val-lut"><strong>1370</strong></td>
+            <td class="col-num">351</td>
+            <td class="col-num val-pwr">0.004 W</td>
+            <td class="col-num val-pwr">0.015 W</td>
+            <td class="col-num val-pwr">0.016 W</td>
+            <td class="col-num val-pwr">0.029 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 1)</div>
+                <div class="arch-tag">Algo 1</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 16</span></td>
+            <td class="col-num val-clk"><strong>4.547 ns</strong> <span class="pct-green">(-22.2%)</span></td>
+            <td class="col-num val-freq"><strong>219.925 MHz</strong> <span class="pct-green">(+28.5%)</span></td>
+            <td class="col-num">0.012 ns</td>
+            <td class="col-num">173 <span class="pct-green">(-24.8%)</span></td>
+            <td class="col-num val-lut"><strong>1148</strong> <span class="pct-green">(-16.2%)</span></td>
+            <td class="col-num">232 <span class="pct-green">(-33.9%)</span></td>
+            <td class="col-num val-pwr">0.005 W</td>
+            <td class="col-num val-pwr">0.018 W</td>
+            <td class="col-num val-pwr">0.023 W</td>
+            <td class="col-num val-pwr">0.152 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 2)</div>
+                <div class="arch-tag">Algo 2</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 16</span></td>
+            <td class="col-num val-clk"><strong>4.200 ns</strong> <span class="pct-green">(-28.1%)</span></td>
+            <td class="col-num val-freq"><strong>238.095 MHz</strong> <span class="pct-green">(+39.1%)</span></td>
+            <td class="col-num">0.093 ns</td>
+            <td class="col-num">339 <span class="pct-red">(+47.4%)</span></td>
+            <td class="col-num val-lut"><strong>2373</strong> <span class="pct-red">(+73.2%)</span></td>
+            <td class="col-num">231 <span class="pct-green">(-34.2%)</span></td>
+            <td class="col-num val-pwr">0.006 W</td>
+            <td class="col-num val-pwr">0.035 W</td>
+            <td class="col-num val-pwr">0.051 W</td>
+            <td class="col-num val-pwr">0.157 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 3)</div>
+                <div class="arch-tag">Algo 3</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 16</span></td>
+            <td class="col-num val-clk"><strong>3.329 ns</strong> <span class="pct-green">(-43.0%)</span></td>
+            <td class="col-num val-freq"><strong>300.390 MHz</strong> <span class="pct-green">(+75.5%)</span></td>
+            <td class="col-num">0.000 ns</td>
+            <td class="col-num">312 <span class="pct-red">(+35.7%)</span></td>
+            <td class="col-num val-lut"><strong>2198</strong> <span class="pct-red">(+60.4%)</span></td>
+            <td class="col-num">232 <span class="pct-green">(-33.9%)</span></td>
+            <td class="col-num val-pwr">0.009 W</td>
+            <td class="col-num val-pwr">0.040 W</td>
+            <td class="col-num val-pwr">0.068 W</td>
+            <td class="col-num val-pwr">0.205 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Reference Architecture</div>
+                <div class="arch-tag">Reference</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 34</span></td>
+            <td class="col-num val-clk"><strong>6.640 ns</strong></td>
+            <td class="col-num val-freq"><strong>150.602 MHz</strong></td>
+            <td class="col-num">0.076 ns</td>
+            <td class="col-num">413</td>
+            <td class="col-num val-lut"><strong>2609</strong></td>
+            <td class="col-num">731</td>
+            <td class="col-num val-pwr">0.005 W</td>
+            <td class="col-num val-pwr">0.022 W</td>
+            <td class="col-num val-pwr">0.026 W</td>
+            <td class="col-num val-pwr">0.088 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 1)</div>
+                <div class="arch-tag">Algo 1</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 34</span></td>
+            <td class="col-num val-clk"><strong>5.014 ns</strong> <span class="pct-green">(-24.5%)</span></td>
+            <td class="col-num val-freq"><strong>199.442 MHz</strong> <span class="pct-green">(+32.4%)</span></td>
+            <td class="col-num">0.099 ns</td>
+            <td class="col-num">327 <span class="pct-green">(-20.8%)</span></td>
+            <td class="col-num val-lut"><strong>2213</strong> <span class="pct-green">(-15.2%)</span></td>
+            <td class="col-num">489 <span class="pct-green">(-33.1%)</span></td>
+            <td class="col-num val-pwr">0.006 W</td>
+            <td class="col-num val-pwr">0.033 W</td>
+            <td class="col-num val-pwr">0.052 W</td>
+            <td class="col-num val-pwr">0.297 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 2)</div>
+                <div class="arch-tag">Algo 2</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 34</span></td>
+            <td class="col-num val-clk"><strong>4.724 ns</strong> <span class="pct-green">(-28.9%)</span></td>
+            <td class="col-num val-freq"><strong>211.685 MHz</strong> <span class="pct-green">(+40.6%)</span></td>
+            <td class="col-num">0.000 ns</td>
+            <td class="col-num">673 <span class="pct-red">(+63.0%)</span></td>
+            <td class="col-num val-lut"><strong>4893</strong> <span class="pct-red">(+87.5%)</span></td>
+            <td class="col-num">486 <span class="pct-green">(-33.5%)</span></td>
+            <td class="col-num val-pwr">0.007 W</td>
+            <td class="col-num val-pwr">0.063 W</td>
+            <td class="col-num val-pwr">0.102 W</td>
+            <td class="col-num val-pwr">0.294 W</td>
+        </tr>
+        <tr>
+            <td class="col-arch">
+                <div class="arch-name">Restoring Sequential (Algo 3)</div>
+                <div class="arch-tag">Algo 3</div>
+            </td>
+            <td class="col-center"><span class="p-pill">P = 34</span></td>
+            <td class="col-num val-clk"><strong>4.075 ns</strong> <span class="pct-green">(-38.6%)</span></td>
+            <td class="col-num val-freq"><strong>245.399 MHz</strong> <span class="pct-green">(+62.9%)</span></td>
+            <td class="col-num">0.002 ns</td>
+            <td class="col-num">643 <span class="pct-red">(+55.7%)</span></td>
+            <td class="col-num val-lut"><strong>4565</strong> <span class="pct-red">(+75.0%)</span></td>
+            <td class="col-num">500 <span class="pct-green">(-31.6%)</span></td>
+            <td class="col-num val-pwr">0.013 W</td>
+            <td class="col-num val-pwr">0.069 W</td>
+            <td class="col-num val-pwr">0.136 W</td>
+            <td class="col-num val-pwr">0.345 W</td>
+        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div>Total Folders Evaluated: 12 architectures (Reference, Algo 1, Algo 2, Algo 3 across P=7, 16, 34)</div>
+            <div>Percentages computed independently relative to Reference for each precision P</div>
+        </div>
+    </div>
+</body>
+</html>

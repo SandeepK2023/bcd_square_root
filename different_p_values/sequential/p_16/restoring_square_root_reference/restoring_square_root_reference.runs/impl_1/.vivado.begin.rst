@@ -1,70 +1,30 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="37044" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="45908" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="56264" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="32496" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="61320" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="22580" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="25796" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="18824" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="9904" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="20840" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="52316" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="60500" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="49512" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="65120" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="57844" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="38956" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="18376" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="27404" HostCore="22" HostMemory="033945935872">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="64748" HostCore="22" HostMemory="033945935872">
+    <Process Command="vivado.bat" Owner="sande" Host="KS" Pid="5980" HostCore="22" HostMemory="033945935872">
     </Process>
 </ProcessHandle>

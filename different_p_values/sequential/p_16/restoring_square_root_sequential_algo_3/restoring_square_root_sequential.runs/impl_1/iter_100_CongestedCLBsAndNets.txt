@@ -1,0 +1,12 @@
+List of CLB Tiles
+CLEM_X71Y476
+CLEL_R_X71Y476
+CLEM_X71Y479
+CLEL_R_X71Y479
+
+List of Congested Nets
+gen_cand_ops[3].u_mult_cand/gen_d3.u_sub3/step_mask_reg[10]
+gen_cand_ops[3].u_mult_cand/gen_d3.u_sub3/step_mask_reg[4]
+gen_cand_ops[6].u_mult_cand/gen_d6.u_add6/a[17]
+gen_cand_ops[3].u_mult_cand/gen_d3.u_sub3/step_mask_reg[3]
+

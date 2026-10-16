@@ -3,12 +3,12 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Mon Oct 12 23:39:16 2026
-# Process ID         : 10472
-# Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent14660 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_reference\restoring_square_root_reference.xpr
-# Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/vivado.log
-# Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference\vivado.jou
+# Start of session at: Thu Oct 15 20:29:19 2026
+# Process ID         : 47724
+# Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent19988 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\different_p_values\sequential\p_34\restoring_square_root_reference\restoring_square_root_reference.xpr
+# Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/vivado.log
+# Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference\vivado.jou
 # Running On         : KS
 # Platform           : Windows Server 2016 or Windows 10
 # Operating System   : 26200
@@ -17,12 +17,11 @@
 # CPU Physical cores : 16
 # CPU Logical cores  : 22
 # Host memory        : 33945 MB
-# Swap memory        : 12735 MB
-# Total Virtual      : 46681 MB
-# Available Virtual  : 15901 MB
+# Swap memory        : 14495 MB
+# Total Virtual      : 48441 MB
+# Available Virtual  : 4457 MB
 #-----------------------------------------------------------
 start_gui
-open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.xpr}
+open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.xpr}
 update_compile_order -fileset sources_1
 open_run impl_1
-report_utilization -name utilization_1

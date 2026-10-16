@@ -1,0 +1,184 @@
+/*
+
+AMD Vivado v2024.2 (64-bit) [Major: 2024, Minor: 2]
+SW Build: 5239630 on Fri Nov 08 22:34:34 MST 2024
+IP Build: 5239520 on Sun Nov 10 16:12:51 MST 2024
+IP Build: 5239520 on Sun Nov 10 16:12:51 MST 2024
+
+Process ID (PID): 3912738
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Thu Oct 15 19:46:20 IST 2026
+Time zone: 	India Standard Time (Asia/Kolkata)
+
+OS: Red Hat Enterprise Linux release 9.6 (Plow)
+OS Version: 5.14.0-570.35.1.el9_6.x86_64
+OS Architecture: amd64
+Available processors (cores): 112
+LSB Release Description: NAME=Red Hat Enterprise Linux
+
+Display: 11
+Screen size: 1638x953
+Local screen bounds: x = 0, y = 32, width = 1638, height = 921
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+OS font scaling: 100%
+Anti-Alias Enabled: false
+
+Java version: 	21.0.1 64-bit
+
+Java home: 	/cad/xilinx/Vivado/2024.2/tps/lnx64/jre21.0.1_12
+Java executable: 	/cad/xilinx/Vivado/2024.2/tps/lnx64/jre21.0.1_12/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms512m, -Xmx4072m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	512 MB
+Java maximum memory (-Xmx):	 3 GB
+
+User name: 	23EC01043
+User home directory: /home/23EC01043
+User working directory: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /cad/xilinx/Vivado
+HDI_APPROOT: /cad/xilinx/Vivado/2024.2
+RDI_DATADIR: /cad/xilinx/SharedData/2024.2/data:/cad/xilinx/Vivado/2024.2/data
+RDI_BINDIR: /cad/xilinx/Vivado/2024.2/bin
+
+Vivado preferences file: /home/23EC01043/.Xilinx/Vivado/2024.2/vivado.xml
+Vivado preferences directory: /home/23EC01043/.Xilinx/Vivado/2024.2/
+Vivado layouts directory: /home/23EC01043/.Xilinx/Vivado/2024.2/data/layouts
+PlanAhead jar file: 	/cad/xilinx/Vivado/2024.2/lib/classes/planAhead.jar
+Vivado log file: 	/home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/vivado.log
+Vivado journal file: 	/home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-3912738-vlsi-srv.iitbbs.ac.in
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+LMOD_FAMILY_XILINX_VIVADO: xilinx/vivado
+LMOD_FAMILY_XILINX_VIVADO_VERSION: 2024.2
+RDI_APPROOT: /cad/xilinx/Vivado/2024.2
+RDI_BASEROOT: /cad/xilinx/Vivado
+RDI_BINROOT: /cad/xilinx/Vivado/2024.2/bin
+RDI_BUILD: yes
+RDI_DATADIR: /cad/xilinx/SharedData/2024.2/data:/cad/xilinx/Vivado/2024.2/data
+RDI_INSTALLROOT: /cad/xilinx
+RDI_INSTALLVER: 2024.2
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 21.0.1_12
+RDI_LIBDIR: /cad/xilinx/Vivado/2024.2/lib/lnx64.o/Rhel/9:/cad/xilinx/Vivado/2024.2/lib/lnx64.o/Rhel:/cad/xilinx/Vivado/2024.2/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /cad/xilinx/Vitis/2024.2/bin:/cad/xilinx/Vivado/2024.2/ids_lite/ISE/bin/lin64
+RDI_PROG: /cad/xilinx/Vivado/2024.2/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3:vlsi-srv.iitbbs.ac.in_1792073768_3912677
+RDI_SHARED_DATA: /cad/xilinx/SharedData/2024.2/data
+RDI_TPS_ROOT: /cad/xilinx/Vivado/2024.2/tps/lnx64
+RDI_USE_JDK21: True
+SHELL: /bin/bash
+VIVADO_HOME: /cad/xilinx/Vivado/2024.2
+XILINX: /cad/xilinx/Vivado/2024.2/ids_lite/ISE
+XILINXD_LICENSE_FILE: 2100@10.10.106.156
+XILINX_DSP: /cad/xilinx/Vivado/2024.2/ids_lite/ISE
+XILINX_HLS: /cad/xilinx/Vitis/2024.2
+XILINX_PLANAHEAD: /cad/xilinx/Vivado/2024.2
+XILINX_SDK: /cad/xilinx/Vitis/2024.2
+XILINX_VITIS: /cad/xilinx/Vitis/2024.2
+XILINX_VIVADO: /cad/xilinx/Vivado/2024.2
+
+
+GUI allocated memory:	512 MB
+GUI max memory:		4,072 MB
+Engine allocated memory: 1,708 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// TclEventType: PROJECT_OPEN_DIALOG
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// [GUI Memory]: 108 MB (+110912kb) [00:00:05]
+// [Engine Memory]: 1,470 MB (+1389820kb) [00:00:05]
+// Opening Vivado Project: restoring_square_root_sequential.xpr. Version: Vivado v2024.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// Tcl Message: open_project restoring_square_root_sequential.xpr 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,782 MB. GUI used memory: 67 MB. Current time: 10/15/26, 7:46:21 PM IST
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 127 MB (+13617kb) [00:00:11]
+// [Engine Memory]: 1,915 MB (+389455kb) [00:00:11]
+// WARNING: HEventQueue.dispatchEvent() is taking  1292 ms.
+// Tcl Message: open_project restoring_square_root_sequential.xpr 
+// Tcl Message: INFO: [Project 1-313] Project file moved from 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential_algo_3' since last save. INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.gen/sources_1'. 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/Vivado/2024.2/data/ip'. 
+// [GUI Memory]: 148 MB (+15769kb) [00:00:12]
+// Project name: restoring_square_root_sequential; location: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3; part: xcvu9p-flga2104-3-e
+// Tcl Message: open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:07 . Memory (MB): peak = 8345.238 ; gain = 526.086 ; free physical = 247292 ; free virtual = 270155 
+dismissDialog("Open Project"); // bh (Open Project Progress)
+// [Engine Memory]: 2,015 MB (+4422kb) [00:00:14]
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 0, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+// Tcl Message: update_compile_order -fileset sources_1 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 8, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 8, true, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, clock_constraints.xdc]", 10, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, clock_constraints.xdc]", 10, false, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click
+selectCodeEditor("clock_constraints.xdc", 185, 11); // ae (clock_constraints.xdc)
+// TclEventType: FILE_SET_CHANGE
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Run Implementation]", 18, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RUN_IMPLEMENTATION
+selectButton(RDIResource.BaseDialog_YES, "Yes", "Synthesis is Out-of-date"); // a (RDIResource.BaseDialog_YES)
+dismissDialog("Synthesis is Out-of-date"); // u (dialog0)
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// Tcl Message: INFO: [Project 1-1161] Replacing file /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp with file /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp 
+selectButton(RDIResource.BaseDialog_OK, "OK", "Launch Runs"); // a (RDIResource.BaseDialog_OK)
+dismissDialog("Launch Runs"); // g (dialog1)
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs impl_1 -jobs 56 
+// Tcl Message: [Thu Oct 15 19:46:37 2026] Launched synth_1... Run output will be captured here: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/runme.log [Thu Oct 15 19:46:38 2026] Launched impl_1... Run output will be captured here: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/impl_1/runme.log 
+dismissDialog("Starting Design Runs"); // bh (Starting Design Runs Progress)
+// TclEventType: RUN_STATUS_CHANGE
+selectCodeEditor("clock_constraints.xdc", 257, 47); // ae (clock_constraints.xdc)
+selectCodeEditor("clock_constraints.xdc", 399, 5); // ae (clock_constraints.xdc)
+selectCodeEditor("clock_constraints.xdc", 255, 42); // ae (clock_constraints.xdc)
+selectCodeEditor("clock_constraints.xdc", 394, 11); // ae (clock_constraints.xdc)

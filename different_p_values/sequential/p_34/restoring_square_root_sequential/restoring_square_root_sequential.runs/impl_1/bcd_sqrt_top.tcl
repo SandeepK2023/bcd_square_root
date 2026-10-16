@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "/home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top.tcl"
+  variable script "/home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top.tcl"
   variable category "vivado_impl"
 }
 
@@ -112,15 +112,15 @@ OPTRACE "create in-memory project" START { }
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir /home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.cache/wt [current_project]
-  set_property parent.project_path /home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.xpr [current_project]
-  set_property ip_output_repo /home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.cache/ip [current_project]
+  set_property webtalk.parent_dir /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.cache/wt [current_project]
+  set_property parent.project_path /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.xpr [current_project]
+  set_property ip_output_repo /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet /home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
+  add_files -quiet /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp
 OPTRACE "read constraints: implementation" START { }
-  read_xdc /home/23EC01043/can_remove_2/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc
+  read_xdc /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

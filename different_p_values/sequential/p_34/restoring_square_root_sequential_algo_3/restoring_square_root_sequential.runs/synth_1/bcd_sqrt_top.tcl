@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "/home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.tcl"
+  variable script "/home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.tcl"
   variable category "vivado_synth"
 }
 
@@ -62,19 +62,19 @@ create_project -in_memory -part xcvu9p-flga2104-3-e
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/wt [current_project]
-set_property parent.project_path /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.xpr [current_project]
+set_property webtalk.parent_dir /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/wt [current_project]
+set_property parent.project_path /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.xpr [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/ip [current_project]
+set_property ip_output_repo /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_verilog -library xil_defaultlib {
-  /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/design_codes/bcd_adder_n.v
-  /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/design_codes/bcd_mult_nx1.v
-  /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/design_codes/bcd_sub_n.v
-  /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/design_codes/bcd_sqrt_top.v
+  /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/design_codes/bcd_adder_n.v
+  /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/design_codes/bcd_mult_nx1.v
+  /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/design_codes/bcd_sub_n.v
+  /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/design_codes/bcd_sqrt_top.v
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -85,12 +85,12 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc
-set_property used_in_implementation false [get_files /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
+read_xdc /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc
+set_property used_in_implementation false [get_files /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental /home/23EC01043/can_remove/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp
+read_checkpoint -auto_incremental -incremental /home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

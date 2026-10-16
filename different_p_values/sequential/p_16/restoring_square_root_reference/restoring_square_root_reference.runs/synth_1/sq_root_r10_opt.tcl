@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.runs/synth_1/sq_root_r10_opt.tcl"
+  variable script "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.runs/synth_1/sq_root_r10_opt.tcl"
   variable category "vivado_synth"
 }
 
@@ -57,42 +57,38 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param chipscope.maxJobs 5
-set_param power.BramSDPPropagationFix 1
-set_param power.enableUnconnectedCarry8PinPower 1
-set_param power.enableCarry8RouteBelPower 1
-set_param power.enableLutRouteBelPower 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xcvu9p-flga2104-3-e
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.cache/wt} [current_project]
-set_property parent.project_path {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.xpr} [current_project]
+set_property webtalk.parent_dir {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.cache/wt} [current_project]
+set_property parent.project_path {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.xpr} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo {c:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.cache/ip} [current_project]
+set_property ip_output_repo {c:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.cache/ip} [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/Add4V5.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/AddBCDV5.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/AddBCDV5II.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/CmpBCD.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/GenGyPPG.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/SignedRx5Recoder.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/SubBCD.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/Sum4Vaz.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/UnitCtrl.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/adder_BCD_L6.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/cell_mult_x2.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/div_custom.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/mult_Nx1_vaz.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/mult_bcd_x2.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/square_root_2.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/sumNVaz.vhd}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/design_codes_vhdl/sq_root_r10_opt.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/Add4V5.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/AddBCDV5.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/AddBCDV5II.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/CmpBCD.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/GenGyPPG.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/SignedRx5Recoder.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/SubBCD.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/Sum4Vaz.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/UnitCtrl.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/adder_BCD_L6.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/cell_mult_x2.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/div_custom.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/mult_Nx1_vaz.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/mult_bcd_x2.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/square_root_2.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/sumNVaz.vhd}
+  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/design_codes_vhdl/sq_root_r10_opt.vhd}
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -103,12 +99,12 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.srcs/constrs_1/new/clock_constraints.xdc}}
-set_property used_in_implementation false [get_files {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.srcs/constrs_1/new/clock_constraints.xdc}}]
+read_xdc {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.srcs/constrs_1/new/clock_constraints.xdc}}
+set_property used_in_implementation false [get_files {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.srcs/constrs_1/new/clock_constraints.xdc}}]
 
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.srcs/utils_1/imports/synth_1/sq_root_r10_opt.dcp}
+read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_reference/restoring_square_root_reference.srcs/utils_1/imports/synth_1/sq_root_r10_opt.dcp}
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }
