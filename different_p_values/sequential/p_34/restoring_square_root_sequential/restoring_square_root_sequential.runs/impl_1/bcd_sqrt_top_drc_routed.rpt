@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Thu Oct 15 20:05:53 2026
-| Host         : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
+| Date         : Sat Oct 17 17:09:02 2026
+| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_drc -file bcd_sqrt_top_drc_routed.rpt -pb bcd_sqrt_top_drc_routed.pb -rpx bcd_sqrt_top_drc_routed.rpx
 | Design       : bcd_sqrt_top
 | Device       : xcvu9p-flga2104-3-e
@@ -57,7 +57,7 @@ Related violations: <none>
 
 PDRC-132#1 Warning
 SLICE_PairEqSame_A6A5_WARN  
-Luts A6LUT and A5LUT in use in site SLICE_X75Y387 with different equations without A6 pin connected to Global Logic High.
+Luts A6LUT and A5LUT in use in site SLICE_X65Y377 with different equations without A6 pin connected to Global Logic High.
 Related violations: <none>
 
 

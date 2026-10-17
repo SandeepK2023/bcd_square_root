@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version      : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date              : Thu Oct 15 20:01:46 2026
-| Host              : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
+| Date              : Sat Oct 17 17:09:50 2026
+| Host              : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command           : report_clock_utilization -file bcd_sqrt_top_clock_utilization_routed.rpt
 | Design            : bcd_sqrt_top
 | Device            : xcvu9p-flga2104
@@ -46,7 +46,7 @@ Table of Contents
 +-----------+-----------+-----------------+------------+---------------+--------------+------+-------------------+------------------+-------------------+-------------+-----------------+--------------+-------+----------------------+---------------+
 | Global Id | Source Id | Driver Type/Pin | Constraint | Site          | Clock Region | Root | Clock Delay Group | Clock Low Fanout | Load Clock Region | Clock Loads | Non-Clock Loads | Clock Period | Clock | Driver Pin           | Net           |
 +-----------+-----------+-----------------+------------+---------------+--------------+------+-------------------+------------------+-------------------+-------------+-----------------+--------------+-------+----------------------+---------------+
-| g0        | src0      | BUFGCE/O        | None       | BUFGCE_X1Y170 | X4Y7         | X2Y5 |                   |                  |                 1 |         500 |               0 |        4.075 | clk   | clk_IBUF_BUFG_inst/O | clk_IBUF_BUFG |
+| g0        | src0      | BUFGCE/O        | None       | BUFGCE_X1Y170 | X4Y7         | X2Y5 |                   |                  |                 1 |         500 |               0 |        4.068 | clk   | clk_IBUF_BUFG_inst/O | clk_IBUF_BUFG |
 +-----------+-----------+-----------------+------------+---------------+--------------+------+-------------------+------------------+-------------------+-------------+-----------------+--------------+-------+----------------------+---------------+
 * Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
 ** Non-Clock Loads column represents cell count of non-clock pin loads
@@ -58,7 +58,7 @@ Table of Contents
 +-----------+-----------+-----------------+------------+------------+--------------+-------------+-----------------+---------------------+--------------+-------------------------------+-----------------+
 | Source Id | Global Id | Driver Type/Pin | Constraint | Site       | Clock Region | Clock Loads | Non-Clock Loads | Source Clock Period | Source Clock | Driver Pin                    | Net             |
 +-----------+-----------+-----------------+------------+------------+--------------+-------------+-----------------+---------------------+--------------+-------------------------------+-----------------+
-| src0      | g0        | IBUFCTRL/O      | None       | IOB_X1Y387 | X4Y7         |           1 |               0 |               4.075 | clk          | clk_IBUF_inst/IBUFCTRL_INST/O | clk_IBUF_inst/O |
+| src0      | g0        | IBUFCTRL/O      | None       | IOB_X1Y387 | X4Y7         |           1 |               0 |               4.068 | clk          | clk_IBUF_inst/IBUFCTRL_INST/O | clk_IBUF_inst/O |
 +-----------+-----------+-----------------+------------+------------+--------------+-------------+-----------------+---------------------+--------------+-------------------------------+-----------------+
 * Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
 ** Non-Clock Loads column represents cell count of non-clock pin loads
@@ -401,7 +401,7 @@ All Modules
 +-----------+-----------------+-------------------+-------+-------------+---------------+----------+-------------+----------+----------------+----------+---------------+
 | Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Root (R) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net           |
 +-----------+-----------------+-------------------+-------+-------------+---------------+----------+-------------+----------+----------------+----------+---------------+
-| g0        | BUFGCE/O        | X4Y7              | clk   |       4.075 | {0.000 2.037} | X2Y5     |         500 |        0 |              0 |        0 | clk_IBUF_BUFG |
+| g0        | BUFGCE/O        | X4Y7              | clk   |       4.068 | {0.000 2.034} | X2Y5     |         500 |        0 |              0 |        0 | clk_IBUF_BUFG |
 +-----------+-----------------+-------------------+-------+-------------+---------------+----------+-------------+----------+----------------+----------+---------------+
 * Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
 ** IO Loads column represents load cell count of IO types

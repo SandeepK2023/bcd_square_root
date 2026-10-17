@@ -1,0 +1,193 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Oct 17 17:30:41 2026
+# Process ID         : 30972
+# Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_sequential_algo_2
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent15676 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\different_p_values\sequential\p_34\restoring_square_root_sequential_algo_2\restoring_square_root_sequential.xpr
+# Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_sequential_algo_2/vivado.log
+# Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_sequential_algo_2\vivado.jou
+# Running On         : KS
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 9 185H
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 22
+# Host memory        : 33945 MB
+# Swap memory        : 14495 MB
+# Total Virtual      : 48441 MB
+# Available Virtual  : 19416 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.xpr}
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_sequential_algo_2'
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-10:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/arty-z7-10/A.0/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-20:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/arty-z7-20/A.0/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cora-z7-07s:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/cora-z7-07s/B.0/board.xml as part xc7z007sclg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cora-z7-10:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/cora-z7-10/B.0/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:eclypse-z7:part0:1.0 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/eclypse-z7/A.0/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:eclypse-z7:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/eclypse-z7/B.0/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zedboard:part0:1.1 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zedboard/1.3/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-10:part0:1.2 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zybo-z7-10/A.0/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-20:part0:1.2 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zybo-z7-20/A.0/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo:part0:1.0 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zybo/B.3/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo:part0:2.0 available at C:/Xilinx/Vivado/2024.2/data/boards/board_files/zybo/B.4/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+INFO: [Project 1-313] Project file moved from '/home/23EC01043/can_remove/p_34/restoring_square_root_sequential_algo_2' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_sequential_algo_2/restoring_square_root_sequential.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:10 . Memory (MB): peak = 1336.102 ; gain = 250.305
+update_compile_order -fileset sources_1
+cd "[get_property DIRECTORY [current_project]]/[current_project].sim/sim_1/impl/timing/xsim"
+exec xelab --relax --mt 2 --maxdelay -transport_int_delays -pulse_r 1 -pulse_int_r 1 -pulse_e 1 -pulse_int_e 1 -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_snap_1 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:\Xilinx\Vivado\2024.2\bin\unwrapped\win64.o\xelab.exe --relax --mt 2 --maxdelay -transport_int_delays -pulse_r 1 -pulse_int_r 1 -pulse_e 1 -pulse_int_e 1 -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_snap_1 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "tb_bcd_sqrt_time_impl.sdf", for root module "tb_bcd_sqrt/uut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "tb_bcd_sqrt_time_impl.sdf", for root module "tb_bcd_sqrt/uut".
+Time Resolution for simulation is 1ps
+Compiling module simprims_ver.LUT5
+Compiling module simprims_ver.FDPE_default
+Compiling module simprims_ver.FDCE_default
+Compiling module simprims_ver.BUFGCE(CE_TYPE="ASYNC",SIM_DEVIC...
+Compiling module simprims_ver.IBUFCTRL_default
+Compiling module simprims_ver.INBUF_default
+Compiling module xil_defaultlib.IBUF_UNIQ_BASE_
+Compiling module simprims_ver.OBUF
+Compiling module simprims_ver.LUT4
+Compiling module simprims_ver.CARRY8
+Compiling module simprims_ver.LUT6
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3
+Compiling module xil_defaultlib.bcd_adder_n_10
+Compiling module xil_defaultlib.bcd_mult_nx1
+Compiling module simprims_ver.x_lut2_mux4
+Compiling module simprims_ver.LUT2
+Compiling module xil_defaultlib.bcd_adder_n_9
+Compiling module xil_defaultlib.bcd_mult_nx1_0
+Compiling module xil_defaultlib.bcd_sub_n_8
+Compiling module xil_defaultlib.bcd_mult_nx1_1
+Compiling module simprims_ver.MUXF7
+Compiling module xil_defaultlib.bcd_sub_n_7
+Compiling module xil_defaultlib.bcd_mult_nx1_2
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1
+Compiling module xil_defaultlib.bcd_adder_n
+Compiling module xil_defaultlib.bcd_mult_nx1_3
+Compiling module xil_defaultlib.bcd_sub_n_6
+Compiling module xil_defaultlib.bcd_mult_nx1_4
+Compiling module xil_defaultlib.bcd_sub_n
+Compiling module xil_defaultlib.bcd_mult_nx1_5
+Compiling module xil_defaultlib.IBUF_HD1
+Compiling module xil_defaultlib.IBUF_HD2
+Compiling module xil_defaultlib.IBUF_HD3
+Compiling module xil_defaultlib.IBUF_HD4
+Compiling module xil_defaultlib.IBUF_HD5
+Compiling module xil_defaultlib.IBUF_HD6
+Compiling module xil_defaultlib.IBUF_HD7
+Compiling module xil_defaultlib.IBUF_HD8
+Compiling module xil_defaultlib.IBUF_HD9
+Compiling module xil_defaultlib.IBUF_HD10
+Compiling module xil_defaultlib.IBUF_HD11
+Compiling module xil_defaultlib.IBUF_HD12
+Compiling module xil_defaultlib.IBUF_HD13
+Compiling module xil_defaultlib.IBUF_HD14
+Compiling module xil_defaultlib.IBUF_HD15
+Compiling module xil_defaultlib.IBUF_HD16
+Compiling module xil_defaultlib.IBUF_HD17
+Compiling module xil_defaultlib.IBUF_HD18
+Compiling module xil_defaultlib.IBUF_HD19
+Compiling module xil_defaultlib.IBUF_HD20
+Compiling module xil_defaultlib.IBUF_HD21
+Compiling module xil_defaultlib.IBUF_HD22
+Compiling module xil_defaultlib.IBUF_HD23
+Compiling module xil_defaultlib.IBUF_HD24
+Compiling module xil_defaultlib.IBUF_HD25
+Compiling module xil_defaultlib.IBUF_HD26
+Compiling module xil_defaultlib.IBUF_HD27
+Compiling module xil_defaultlib.IBUF_HD28
+Compiling module xil_defaultlib.IBUF_HD29
+Compiling module xil_defaultlib.IBUF_HD30
+Compiling module xil_defaultlib.bcd_sqrt_top
+Compiling module xil_defaultlib.tb_bcd_sqrt
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_snap_1
+puts [exec xsim tb_snap_1 -runall]
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Oct 17 17:40:40 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_snap_1/xsim_script.tcl
+# xsim {tb_snap_1} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+------------------------------------------------------------------
+Starting Radix-10 Restoring Square Root Sequential Architecture TB
+------------------------------------------------------------------
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8210817  (Expected: 0.8210817)
+Final Remainder  = 0.14192511 (Expected: 0.14192511)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.5048680  (Expected: 0.5048680)
+Final Remainder  = 0.00257600 (Expected: 0.00257600)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9052251  (Expected: 0.9052251)
+Final Remainder  = 0.11832999 (Expected: 0.11832999)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.3801291  (Expected: 0.3801291)
+Final Remainder  = 0.06733319 (Expected: 0.06733319)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9938079  (Expected: 0.9938079)
+Final Remainder  = 0.15789759 (Expected: 0.15789759)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.5982578  (Expected: 0.5982578)
+Final Remainder  = 0.00473916 (Expected: 0.00109916)
+>>> TEST PASSED <<<
+=======================================================
+
+All test vectors executed.
+$finish called at time : 664400 ps : File "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/simulation_codes/tb_bcd_sqrt.v" Line 84
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Oct 17 17:40:42 2026...
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Oct 17 17:49:30 2026...

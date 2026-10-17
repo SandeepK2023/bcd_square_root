@@ -3,22 +3,22 @@
 # SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Thu Oct 15 20:02:11 2026
-# Process ID         : 93307
-# Current directory  : /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1
+# Start of session at: Sat Oct 17 17:03:27 2026
+# Process ID         : 3578292
+# Current directory  : /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1
 # Command line       : vivado -log bcd_sqrt_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source bcd_sqrt_top.tcl -notrace
-# Log file           : /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top.vdi
-# Journal file       : /home/23EC01043/can_remove/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/vivado.jou
-# Running On         : vlsi-srv.iitbbs.ac.in
-# Platform           : RedHatEnterprise
-# Operating System   : Red Hat Enterprise Linux 9.6 (Plow)
-# Processor Detail   : INTEL(R) XEON(R) GOLD 5520+
-# CPU Frequency      : 3925.500 MHz
-# CPU Physical cores : 56
-# CPU Logical cores  : 112
-# Host memory        : 403875 MB
-# Swap memory        : 4294 MB
-# Total Virtual      : 408170 MB
-# Available Virtual  : 387351 MB
+# Log file           : /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/bcd_sqrt_top.vdi
+# Journal file       : /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_sequential/restoring_square_root_sequential.runs/impl_1/vivado.jou
+# Running On         : cdsl28.cdsl.iitbbs.ac.in
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 798.664 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 33104 MB
+# Swap memory        : 42949 MB
+# Total Virtual      : 76054 MB
+# Available Virtual  : 59827 MB
 #-----------------------------------------------------------
 source bcd_sqrt_top.tcl -notrace

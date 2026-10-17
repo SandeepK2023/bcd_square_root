@@ -2,7 +2,7 @@
 // Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-// Date        : Mon Oct 12 19:34:53 2026
+// Date        : Sat Oct 17 18:02:05 2026
 // Host        : KS running 64-bit major release  (build 9200)
 // Command     : write_verilog -mode funcsim -nolib -force -file {C:/SANDEEP/IIT Bhubaneswar/4th
 //               year/BTP/Codes/bcd_square_root/restoring_square_root_reference/restoring_square_root_reference.sim/sim_1/impl/func/xsim/tb_bcd_sqrt_func_impl.v}
@@ -13843,6 +13843,7 @@ endmodule
 (* NotValidForBitStream *)
 (* \DesignAttr:ENABLE_NOC_NETLIST_VIEW  *) 
 (* \DesignAttr:ENABLE_AIE_NETLIST_VIEW  *) 
+(* \DesignAttr:IMPLICIT_PULSED_LATCH_VERSION  = "1:PRODUCTION 1.28 03-30-2022:-3:Taps" *) 
 module sq_root_r10_opt
    (clk,
     rst,
@@ -14327,6 +14328,8 @@ module sq_root_r10_opt
         .CLR(rst_IBUF),
         .D(next_r[2]),
         .Q(a[6]));
+  (* ADV_USEFUL_SKEW *) 
+  (* IMPLICIT_PULSED_LATCH = "C:Reg Clk to Q:Slow_Max:rf:6182:1::C:setup:Slow_Max:rf:-6182:1::C:hold:Slow_Min:rf:10000:1::C:hold:Fast_Min:rf:10000:1::C:recovery:Slow_Max:rf:-6182:1::C:removal:Slow_Min:rf:10000:1::C:removal:Fast_Min:rf:10000:1" *) 
   FDCE #(
     .INIT(1'b0)) 
     \r_reg[30] 

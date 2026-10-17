@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Thu Oct 15 20:02:00 2026
-| Host         : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
+| Date         : Sat Oct 17 17:03:15 2026
+| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_utilization -file bcd_sqrt_top_utilization_synth.rpt -pb bcd_sqrt_top_utilization_synth.pb
 | Design       : bcd_sqrt_top
 | Device       : xcvu9p-flga2104-3-e
@@ -35,8 +35,8 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               | 2255 |     0 |          0 |   1182240 |  0.19 |
-|   LUT as Logic          | 2255 |     0 |          0 |   1182240 |  0.19 |
+| CLB LUTs*               | 2278 |     0 |          0 |   1182240 |  0.19 |
+|   LUT as Logic          | 2278 |     0 |          0 |   1182240 |  0.19 |
 |   LUT as Memory         |    0 |     0 |          0 |    591840 |  0.00 |
 | CLB Registers           |  288 |     0 |          0 |   2364480 |  0.01 |
 |   Register as Flip Flop |  288 |     0 |          0 |   2364480 |  0.01 |

@@ -1,29 +1,29 @@
 #-----------------------------------------------------------
 # Vivado v2024.2 (64-bit)
-# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Thu Oct 15 20:24:20 2026
-# Process ID         : 9176
-# Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1
-# Command line       : vivado.exe -log bcd_sqrt_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_top.tcl
-# Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.vds
-# Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1\vivado.jou
-# Running On         : KS
-# Platform           : Windows Server 2016 or Windows 10
-# Operating System   : 26200
-# Processor Detail   : Intel(R) Core(TM) Ultra 9 185H
-# CPU Frequency      : 3072 MHz
-# CPU Physical cores : 16
-# CPU Logical cores  : 22
-# Host memory        : 33945 MB
-# Swap memory        : 14495 MB
-# Total Virtual      : 48441 MB
-# Available Virtual  : 9139 MB
+# Start of session at: Sat Oct 17 16:59:43 2026
+# Process ID         : 3531815
+# Current directory  : /home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1
+# Command line       : vivado -log bcd_sqrt_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_top.tcl
+# Log file           : /home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.vds
+# Journal file       : /home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/vivado.jou
+# Running On         : cdsl28.cdsl.iitbbs.ac.in
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 800.000 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 33104 MB
+# Swap memory        : 42949 MB
+# Total Virtual      : 76054 MB
+# Available Virtual  : 69765 MB
 #-----------------------------------------------------------
 source bcd_sqrt_top.tcl -notrace
-Command: read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp}
-INFO: [Vivado 12-5825] Read reference checkpoint from C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp for incremental synthesis
+Command: read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/utils_1/imports/synth_1/bcd_sqrt_top.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
 Command: synth_design -top bcd_sqrt_top -part xcvu9p-flga2104-3-e
 Starting synth_design
@@ -33,65 +33,64 @@ INFO: [Common 17-1540] The version limit for your license is '2025.01' and has e
 INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
-INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 36220
+INFO: [Synth 8-7075] Helper process launched with PID 3531859
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1857.293 ; gain = 368.445
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3062.484 ; gain = 329.863 ; free physical = 18524 ; free virtual = 64469
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_top' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_top' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
 	Parameter P bound to: 16 - type: integer 
 	Parameter DIGITS bound to: 17 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
 	Parameter P bound to: 16 - type: integer 
 	Parameter DIGITS bound to: 18 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
 	Parameter P bound to: 16 - type: integer 
 	Parameter DIGITS bound to: 18 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_top' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_top' (0#1) [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/design_codes/bcd_sqrt_top.v:3]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 1973.234 ; gain = 484.387
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3144.422 ; gain = 411.801 ; free physical = 18480 ; free virtual = 64426
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 1973.234 ; gain = 484.387
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3162.234 ; gain = 429.613 ; free physical = 18468 ; free virtual = 64414
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 1973.234 ; gain = 484.387
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3162.234 ; gain = 429.613 ; free physical = 18468 ; free virtual = 64414
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.075 . Memory (MB): peak = 1973.234 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3162.234 ; gain = 0.000 ; free physical = 18470 ; free virtual = 64416
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
-create_clock: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2108.781 ; gain = 18.160
-Finished Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
+Parsing XDC File [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
+Finished Parsing XDC File [/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.srcs/constrs_1/new/clock_constraints.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2108.781 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3321.828 ; gain = 0.000 ; free physical = 18368 ; free virtual = 64314
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 2108.781 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3321.828 ; gain = 0.000 ; free physical = 18364 ; free virtual = 64310
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:52 ; elapsed = 00:01:01 . Memory (MB): peak = 2108.781 ; gain = 619.934
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 3321.828 ; gain = 589.207 ; free physical = 18368 ; free virtual = 64315
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -99,13 +98,13 @@ Start Loading Part and Timing Information
 Loading part: xcvu9p-flga2104-3-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:52 ; elapsed = 00:01:01 . Memory (MB): peak = 2108.781 ; gain = 619.934
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 3329.832 ; gain = 597.211 ; free physical = 18368 ; free virtual = 64315
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:52 ; elapsed = 00:01:01 . Memory (MB): peak = 2108.781 ; gain = 619.934
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 3329.832 ; gain = 597.211 ; free physical = 18369 ; free virtual = 64315
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'bcd_sqrt_top'
 ---------------------------------------------------------------------------------------------------
@@ -117,7 +116,7 @@ INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'bcd_s
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'bcd_sqrt_top'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:53 ; elapsed = 00:01:02 . Memory (MB): peak = 2108.781 ; gain = 619.934
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 3329.832 ; gain = 597.211 ; free physical = 18342 ; free virtual = 64289
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -164,25 +163,25 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:06 ; elapsed = 00:01:16 . Memory (MB): peak = 2108.781 ; gain = 619.934
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 3329.832 ; gain = 597.211 ; free physical = 18337 ; free virtual = 64290
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:12 ; elapsed = 00:01:24 . Memory (MB): peak = 2557.996 ; gain = 1069.148
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3709.434 ; gain = 976.812 ; free physical = 17987 ; free virtual = 63940
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:01:15 ; elapsed = 00:01:27 . Memory (MB): peak = 2640.430 ; gain = 1151.582
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 3770.504 ; gain = 1037.883 ; free physical = 17929 ; free virtual = 63882
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:01:16 ; elapsed = 00:01:28 . Memory (MB): peak = 2672.211 ; gain = 1183.363
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 3801.512 ; gain = 1068.891 ; free physical = 17897 ; free virtual = 63850
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -200,37 +199,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17816 ; free virtual = 63769
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17816 ; free virtual = 63769
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17816 ; free virtual = 63769
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17816 ; free virtual = 63769
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17816 ; free virtual = 63769
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17816 ; free virtual = 63769
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -260,18 +259,18 @@ Report Cell Usage:
 |12    |OBUF   |   134|
 +------+-------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17816 ; free virtual = 63769
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:44 ; elapsed = 00:01:11 . Memory (MB): peak = 2805.742 ; gain = 1181.348
-Synthesis Optimization Complete : Time (s): cpu = 00:01:19 ; elapsed = 00:01:31 . Memory (MB): peak = 2805.742 ; gain = 1316.895
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 3903.324 ; gain = 1011.109 ; free physical = 17815 ; free virtual = 63768
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3903.324 ; gain = 1170.703 ; free physical = 17815 ; free virtual = 63768
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 2805.742 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3903.324 ; gain = 0.000 ; free physical = 17978 ; free virtual = 63931
 INFO: [Netlist 29-17] Analyzing 114 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2805.742 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3919.711 ; gain = 0.000 ; free physical = 17966 ; free virtual = 63919
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 68 instances were transformed.
   BUFG => BUFGCE: 1 instance 
@@ -281,8 +280,10 @@ Synth Design complete | Checksum: 60ca4b3d
 INFO: [Common 17-83] Releasing license: Synthesis
 40 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:01:36 ; elapsed = 00:01:57 . Memory (MB): peak = 2805.742 ; gain = 2391.441
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2805.742 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 3919.711 ; gain = 2208.711 ; free physical = 17966 ; free virtual = 63919
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2881.014; main = 2881.014; forked = 275.633
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4869.777; main = 3919.715; forked = 1539.941
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3943.723 ; gain = 0.000 ; free physical = 17968 ; free virtual = 63921
+INFO: [Common 17-1381] The checkpoint '/home/ipausers/23ec01041/can_remove_2/p_16/restoring_square_root_sequential/restoring_square_root_sequential.runs/synth_1/bcd_sqrt_top.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_top_utilization_synth.rpt -pb bcd_sqrt_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Thu Oct 15 20:26:24 2026...
+INFO: [Common 17-206] Exiting Vivado at Sat Oct 17 17:00:18 2026...

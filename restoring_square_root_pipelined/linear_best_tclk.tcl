@@ -182,7 +182,7 @@ proc linear_best_tclk { args } {
     }
 
     if {!$found_passing} {
-        puts [format "\n[WARNING] Completed all %d runs across %d batches without positive WNS." $total_runs_executed $max_batches]
+        puts [format "\n\[WARNING\] Completed all %d runs across %d batches without positive WNS." $total_runs_executed $max_batches]
         puts [format "Highest Tclk tested: %.3f ns." [expr {$cur_base_tclk - $step}]]
         puts "Consider increasing the initial Tclk or increasing the step size."
         return -1

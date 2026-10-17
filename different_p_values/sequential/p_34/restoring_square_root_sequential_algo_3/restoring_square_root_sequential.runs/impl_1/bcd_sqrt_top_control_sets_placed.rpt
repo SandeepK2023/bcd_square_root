@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Thu Oct 15 19:59:02 2026
-| Host         : vlsi-srv.iitbbs.ac.in running 64-bit Red Hat Enterprise Linux 9.6 (Plow)
+| Date         : Sat Oct 17 17:07:27 2026
+| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_control_sets -verbose -file bcd_sqrt_top_control_sets_placed.rpt
 | Design       : bcd_sqrt_top
 | Device       : xcvu9p
@@ -59,10 +59,10 @@ Table of Contents
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | No           | No                    | No                     |               0 |            0 |
-| No           | No                    | Yes                    |              33 |           24 |
+| No           | No                    | Yes                    |              33 |           23 |
 | No           | Yes                   | No                     |               0 |            0 |
 | Yes          | No                    | No                     |               0 |            0 |
-| Yes          | No                    | Yes                    |             467 |          249 |
+| Yes          | No                    | Yes                    |             467 |          242 |
 | Yes          | Yes                   | No                     |               0 |            0 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
@@ -75,44 +75,44 @@ Table of Contents
 +----------------+-----------------------------+-------------------+------------------+----------------+--------------+
 |  clk_IBUF_BUFG | done_i_1_n_0                | rst_n_IBUF_inst/O |                1 |              1 |         1.00 |
 |  clk_IBUF_BUFG | ready_i_1_n_0               | rst_n_IBUF_inst/O |                1 |              1 |         1.00 |
-|  clk_IBUF_BUFG | FSM_onehot_state[2]_i_1_n_0 | rst_n_IBUF_inst/O |                6 |              6 |         1.00 |
+|  clk_IBUF_BUFG | FSM_onehot_state[2]_i_1_n_0 | rst_n_IBUF_inst/O |                5 |              6 |         1.20 |
 |  clk_IBUF_BUFG | reg_y[3]_i_1_n_0            | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[35]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | reg_y[35]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[43]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[47]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[51]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[55]_i_1_n_0           | rst_n_IBUF_inst/O |                5 |              7 |         1.40 |
-|  clk_IBUF_BUFG | reg_y[59]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[63]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[55]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[59]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | reg_y[63]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
 |  clk_IBUF_BUFG | reg_y[67]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[71]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[75]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[79]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[7]_i_1_n_0            | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[83]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[87]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
-|  clk_IBUF_BUFG | reg_y[91]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[83]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | reg_y[87]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[91]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
 |  clk_IBUF_BUFG | reg_y[95]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
-|  clk_IBUF_BUFG | reg_y[99]_i_1_n_0           | rst_n_IBUF_inst/O |                5 |              7 |         1.40 |
-|  clk_IBUF_BUFG | reg_y[131]_i_1_n_0          | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[99]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[131]_i_1_n_0          | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
 |  clk_IBUF_BUFG | reg_y[103]_i_1_n_0          | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[107]_i_1_n_0          | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | reg_y[107]_i_1_n_0          | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[111]_i_1_n_0          | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
-|  clk_IBUF_BUFG | reg_y[115]_i_1_n_0          | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
-|  clk_IBUF_BUFG | reg_y[119]_i_1_n_0          | rst_n_IBUF_inst/O |                5 |              7 |         1.40 |
-|  clk_IBUF_BUFG | reg_y[11]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[115]_i_1_n_0          | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[119]_i_1_n_0          | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | reg_y[11]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
 |  clk_IBUF_BUFG | reg_y[123]_i_1_n_0          | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[127]_i_1_n_0          | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[15]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[19]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | reg_y[15]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | reg_y[19]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
 |  clk_IBUF_BUFG | reg_y[23]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[27]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[31]_i_1_n_0           | rst_n_IBUF_inst/O |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | reg_y[31]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
 |  clk_IBUF_BUFG | reg_y[39]_i_1_n_0           | rst_n_IBUF_inst/O |                7 |              7 |         1.00 |
-|  clk_IBUF_BUFG | reg_y[135]_i_1_n_0          | rst_n_IBUF_inst/O |                8 |              8 |         1.00 |
-|  clk_IBUF_BUFG |                             | rst_n_IBUF_inst/O |               24 |             33 |         1.38 |
+|  clk_IBUF_BUFG | reg_y[135]_i_1_n_0          | rst_n_IBUF_inst/O |                7 |              8 |         1.14 |
+|  clk_IBUF_BUFG |                             | rst_n_IBUF_inst/O |               23 |             33 |         1.43 |
 |  clk_IBUF_BUFG | step_mask                   | rst_n_IBUF_inst/O |               29 |             34 |         1.17 |
-|  clk_IBUF_BUFG | reg_w                       | rst_n_IBUF_inst/O |              121 |            186 |         1.54 |
+|  clk_IBUF_BUFG | reg_w                       | rst_n_IBUF_inst/O |              120 |            186 |         1.55 |
 +----------------+-----------------------------+-------------------+------------------+----------------+--------------+
 
 

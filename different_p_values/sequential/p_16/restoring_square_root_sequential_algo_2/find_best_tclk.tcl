@@ -40,6 +40,19 @@ proc run_grid_sweep { clk_port cand_list grid_jobs tag } {
     set grid_csets [list]
     array unset run_tclk_map
 
+    foreach r [get_runs -quiet "synth_${tag}_* impl_${tag}_*"] {
+        catch {reset_run $r}
+        catch {delete_run $r}
+    }
+    foreach c [get_filesets -quiet "constrs_${tag}_*"] {
+        catch {
+            set xdc_file "[pwd]/${c}.xdc"
+            file delete -force $xdc_file
+            delete_fileset $c
+        }
+    }
+    catch { file delete -force {*}[glob -nocomplain constrs_${tag}_*.xdc] }
+
     foreach cand $cand_list {
         incr run_idx
         set cset_name "constrs_${tag}_${run_idx}"
@@ -110,6 +123,19 @@ proc find_best_tclk { {clk_port "clk"} {initial_tclk 23.603} {target_min_wns 0.0
     }
     puts "\n--- Starting Slack-Directed Full Implementation Search ---"
     puts [format "Initial Tclk: %.3f ns | Target WNS: (%.3f ns to %.3f ns) | Max Iterations: %d\n" $initial_tclk $target_min_wns $target_max_wns $max_iters]
+
+    foreach r [get_runs -quiet {synth_g* impl_g* synth_b* impl_b*}] {
+        catch {reset_run $r}
+        catch {delete_run $r}
+    }
+    foreach c [get_filesets -quiet {constrs_g* constrs_b*}] {
+        catch {
+            set xdc_file "[pwd]/${c}.xdc"
+            file delete -force $xdc_file
+            delete_fileset $c
+        }
+    }
+    catch { file delete -force {*}[glob -nocomplain constrs_g*.xdc constrs_b*.xdc] }
 
     set cur_tclk $initial_tclk
     set best_period $cur_tclk

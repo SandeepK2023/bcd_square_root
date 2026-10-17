@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.runs/impl_1/sq_root_r10_opt.tcl"
+  variable script "/home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_reference/restoring_square_root_reference.runs/impl_1/sq_root_r10_opt.tcl"
   variable category "vivado_impl"
 }
 
@@ -104,23 +104,23 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
-  set_param chipscope.maxJobs 5
-  set_param runs.launchOptions { -jobs 22  }
+  set_param chipscope.maxJobs 7
+  set_param runs.launchOptions { -jobs 28  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xcvu9p-flga2104-3-e
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.cache/wt} [current_project]
-  set_property parent.project_path {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.xpr} [current_project]
-  set_property ip_output_repo {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.cache/ip}} [current_project]
+  set_property webtalk.parent_dir /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_reference/restoring_square_root_reference.cache/wt [current_project]
+  set_property parent.project_path /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_reference/restoring_square_root_reference.xpr [current_project]
+  set_property ip_output_repo /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_reference/restoring_square_root_reference.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.runs/synth_1/sq_root_r10_opt.dcp}}
+  add_files -quiet /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_reference/restoring_square_root_reference.runs/synth_1/sq_root_r10_opt.dcp
 OPTRACE "read constraints: implementation" START { }
-  read_xdc {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/different_p_values/sequential/p_34/restoring_square_root_reference/restoring_square_root_reference.srcs/constrs_1/new/clock_constraints.xdc}}
+  read_xdc /home/ipausers/23ec01041/can_remove_2/p_34/restoring_square_root_reference/restoring_square_root_reference.srcs/constrs_1/new/clock_constraints.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

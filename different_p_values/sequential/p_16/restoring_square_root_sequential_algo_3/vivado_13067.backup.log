@@ -1,0 +1,55 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Oct 15 19:51:42 2026
+# Process ID         : 13067
+# Current directory  : /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3
+# Command line       : vivado restoring_square_root_sequential.xpr
+# Log file           : /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/vivado.log
+# Journal file       : /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/vivado.jou
+# Running On         : vlsi-srv.iitbbs.ac.in
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux 9.6 (Plow)
+# Processor Detail   : INTEL(R) XEON(R) GOLD 5520+
+# CPU Frequency      : 2200.000 MHz
+# CPU Physical cores : 56
+# CPU Logical cores  : 112
+# Host memory        : 403875 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 408170 MB
+# Available Virtual  : 402601 MB
+#-----------------------------------------------------------
+start_gui
+open_project restoring_square_root_sequential.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.gen/sources_1'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:08 . Memory (MB): peak = 8320.855 ; gain = 466.961 ; free physical = 374743 ; free virtual = 382162
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Attempt to kill process failed
+
+launch_runs impl_1 -jobs 56
+[Thu Oct 15 19:53:05 2026] Launched synth_1...
+Run output will be captured here: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/synth_1/runme.log
+[Thu Oct 15 19:53:05 2026] Launched impl_1...
+Run output will be captured here: /home/23EC01043/can_remove/p_16/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 9416.691 ; gain = 0.000 ; free physical = 360934 ; free virtual = 370033
+INFO: [Netlist 29-17] Analyzing 202 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Common 17-344] 'open_run' was cancelled
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Oct 15 20:10:55 2026...
