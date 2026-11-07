@@ -4,53 +4,56 @@ Starting 7-Stage Pipelined Radix-10 Restoring Square Root TB
 ------------------------------------------------------------------
 =======================================================
 Input Radicand v = 0.6741753
-Calculated Root  = 0.8199999  (Expected: 0.8210817)
-Final Remainder  = 0.546399999 (Expected: 0.014192511)
+Calculated Root  = 0.8210756  (Expected: 0.8210817)
+Final Remainder  = 0.15912464 (Expected: 0.14192511)
 >>> TEST FAILED! <<<
-  Root Mismatch: Expected 0.8210817, Got 0.8199999
-  Remainder Mismatch: Expected 0.014192511, Got 0.546399999
+  Root Mismatch: Expected 0.8210817, Got 0.8210756
+  Remainder Mismatch: Expected 0.14192511, Got 0.15912464
 =======================================================
 
 =======================================================
 Input Radicand v = 0.2548917
-Calculated Root  = 0.5048680  (Expected: 0.5048680)
-Final Remainder  = 0.000257600 (Expected: 0.000257600)
->>> TEST PASSED <<<
+Calculated Root  = 0.5048679  (Expected: 0.5048680)
+Final Remainder  = 0.10554959 (Expected: 0.00257600)
+>>> TEST FAILED! <<<
+  Root Mismatch: Expected 0.5048680, Got 0.5048679
+  Remainder Mismatch: Expected 0.00257600, Got 0.10554959
 =======================================================
 
 =======================================================
 Input Radicand v = 0.8194326
 Calculated Root  = 0.9052251  (Expected: 0.9052251)
-Final Remainder  = 0.011832999 (Expected: 0.011832999)
->>> TEST PASSED <<<
+Final Remainder  = 0.11832f99 (Expected: 0.11832999)
+>>> TEST FAILED! <<<
+  Remainder Mismatch: Expected 0.11832999, Got 0.11832f99
 =======================================================
 
 =======================================================
 Input Radicand v = 0.1444982
-Calculated Root  = 0.3801292  (Expected: 0.3801291)
-Final Remainder  = 0.001130736 (Expected: 0.006733319)
+Calculated Root  = 0.3809999  (Expected: 0.3801291)
+Final Remainder  = 0.21619999 (Expected: 0.06733319)
 >>> TEST FAILED! <<<
-  Root Mismatch: Expected 0.3801291, Got 0.3801292
-  Remainder Mismatch: Expected 0.006733319, Got 0.001130736
+  Root Mismatch: Expected 0.3801291, Got 0.3809999
+  Remainder Mismatch: Expected 0.06733319, Got 0.21619999
 =======================================================
 
 =======================================================
 Input Radicand v = 0.9876543
-Calculated Root  = 0.9999999  (Expected: 0.9938079)
-Final Remainder  = 0.449999999 (Expected: 0.015789759)
+Calculated Root  = 0.9938079  (Expected: 0.9938079)
+Final Remainder  = 0.13789759 (Expected: 0.15789759)
 >>> TEST FAILED! <<<
-  Root Mismatch: Expected 0.9938079, Got 0.9999999
-  Remainder Mismatch: Expected 0.015789759, Got 0.449999999
+  Remainder Mismatch: Expected 0.15789759, Got 0.13789759
 =======================================================
 
 =======================================================
 Input Radicand v = 0.3579124
-Calculated Root  = 0.5982645  (Expected: 0.5982578)
-Final Remainder  = 0.002803975 (Expected: 0.000473916)
+Calculated Root  = 0.5985920  (Expected: 0.5982578)
+Final Remainder  = 0.01c33600 (Expected: 0.00473916)
 >>> TEST FAILED! <<<
-  Root Mismatch: Expected 0.5982578, Got 0.5982645
-  Remainder Mismatch: Expected 0.000473916, Got 0.002803975
+  Root Mismatch: Expected 0.5982578, Got 0.5985920
+  Remainder Mismatch: Expected 0.00473916, Got 0.01c33600
 =======================================================
 
 All pipelined test vectors executed.
-$finish called at time : 525762 ps : File "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_pipelined/pipelined_simulation_codes/tb_bcd_sqrt_pipe.v" Line 74
+$finish called at time : 522 ns : File "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/pipelined_simulation_codes/tb_bcd_sqrt_pipe.v" Line 74
+INFO: xsimkernel Simulation Memory Usage: 517052 KB (Peak: 573552 KB), Simulation CPU Usage: 890 ms

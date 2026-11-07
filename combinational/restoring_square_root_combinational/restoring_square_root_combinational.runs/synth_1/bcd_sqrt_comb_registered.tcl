@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.tcl"
+  variable script "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.tcl"
   variable category "vivado_synth"
 }
 
@@ -56,31 +56,30 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param chipscope.maxJobs 5
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xcvu9p-flga2104-3-e
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.cache/wt} [current_project]
-set_property parent.project_path {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.xpr} [current_project]
+set_property webtalk.parent_dir /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.cache/wt [current_project]
+set_property parent.project_path /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.xpr [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo {c:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.cache/ip} [current_project]
+set_property ip_output_repo /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_verilog -library xil_defaultlib {
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v}
-  {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v}
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v
+  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -91,12 +90,12 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc}}
-set_property used_in_implementation false [get_files {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc}}]
+read_xdc /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc
+set_property used_in_implementation false [get_files /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp}
+read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

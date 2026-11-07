@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.runs/impl_1/bcd_sqrt_comb_registered.tcl"
+  variable script "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.runs/impl_1/bcd_sqrt_comb_registered.tcl"
   variable category "vivado_impl"
 }
 
@@ -104,23 +104,23 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
-  set_param chipscope.maxJobs 5
-  set_param runs.launchOptions { -jobs 22  }
+  set_param chipscope.maxJobs 7
+  set_param runs.launchOptions { -jobs 28  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xcvu9p-flga2104-3-e
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.cache/wt} [current_project]
-  set_property parent.project_path {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.xpr} [current_project]
-  set_property ip_output_repo {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.cache/ip}} [current_project]
+  set_property webtalk.parent_dir /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.cache/wt [current_project]
+  set_property parent.project_path /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.xpr [current_project]
+  set_property ip_output_repo /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.dcp}}
+  add_files -quiet /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.dcp
 OPTRACE "read constraints: implementation" START { }
-  read_xdc {{C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc}}
+  read_xdc /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

@@ -8,9 +8,9 @@ module bcd_sub_digit (
     output wire       bout
 );
 
-    wire [4:0] bin_diff;
-    assign bin_diff = {1'b0, a} - {1'b0, b} - {4'd0, bin};
-    assign bout     = bin_diff[4];
-    assign diff     = bout ? (bin_diff[3:0] - 4'd6) : bin_diff[3:0];
+    wire [4:0] diff_bin;
+    assign diff_bin = {1'b0, a} - {1'b0, b} - {4'b0000, bin};
+    assign bout   = diff_bin[4];
+    assign diff     = bout ? (diff_bin[3:0] - 4'd6) : diff_bin[3:0];
 
 endmodule

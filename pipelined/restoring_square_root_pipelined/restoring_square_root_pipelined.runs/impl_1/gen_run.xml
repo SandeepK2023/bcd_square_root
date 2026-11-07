@@ -1,84 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1790074758">
-  <File Type="REPORTS-TCL" Name="bcd_sqrt_pipe_top_reports.tcl"/>
-  <File Type="ROUTE-PWR-SUM" Name="bcd_sqrt_pipe_top_power_summary_routed.pb"/>
-  <File Type="BITSTR-MMI" Name="bcd_sqrt_pipe_top.mmi"/>
-  <File Type="OPT-DRC" Name="bcd_sqrt_pipe_top_drc_opted.rpt"/>
-  <File Type="BG-DRC" Name="bcd_sqrt_pipe_top.drc"/>
-  <File Type="ROUTE-STATUS-PB" Name="bcd_sqrt_pipe_top_route_status.pb"/>
+<GenRun Id="impl_1" LaunchPart="xcvu9p-flga2104-3-e" LaunchTime="1794051260">
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="bcd_sqrt_pipe_top_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="bcd_sqrt_pipe_top_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
   <File Type="BG-BGN" Name="bcd_sqrt_pipe_top.bgn"/>
-  <File Type="PLACE-UTIL" Name="bcd_sqrt_pipe_top_utilization_placed.rpt"/>
-  <File Type="PLACE-UTIL-PB" Name="bcd_sqrt_pipe_top_utilization_placed.pb"/>
-  <File Type="PLACE-IO" Name="bcd_sqrt_pipe_top_io_placed.rpt"/>
-  <File Type="BG-BIN" Name="bcd_sqrt_pipe_top.bin"/>
-  <File Type="PLACE-CTRL" Name="bcd_sqrt_pipe_top_control_sets_placed.rpt"/>
-  <File Type="ROUTE-PWR-RPX" Name="bcd_sqrt_pipe_top_power_routed.rpx"/>
-  <File Type="ROUTE-DCP" Name="bcd_sqrt_pipe_top_routed.dcp"/>
-  <File Type="BITSTR-MSK" Name="bcd_sqrt_pipe_top.msk"/>
-  <File Type="BITSTR-RBT" Name="bcd_sqrt_pipe_top.rbt"/>
-  <File Type="ROUTE-TIMINGSUMMARY" Name="bcd_sqrt_pipe_top_timing_summary_routed.rpt"/>
-  <File Type="ROUTE-TIMING-RPX" Name="bcd_sqrt_pipe_top_timing_summary_routed.rpx"/>
-  <File Type="ROUTE-STATUS" Name="bcd_sqrt_pipe_top_route_status.rpt"/>
-  <File Type="PA-TCL" Name="bcd_sqrt_pipe_top.tcl"/>
-  <File Type="ROUTE-PWR" Name="bcd_sqrt_pipe_top_power_routed.rpt"/>
-  <File Type="ROUTE-DRC" Name="bcd_sqrt_pipe_top_drc_routed.rpt"/>
-  <File Type="ROUTE-DRC-RPX" Name="bcd_sqrt_pipe_top_drc_routed.rpx"/>
-  <File Type="ROUTE-DRC-PB" Name="bcd_sqrt_pipe_top_drc_routed.pb"/>
   <File Type="BITSTR-SYSDEF" Name="bcd_sqrt_pipe_top.sysdef"/>
-  <File Type="ROUTE-METHODOLOGY-DRC" Name="bcd_sqrt_pipe_top_methodology_drc_routed.rpt"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="bcd_sqrt_pipe_top_methodology_drc_routed.rpx"/>
   <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
   <File Type="BITSTR-LTX" Name="bcd_sqrt_pipe_top.ltx"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="bcd_sqrt_pipe_top_methodology_drc_routed.pb"/>
-  <File Type="ROUTE-SIMILARITY" Name="bcd_sqrt_pipe_top_incremental_reuse_routed.rpt"/>
+  <File Type="RBD_FILE" Name="bcd_sqrt_pipe_top.rbd"/>
+  <File Type="NPI_FILE" Name="bcd_sqrt_pipe_top.npi"/>
+  <File Type="RNPI_FILE" Name="bcd_sqrt_pipe_top.rnpi"/>
+  <File Type="CFI_FILE" Name="bcd_sqrt_pipe_top.cfi"/>
+  <File Type="RCFI_FILE" Name="bcd_sqrt_pipe_top.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="bcd_sqrt_pipe_top_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="bcd_sqrt_pipe_top_boot.pdi"/>
   <File Type="RDI-RDI" Name="bcd_sqrt_pipe_top.vdi"/>
-  <File Type="ROUTE-CLK" Name="bcd_sqrt_pipe_top_clock_utilization_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW" Name="bcd_sqrt_pipe_top_bus_skew_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW-RPX" Name="bcd_sqrt_pipe_top_bus_skew_routed.rpx"/>
-  <File Type="ROUTE-BUS-SKEW-PB" Name="bcd_sqrt_pipe_top_bus_skew_routed.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_postroute_physopted.rpt"/>
+  <File Type="PDI-FILE" Name="bcd_sqrt_pipe_top.pdi"/>
+  <File Type="BITSTR-MMI" Name="bcd_sqrt_pipe_top.mmi"/>
+  <File Type="BITSTR-BMM" Name="bcd_sqrt_pipe_top_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="bcd_sqrt_pipe_top.nky"/>
+  <File Type="BITSTR-RBT" Name="bcd_sqrt_pipe_top.rbt"/>
+  <File Type="BITSTR-MSK" Name="bcd_sqrt_pipe_top.msk"/>
+  <File Type="BG-BIN" Name="bcd_sqrt_pipe_top.bin"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="BG-BIT" Name="bcd_sqrt_pipe_top.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="bcd_sqrt_pipe_top_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="bcd_sqrt_pipe_top_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="bcd_sqrt_pipe_top_bus_skew_postroute_physopted.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="bcd_sqrt_pipe_top_timing_summary_postroute_physopted.rpx"/>
   <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="bcd_sqrt_pipe_top_timing_summary_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="bcd_sqrt_pipe_top_bus_skew_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="bcd_sqrt_pipe_top_bus_skew_postroute_physopted.rpx"/>
-  <File Type="BG-BIT" Name="bcd_sqrt_pipe_top.bit"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="bcd_sqrt_pipe_top_bus_skew_postroute_physopted.pb"/>
-  <File Type="BITSTR-NKY" Name="bcd_sqrt_pipe_top.nky"/>
-  <File Type="BITSTR-BMM" Name="bcd_sqrt_pipe_top_bd.bmm"/>
-  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
-  <File Type="OPT-HWDEF" Name="bcd_sqrt_pipe_top.hwdef"/>
-  <File Type="PLACE-PRE-SIMILARITY" Name="bcd_sqrt_pipe_top_incremental_reuse_pre_placed.rpt"/>
-  <File Type="ROUTE-ERROR-DCP" Name="bcd_sqrt_pipe_top_routed_error.dcp"/>
-  <File Type="ROUTE-BLACKBOX-DCP" Name="bcd_sqrt_pipe_top_routed_bb.dcp"/>
-  <File Type="ROUTE-TIMING-PB" Name="bcd_sqrt_pipe_top_timing_summary_routed.pb"/>
-  <File Type="OPT-DCP" Name="bcd_sqrt_pipe_top_opt.dcp"/>
-  <File Type="PLACE-DCP" Name="bcd_sqrt_pipe_top_placed.dcp"/>
-  <File Type="PWROPT-DCP" Name="bcd_sqrt_pipe_top_pwropt.dcp"/>
-  <File Type="POSTPLACE-PWROPT-DCP" Name="bcd_sqrt_pipe_top_postplace_pwropt.dcp"/>
-  <File Type="PHYSOPT-DCP" Name="bcd_sqrt_pipe_top_physopt.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-DCP" Name="bcd_sqrt_pipe_top_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_postroute_physopted.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="bcd_sqrt_pipe_top_postroute_physopt_bb.dcp"/>
-  <File Type="PDI-FILE" Name="bcd_sqrt_pipe_top.pdi"/>
-  <File Type="BOOT-PDI-FILE" Name="bcd_sqrt_pipe_top_boot.pdi"/>
-  <File Type="PL-PDI-FILE" Name="bcd_sqrt_pipe_top_pld.pdi"/>
-  <File Type="RCFI_FILE" Name="bcd_sqrt_pipe_top.rcfi"/>
-  <File Type="CFI_FILE" Name="bcd_sqrt_pipe_top.cfi"/>
-  <File Type="RNPI_FILE" Name="bcd_sqrt_pipe_top.rnpi"/>
-  <File Type="NPI_FILE" Name="bcd_sqrt_pipe_top.npi"/>
-  <File Type="RBD_FILE" Name="bcd_sqrt_pipe_top.rbd"/>
-  <File Type="ROUTE-RQS" Name="bcd_sqrt_pipe_top_routed.rqs"/>
-  <File Type="POSTROUTE-PHYSOPT-RQS" Name="bcd_sqrt_pipe_top_postroute_physopted.rqs"/>
-  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="bcd_sqrt_pipe_top_postroute_physopt.dcp"/>
+  <File Type="BG-DRC" Name="bcd_sqrt_pipe_top.drc"/>
+  <File Type="ROUTE-RQS-PB" Name="bcd_sqrt_pipe_top_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="bcd_sqrt_pipe_top_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="bcd_sqrt_pipe_top_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="bcd_sqrt_pipe_top_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="bcd_sqrt_pipe_top_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="bcd_sqrt_pipe_top_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="bcd_sqrt_pipe_top_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="bcd_sqrt_pipe_top_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="bcd_sqrt_pipe_top_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="bcd_sqrt_pipe_top_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="bcd_sqrt_pipe_top_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="bcd_sqrt_pipe_top_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="bcd_sqrt_pipe_top_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="bcd_sqrt_pipe_top_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="bcd_sqrt_pipe_top_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="bcd_sqrt_pipe_top_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="bcd_sqrt_pipe_top_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="bcd_sqrt_pipe_top_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="bcd_sqrt_pipe_top_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="bcd_sqrt_pipe_top_drc_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="bcd_sqrt_pipe_top_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="bcd_sqrt_pipe_top_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="bcd_sqrt_pipe_top_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="bcd_sqrt_pipe_top_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="bcd_sqrt_pipe_top_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="bcd_sqrt_pipe_top_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="bcd_sqrt_pipe_top_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="bcd_sqrt_pipe_top_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="bcd_sqrt_pipe_top_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="bcd_sqrt_pipe_top_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="bcd_sqrt_pipe_top_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="bcd_sqrt_pipe_top_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="bcd_sqrt_pipe_top_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="bcd_sqrt_pipe_top_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="bcd_sqrt_pipe_top_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="bcd_sqrt_pipe_top_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="bcd_sqrt_pipe_top_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="bcd_sqrt_pipe_top_rqa_opted.pb"/>
+  <File Type="OPT-HWDEF" Name="bcd_sqrt_pipe_top.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="bcd_sqrt_pipe_top_methodology_drc_opted.rpt"/>
+  <File Type="OPT-DRC" Name="bcd_sqrt_pipe_top_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="bcd_sqrt_pipe_top_opt.dcp"/>
+  <File Type="OPT-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_opted.rpt"/>
+  <File Type="REPORTS-TCL" Name="bcd_sqrt_pipe_top_reports.tcl"/>
+  <File Type="INIT-TIMING" Name="bcd_sqrt_pipe_top_timing_summary_init.rpt"/>
+  <File Type="PA-TCL" Name="bcd_sqrt_pipe_top.tcl"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
-    <File Path="$PPRDIR/pipelined_design_codes/bcd_adder_n.v">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
     <File Path="$PPRDIR/pipelined_design_codes/bcd_div_est.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -130,6 +137,14 @@
     </File>
     <File Path="$PPRDIR/pipelined_design_codes/bcd_sqrt_pipe_top.v">
       <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/pipelined_design_codes/bcd_adder_n.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -194,6 +209,5 @@
     <Step Id="route_design"/>
     <Step Id="post_route_phys_opt_design"/>
     <Step Id="write_bitstream"/>
-    <Step Id="write_device_image"/>
   </Strategy>
 </GenRun>

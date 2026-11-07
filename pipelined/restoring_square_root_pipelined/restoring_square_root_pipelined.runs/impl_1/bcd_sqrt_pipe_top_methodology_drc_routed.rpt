@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date         : Tue Sep 22 16:40:01 2026
-| Host         : KS running 64-bit major release  (build 9200)
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sat Nov  7 17:08:21 2026
+| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_methodology -file bcd_sqrt_pipe_top_methodology_drc_routed.rpt -pb bcd_sqrt_pipe_top_methodology_drc_routed.pb -rpx bcd_sqrt_pipe_top_methodology_drc_routed.rpx
 | Design       : bcd_sqrt_pipe_top
 | Device       : xcvu9p-flga2104-3-e
@@ -23,11 +23,11 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max checks: <unlimited>
-             Checks found: 93
+             Checks found: 89
 +-----------+----------+-------------------------------+--------+
 | Rule      | Severity | Description                   | Checks |
 +-----------+----------+-------------------------------+--------+
-| TIMING-18 | Warning  | Missing input or output delay | 93     |
+| TIMING-18 | Warning  | Missing input or output delay | 89     |
 +-----------+----------+-------------------------------+--------+
 
 2. REPORT DETAILS
@@ -304,195 +304,175 @@ Related violations: <none>
 
 TIMING-18#55 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[32] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on rem_out[3] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#56 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[33] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on rem_out[4] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#57 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[34] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on rem_out[5] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#58 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[35] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on rem_out[6] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#59 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[3] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on rem_out[7] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#60 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[4] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on rem_out[8] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#61 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[5] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on rem_out[9] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#62 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[6] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[0] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#63 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[7] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[10] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#64 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[8] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[11] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#65 Warning
 Missing input or output delay  
-An output delay is missing on rem_out[9] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[12] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#66 Warning
 Missing input or output delay  
-An output delay is missing on root_out[0] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[13] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#67 Warning
 Missing input or output delay  
-An output delay is missing on root_out[10] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[14] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#68 Warning
 Missing input or output delay  
-An output delay is missing on root_out[11] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[15] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#69 Warning
 Missing input or output delay  
-An output delay is missing on root_out[12] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[16] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#70 Warning
 Missing input or output delay  
-An output delay is missing on root_out[13] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[17] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#71 Warning
 Missing input or output delay  
-An output delay is missing on root_out[14] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[18] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#72 Warning
 Missing input or output delay  
-An output delay is missing on root_out[15] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[19] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#73 Warning
 Missing input or output delay  
-An output delay is missing on root_out[16] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[1] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#74 Warning
 Missing input or output delay  
-An output delay is missing on root_out[17] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[20] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#75 Warning
 Missing input or output delay  
-An output delay is missing on root_out[18] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[21] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#76 Warning
 Missing input or output delay  
-An output delay is missing on root_out[19] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[22] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#77 Warning
 Missing input or output delay  
-An output delay is missing on root_out[1] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[23] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#78 Warning
 Missing input or output delay  
-An output delay is missing on root_out[20] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[24] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#79 Warning
 Missing input or output delay  
-An output delay is missing on root_out[21] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[25] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#80 Warning
 Missing input or output delay  
-An output delay is missing on root_out[22] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[26] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#81 Warning
 Missing input or output delay  
-An output delay is missing on root_out[23] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[27] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#82 Warning
 Missing input or output delay  
-An output delay is missing on root_out[24] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[2] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#83 Warning
 Missing input or output delay  
-An output delay is missing on root_out[25] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[3] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#84 Warning
 Missing input or output delay  
-An output delay is missing on root_out[26] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[4] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#85 Warning
 Missing input or output delay  
-An output delay is missing on root_out[27] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[5] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#86 Warning
 Missing input or output delay  
-An output delay is missing on root_out[2] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[6] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#87 Warning
 Missing input or output delay  
-An output delay is missing on root_out[3] relative to the rising and/or falling clock edge(s) of clk.
+An output delay is missing on root_out[7] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
 TIMING-18#88 Warning
 Missing input or output delay  
-An output delay is missing on root_out[4] relative to the rising and/or falling clock edge(s) of clk.
-Related violations: <none>
-
-TIMING-18#89 Warning
-Missing input or output delay  
-An output delay is missing on root_out[5] relative to the rising and/or falling clock edge(s) of clk.
-Related violations: <none>
-
-TIMING-18#90 Warning
-Missing input or output delay  
-An output delay is missing on root_out[6] relative to the rising and/or falling clock edge(s) of clk.
-Related violations: <none>
-
-TIMING-18#91 Warning
-Missing input or output delay  
-An output delay is missing on root_out[7] relative to the rising and/or falling clock edge(s) of clk.
-Related violations: <none>
-
-TIMING-18#92 Warning
-Missing input or output delay  
 An output delay is missing on root_out[8] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>
 
-TIMING-18#93 Warning
+TIMING-18#89 Warning
 Missing input or output delay  
 An output delay is missing on root_out[9] relative to the rising and/or falling clock edge(s) of clk.
 Related violations: <none>

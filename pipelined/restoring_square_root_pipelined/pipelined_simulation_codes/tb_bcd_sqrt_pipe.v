@@ -8,7 +8,7 @@ module tb_bcd_sqrt_pipe;
     reg                 rst_n;
     reg  [4*P-1:0]      radicand_in;
     wire [4*P-1:0]      root_out;
-    wire [4*(P+2)-1:0]  rem_out;
+    wire [4*(P+1)-1:0]  rem_out;
 
     bcd_sqrt_pipe_top #(.P(P)) uut (
         .clk         (clk),
@@ -18,12 +18,12 @@ module tb_bcd_sqrt_pipe;
         .rem_out     (rem_out)
     );
 
-    always #1.999 clk = ~clk;
+    always #2.0 clk = ~clk;
 
     task test_pipe(
         input [4*P-1:0]     test_v,
         input [4*P-1:0]     expected_y,
-        input [4*(P+2)-1:0] expected_rem
+        input [4*(P+1)-1:0] expected_rem
     );
     begin
         @(negedge clk);
@@ -62,12 +62,12 @@ module tb_bcd_sqrt_pipe;
         $display("Starting 7-Stage Pipelined Radix-10 Restoring Square Root TB");
         $display("------------------------------------------------------------------");
 
-        test_pipe(28'h6741753, 28'h8210817, 36'h014192511);
-        test_pipe(28'h2548917, 28'h5048680, 36'h000257600);
-        test_pipe(28'h8194326, 28'h9052251, 36'h011832999);
-        test_pipe(28'h1444982, 28'h3801291, 36'h006733319);
-        test_pipe(28'h9876543, 28'h9938079, 36'h015789759);
-        test_pipe(28'h3579124, 28'h5982578, 36'h000473916);
+        test_pipe(28'h6741753, 28'h8210817, 32'h14192511);
+        test_pipe(28'h2548917, 28'h5048680, 32'h00257600);
+        test_pipe(28'h8194326, 28'h9052251, 32'h11832999);
+        test_pipe(28'h1444982, 28'h3801291, 32'h06733319);
+        test_pipe(28'h9876543, 28'h9938079, 32'h15789759);
+        test_pipe(28'h3579124, 28'h5982578, 32'h00473916);
 
         #50;
         $display("All pipelined test vectors executed.");

@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
-| Date             : Tue Sep 22 16:40:07 2026
-| Host             : KS running 64-bit major release  (build 9200)
+| Tool Version     : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date             : Sat Nov  7 17:08:23 2026
+| Host             : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command          : report_power -file bcd_sqrt_pipe_top_power_routed.rpt -pb bcd_sqrt_pipe_top_power_summary_routed.pb -rpx bcd_sqrt_pipe_top_power_routed.rpx
 | Design           : bcd_sqrt_pipe_top
 | Device           : xcvu9p-flga2104-3-e
@@ -30,11 +30,11 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.920        |
+| Total On-Chip Power (W)  | 2.880        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.346        |
-| Device Static (W)        | 2.574        |
+| Dynamic (W)              | 0.307        |
+| Device Static (W)        | 2.573        |
 | Effective TJA (C/W)      | 0.5          |
 | Max Ambient (C)          | 98.4         |
 | Junction Temperature (C) | 26.6         |
@@ -52,17 +52,16 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Clocks         |     0.009 |        3 |       --- |             --- |
-| CLB Logic      |     0.060 |     3763 |       --- |             --- |
-|   LUT as Logic |     0.056 |     2886 |   1182240 |            0.24 |
-|   CARRY8       |     0.003 |      182 |    147780 |            0.12 |
-|   Register     |    <0.001 |      292 |   2364480 |            0.01 |
-|   Others       |     0.000 |       84 |       --- |             --- |
-|   F7/F8 Muxes  |     0.000 |       12 |   1182240 |           <0.01 |
-| Signals        |     0.068 |     2961 |       --- |             --- |
-| I/O            |     0.209 |       94 |       832 |           11.30 |
-| Static Power   |     2.574 |          |           |                 |
-| Total          |     2.920 |          |           |                 |
+| Clocks         |     0.010 |        3 |       --- |             --- |
+| CLB Logic      |     0.049 |     2964 |       --- |             --- |
+|   LUT as Logic |     0.045 |     2199 |   1182240 |            0.19 |
+|   CARRY8       |     0.003 |      144 |    147780 |            0.10 |
+|   Register     |    <0.001 |      288 |   2364480 |            0.01 |
+|   Others       |     0.000 |       82 |       --- |             --- |
+| Signals        |     0.047 |     2236 |       --- |             --- |
+| I/O            |     0.202 |       90 |       832 |           10.82 |
+| Static Power   |     2.573 |          |           |                 |
+| Total          |     2.880 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -72,14 +71,14 @@ Table of Contents
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source     | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint     |       0.900 |     1.005 |       0.152 |      0.854 |       NA    | Unspecified | NA         |
+| Vccint     |       0.900 |     0.970 |       0.117 |      0.853 |       NA    | Unspecified | NA         |
 | Vccint_io  |       0.900 |     0.281 |       0.009 |      0.271 |       NA    | Unspecified | NA         |
 | Vccbram    |       0.900 |     0.016 |       0.000 |      0.016 |       NA    | Unspecified | NA         |
 | Vccaux     |       1.800 |     0.650 |       0.000 |      0.650 |       NA    | Unspecified | NA         |
-| Vccaux_io  |       1.800 |     0.217 |       0.032 |      0.185 |       NA    | Unspecified | NA         |
+| Vccaux_io  |       1.800 |     0.216 |       0.031 |      0.185 |       NA    | Unspecified | NA         |
 | Vcco33     |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25     |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco18     |       1.800 |     0.079 |       0.079 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18     |       1.800 |     0.077 |       0.076 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco15     |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco135    |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12     |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -131,7 +130,7 @@ Table of Contents
 +-------+--------+-----------------+
 | Clock | Domain | Constraint (ns) |
 +-------+--------+-----------------+
-| clk   | clk    |             4.0 |
+| clk   | clk    |             3.8 |
 +-------+--------+-----------------+
 
 
@@ -141,47 +140,50 @@ Table of Contents
 3.1 By Hierarchy
 ----------------
 
-+--------------------------------------------+-----------+
-| Name                                       | Power (W) |
-+--------------------------------------------+-----------+
-| bcd_sqrt_pipe_top                          |     0.346 |
-|   gen_pipe_stage[2].gen_first_pipe.u_stage |     0.009 |
-|     u_div                                  |     0.006 |
-|     u_sub_r                                |     0.002 |
-|   gen_pipe_stage[3].gen_other_pipe.u_stage |     0.011 |
-|     u_div                                  |     0.005 |
-|     u_sub_l                                |     0.002 |
-|     u_sub_r                                |     0.003 |
-|   gen_pipe_stage[4].gen_other_pipe.u_stage |     0.014 |
-|     u_div                                  |     0.008 |
-|     u_mult_r                               |     0.001 |
-|       u_sub_pp                             |     0.001 |
-|     u_sub_l                                |     0.002 |
-|     u_sub_r                                |     0.003 |
-|   gen_pipe_stage[5].gen_other_pipe.u_stage |     0.017 |
-|     u_div                                  |     0.009 |
-|     u_mult_l                               |     0.001 |
-|       u_sub_pp                             |     0.001 |
-|     u_mult_r                               |     0.002 |
-|       u_sub_pp                             |     0.001 |
-|     u_sub_l                                |     0.002 |
-|     u_sub_r                                |     0.003 |
-|   gen_pipe_stage[6].gen_other_pipe.u_stage |     0.020 |
-|     u_div                                  |     0.011 |
-|     u_mult_l                               |     0.001 |
-|       u_sub_pp                             |     0.001 |
-|     u_mult_r                               |     0.002 |
-|       u_sub_pp                             |     0.002 |
-|     u_sub_l                                |     0.002 |
-|     u_sub_r                                |     0.003 |
-|   gen_pipe_stage[7].gen_other_pipe.u_stage |     0.023 |
-|     u_div                                  |     0.013 |
-|     u_mult_l                               |     0.001 |
-|       u_sub_pp                             |     0.001 |
-|     u_mult_r                               |     0.002 |
-|       u_sub_pp                             |     0.002 |
-|     u_sub_l                                |     0.002 |
-|     u_sub_r                                |     0.005 |
-+--------------------------------------------+-----------+
++-----------------------------+-----------+
+| Name                        | Power (W) |
++-----------------------------+-----------+
+| bcd_sqrt_pipe_top           |     0.307 |
+|   gen_stages[2].u_stage     |     0.005 |
+|     gen_stagen.u_div        |     0.002 |
+|     gen_stagen.u_sub_right  |     0.001 |
+|   gen_stages[3].u_stage     |     0.009 |
+|     gen_stagen.u_div        |     0.002 |
+|     gen_stagen.u_mult_left  |     0.001 |
+|       u_addsub_pp           |     0.001 |
+|     gen_stagen.u_mult_right |     0.003 |
+|       u_addsub_pp           |     0.003 |
+|     gen_stagen.u_sub_left   |     0.001 |
+|   gen_stages[4].u_stage     |     0.011 |
+|     gen_stagen.u_div        |     0.004 |
+|     gen_stagen.u_mult_left  |     0.001 |
+|       u_addsub_pp           |     0.001 |
+|     gen_stagen.u_mult_right |     0.004 |
+|       u_addsub_pp           |     0.004 |
+|     gen_stagen.u_sub_left   |     0.002 |
+|   gen_stages[5].u_stage     |     0.014 |
+|     gen_stagen.u_div        |     0.004 |
+|     gen_stagen.u_mult_left  |     0.003 |
+|       u_addsub_pp           |     0.003 |
+|     gen_stagen.u_mult_right |     0.005 |
+|       u_addsub_pp           |     0.005 |
+|     gen_stagen.u_sub_left   |     0.002 |
+|   gen_stages[6].u_stage     |     0.015 |
+|     gen_stagen.u_div        |     0.005 |
+|     gen_stagen.u_mult_left  |     0.003 |
+|       u_addsub_pp           |     0.003 |
+|     gen_stagen.u_mult_right |     0.004 |
+|       u_addsub_pp           |     0.004 |
+|     gen_stagen.u_sub_left   |     0.002 |
+|     gen_stagen.u_sub_right  |     0.001 |
+|   gen_stages[7].u_stage     |     0.018 |
+|     gen_stagen.u_div        |     0.005 |
+|     gen_stagen.u_mult_left  |     0.004 |
+|       u_addsub_pp           |     0.004 |
+|     gen_stagen.u_mult_right |     0.005 |
+|       u_addsub_pp           |     0.005 |
+|     gen_stagen.u_sub_left   |     0.002 |
+|     gen_stagen.u_sub_right  |     0.001 |
++-----------------------------+-----------+
 
 

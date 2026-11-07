@@ -20,38 +20,44 @@ module bcd_sqrt_comb_stage #(
                 .root_digit (lut_root_digit)
             );
 
-            wire [4*(P+1)-1:0] add_left;
-            if (P > 1) begin : gen_s1_add
-                assign add_left = {4'd0, lut_root_digit, {(4*(P-1)){1'b0}}};
-                assign y_out    = {lut_root_digit, {(4*(P-1)){1'b0}}};
-            end else begin : gen_s1_add
-                assign add_left = {4'd0, lut_root_digit};
-                assign y_out    = lut_root_digit;
-            end
+            wire [7:0] y1_sqr = (lut_root_digit == 4'd9) ? 8'h81 :
+                                (lut_root_digit == 4'd8) ? 8'h64 :
+                                (lut_root_digit == 4'd7) ? 8'h49 :
+                                (lut_root_digit == 4'd6) ? 8'h36 :
+                                (lut_root_digit == 4'd5) ? 8'h25 :
+                                (lut_root_digit == 4'd4) ? 8'h16 :
+                                (lut_root_digit == 4'd3) ? 8'h09 :
+                                (lut_root_digit == 4'd2) ? 8'h04 :
+                                (lut_root_digit == 4'd1) ? 8'h01 : 8'h00;
 
-            wire [4*(P+2)-1:0] mult_left;
-            bcd_mult_nx1 #(.P(P), .DIGITS(P+1)) u_mult_left (
-                .a    (add_left),
-                .d    (lut_root_digit),
-                .prod (mult_left)
-            );
+            wire [4*3-1:0] mult_left_act = {4'd0, y1_sqr};
 
-            wire [4*(P+2)-1:0] sub_diff_left;
-            wire               sub_borrow_left;
-            bcd_sub_n #(.P(P), .DIGITS(P+2)) u_sub_left (
-                .a    (w_x10),
-                .b    (mult_left),
+            wire [4*3-1:0] sub_diff_left_act;
+            wire           sub_borrow_left;
+            bcd_sub_n #(.P(P), .DIGITS(3)) u_sub_left (
+                .a    (w_x10[4*(P+2)-1 : 4*(P-1)]),
+                .b    (mult_left_act),
                 .bin  (1'b0),
-                .diff (sub_diff_left),
+                .diff (sub_diff_left_act),
                 .bout (sub_borrow_left)
             );
 
-            assign w_out = sub_diff_left[4*(P+1)-1:0];
+            if (P > 1) begin : gen_s1_w
+                assign w_out = {sub_diff_left_act[4*2-1:0], w_x10[4*(P-1)-1 : 0]};
+                assign y_out = {lut_root_digit, {(4*(P-1)){1'b0}}};
+            end else begin : gen_s1_w
+                assign w_out = sub_diff_left_act[4*2-1:0];
+                assign y_out = lut_root_digit;
+            end
 
         end else begin : gen_stagen
+            localparam K = STAGE;
+            localparam DIGITS_MULT = K + 1;
+            localparam DIGITS_SUB  = K + 2;
+
             wire [4*(P+1)-1:0] reg_y_x2;
             genvar i_2y;
-            for (i_2y = 0; i_2y < P; i_2y = i_2y + 1) begin : gen_double_digits
+            for (i_2y = P - K + 1; i_2y < P; i_2y = i_2y + 1) begin : gen_double_digits
                 wire [3:0] cur_y = y_in[4*i_2y +: 4];
                 assign reg_y_x2[4*i_2y + 0] = (i_2y == 0) ? 1'b0 : (y_in[4*(i_2y-1) +: 4] >= 4'd5);
                 assign reg_y_x2[4*i_2y + 1] = (cur_y == 4'd1 || cur_y == 4'd3 || cur_y == 4'd6 || cur_y == 4'd8);
@@ -88,70 +94,55 @@ module bcd_sqrt_comb_stage #(
 
             wire [3:0] y_cand_right = div_q - 4'd1;
 
-            reg [4*(P+1)-1:0] add_left;
-            reg [4*(P+1)-1:0] add_right;
-            integer idx;
-            always @(*) begin
-                add_left  = reg_y_x2;
-                add_right = reg_y_x2;
-                for (idx = 0; idx < P; idx = idx + 1) begin
-                    if (STAGE == (P - idx)) begin
-                        add_left[4*idx +: 4]  = y_cand_left;
-                        add_right[4*idx +: 4] = y_cand_right;
-                    end
-                end
-            end
+            wire [4*DIGITS_MULT-1:0] add_left_act  = {reg_y_x2[4*(P+1)-1 : 4*(P-K+1)], y_cand_left};
+            wire [4*DIGITS_MULT-1:0] add_right_act = {reg_y_x2[4*(P+1)-1 : 4*(P-K+1)], y_cand_right};
 
-            wire [4*(P+2)-1:0] mult_left;
-            wire [4*(P+2)-1:0] mult_right;
+            wire [4*DIGITS_SUB-1:0] mult_left_act;
+            wire [4*DIGITS_SUB-1:0] mult_right_act;
 
-            bcd_mult_nx1 #(.P(P), .DIGITS(P+1)) u_mult_left (
-                .a    (add_left),
+            bcd_mult_nx1 #(.P(P), .DIGITS(DIGITS_MULT)) u_mult_left (
+                .a    (add_left_act),
                 .d    (y_cand_left),
-                .prod (mult_left)
+                .prod (mult_left_act)
             );
 
-            bcd_mult_nx1 #(.P(P), .DIGITS(P+1)) u_mult_right (
-                .a    (add_right),
+            bcd_mult_nx1 #(.P(P), .DIGITS(DIGITS_MULT)) u_mult_right (
+                .a    (add_right_act),
                 .d    (y_cand_right),
-                .prod (mult_right)
+                .prod (mult_right_act)
             );
 
-            wire [4*(P+2)-1:0] sub_diff_left;
-            wire               sub_borrow_left;
-            wire [4*(P+2)-1:0] sub_diff_right;
-            wire               sub_borrow_right;
+            wire [4*DIGITS_SUB-1:0] sub_diff_left_act;
+            wire                    sub_borrow_left;
+            wire [4*DIGITS_SUB-1:0] sub_diff_right_act;
+            wire                    sub_borrow_right;
 
-            bcd_sub_n #(.P(P), .DIGITS(P+2)) u_sub_left (
-                .a    (w_x10),
-                .b    (mult_left),
+            bcd_sub_n #(.P(P), .DIGITS(DIGITS_SUB)) u_sub_left (
+                .a    (w_x10[4*(P+2)-1 : 4*(P-K)]),
+                .b    (mult_left_act),
                 .bin  (1'b0),
-                .diff (sub_diff_left),
+                .diff (sub_diff_left_act),
                 .bout (sub_borrow_left)
             );
 
-            bcd_sub_n #(.P(P), .DIGITS(P+2)) u_sub_right (
-                .a    (w_x10),
-                .b    (mult_right),
+            bcd_sub_n #(.P(P), .DIGITS(DIGITS_SUB)) u_sub_right (
+                .a    (w_x10[4*(P+2)-1 : 4*(P-K)]),
+                .b    (mult_right_act),
                 .bin  (1'b0),
-                .diff (sub_diff_right),
+                .diff (sub_diff_right_act),
                 .bout (sub_borrow_right)
             );
 
-            wire [3:0] selected_digit = sub_borrow_left ? y_cand_right                : y_cand_left;
-            assign w_out              = sub_borrow_left ? sub_diff_right[4*(P+1)-1:0] : sub_diff_left[4*(P+1)-1:0];
+            wire [3:0] selected_digit = sub_borrow_left ? y_cand_right : y_cand_left;
+            wire [4*DIGITS_MULT-1:0] active_diff = sub_borrow_left ? sub_diff_right_act[4*DIGITS_MULT-1:0] : sub_diff_left_act[4*DIGITS_MULT-1:0];
 
-            reg [4*P-1:0] reg_y_out;
-            integer k;
-            always @(*) begin
-                reg_y_out = y_in;
-                for (k = 0; k < P; k = k + 1) begin
-                    if (STAGE == (P - k)) begin
-                        reg_y_out[4*k +: 4] = selected_digit;
-                    end
-                end
+            if (P - K > 0) begin : gen_w_rem
+                assign w_out = {active_diff, w_x10[4*(P-K)-1 : 0]};
+                assign y_out = {y_in[4*P-1 : 4*(P-K+1)], selected_digit, {(4*(P-K)){1'b0}}};
+            end else begin : gen_w_rem
+                assign w_out = active_diff;
+                assign y_out = {y_in[4*P-1 : 4], selected_digit};
             end
-            assign y_out = reg_y_out;
 
         end
     endgenerate
