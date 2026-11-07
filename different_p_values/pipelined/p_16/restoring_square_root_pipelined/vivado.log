@@ -1,0 +1,604 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Nov  7 17:02:53 2026
+# Process ID         : 4104896
+# Current directory  : /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined
+# Command line       : vivado
+# Log file           : /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/vivado.log
+# Journal file       : /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/vivado.jou
+# Running On         : cdsl28.cdsl.iitbbs.ac.in
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 884.918 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 33104 MB
+# Swap memory        : 42949 MB
+# Total Virtual      : 76054 MB
+# Available Virtual  : 73986 MB
+#-----------------------------------------------------------
+start_gui
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+open_project /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.xpr
+INFO: [Project 1-313] Project file moved from 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/pipelined/restoring_square_root_pipelined' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp with file /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1/bcd_sqrt_pipe_top.dcp
+launch_runs impl_1 -jobs 28
+[Sat Nov  7 17:04:21 2026] Launched synth_1...
+Run output will be captured here: /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1/runme.log
+[Sat Nov  7 17:04:21 2026] Launched impl_1...
+Run output will be captured here: /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/impl_1/runme.log
+launch_simulation -mode post-implementation -type timing
+Command: launch_simulation  -mode post-implementation -type timing
+INFO: [Vivado 12-12493] Simulation top is 'tb_bcd_sqrt_pipe'
+INFO: [Vivado 12-5682] Launching post-implementation timing simulation in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/cad/xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 9185.074 ; gain = 0.000 ; free physical = 23580 ; free virtual = 65675
+INFO: [Netlist 29-17] Analyzing 174 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.05 . Memory (MB): peak = 9185.074 ; gain = 0.000 ; free physical = 23572 ; free virtual = 65668
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 9590.871 ; gain = 0.000 ; free physical = 23202 ; free virtual = 65297
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 9590.871 ; gain = 0.000 ; free physical = 23200 ; free virtual = 65296
+Read PlaceDB: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 9590.871 ; gain = 0.000 ; free physical = 23193 ; free virtual = 65288
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9590.871 ; gain = 0.000 ; free physical = 23192 ; free virtual = 65288
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 9862.082 ; gain = 271.211 ; free physical = 22765 ; free virtual = 64861
+Read Physdb Files: Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 9862.082 ; gain = 271.211 ; free physical = 22765 ; free virtual = 64861
+Restored from archive | CPU: 2.810000 secs | Memory: 259.420326 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 9862.082 ; gain = 271.211 ; free physical = 22765 ; free virtual = 64861
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9862.082 ; gain = 0.000 ; free physical = 22763 ; free virtual = 64859
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 30 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 30 instances
+
+open_run: Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 10413.488 ; gain = 2181.883 ; free physical = 21347 ; free virtual = 63474
+INFO: [SIM-utils-31] Writing simulation netlist file for design 'impl_1'...
+INFO: [SIM-utils-32] write_verilog -mode timesim -nolib -sdf_anno true -force -file "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim/tb_bcd_sqrt_pipe_time_impl.v"
+INFO: [SIM-utils-34] Writing SDF file...
+INFO: [SIM-utils-35] write_sdf -mode timesim -process_corner slow -force -file "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim/tb_bcd_sqrt_pipe_time_impl.sdf"
+INFO: [SIM-utils-36] Netlist generated:/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim/tb_bcd_sqrt_pipe_time_impl.v
+INFO: [SIM-utils-37] SDF generated:/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim/tb_bcd_sqrt_pipe_time_impl.sdf
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_bcd_sqrt_pipe' in fileset 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim'
+xvlog --incr --relax -prj tb_bcd_sqrt_pipe_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim/tb_bcd_sqrt_pipe_time_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IBUF_UNIQ_BASE_
+INFO: [VRFC 10-311] analyzing module IBUF_HD1
+INFO: [VRFC 10-311] analyzing module IBUF_HD10
+INFO: [VRFC 10-311] analyzing module IBUF_HD11
+INFO: [VRFC 10-311] analyzing module IBUF_HD12
+INFO: [VRFC 10-311] analyzing module IBUF_HD13
+INFO: [VRFC 10-311] analyzing module IBUF_HD14
+INFO: [VRFC 10-311] analyzing module IBUF_HD15
+INFO: [VRFC 10-311] analyzing module IBUF_HD16
+INFO: [VRFC 10-311] analyzing module IBUF_HD17
+INFO: [VRFC 10-311] analyzing module IBUF_HD18
+INFO: [VRFC 10-311] analyzing module IBUF_HD19
+INFO: [VRFC 10-311] analyzing module IBUF_HD2
+INFO: [VRFC 10-311] analyzing module IBUF_HD20
+INFO: [VRFC 10-311] analyzing module IBUF_HD21
+INFO: [VRFC 10-311] analyzing module IBUF_HD22
+INFO: [VRFC 10-311] analyzing module IBUF_HD23
+INFO: [VRFC 10-311] analyzing module IBUF_HD24
+INFO: [VRFC 10-311] analyzing module IBUF_HD25
+INFO: [VRFC 10-311] analyzing module IBUF_HD26
+INFO: [VRFC 10-311] analyzing module IBUF_HD27
+INFO: [VRFC 10-311] analyzing module IBUF_HD28
+INFO: [VRFC 10-311] analyzing module IBUF_HD29
+INFO: [VRFC 10-311] analyzing module IBUF_HD3
+INFO: [VRFC 10-311] analyzing module IBUF_HD4
+INFO: [VRFC 10-311] analyzing module IBUF_HD5
+INFO: [VRFC 10-311] analyzing module IBUF_HD6
+INFO: [VRFC 10-311] analyzing module IBUF_HD7
+INFO: [VRFC 10-311] analyzing module IBUF_HD8
+INFO: [VRFC 10-311] analyzing module IBUF_HD9
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n_22
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized0_18
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized1_14
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized2_10
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized3_6
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized4_2
+INFO: [VRFC 10-311] analyzing module bcd_div_est
+INFO: [VRFC 10-311] analyzing module bcd_div_est_11
+INFO: [VRFC 10-311] analyzing module bcd_div_est_15
+INFO: [VRFC 10-311] analyzing module bcd_div_est_19
+INFO: [VRFC 10-311] analyzing module bcd_div_est_3
+INFO: [VRFC 10-311] analyzing module bcd_div_est_7
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1_20
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized0_16
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized1_12
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized2_8
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized3_4
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized4_0
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized5
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_pipe_top
+INFO: [VRFC 10-311] analyzing module bcd_sub_n
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized0_21
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized1_17
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized2_13
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized3_9
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized4_5
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized5
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized5_1
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/pipelined_simulation_codes/tb_bcd_sqrt_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_bcd_sqrt_pipe
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+execute_script: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 10482.238 ; gain = 34.797 ; free physical = 20568 ; free virtual = 62719
+INFO: [USF-XSim-69] 'compile' step finished in '8' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim'
+xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_bcd_sqrt_pipe_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_bcd_sqrt_pipe xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /cad/xilinx/Vivado/2024.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_bcd_sqrt_pipe_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_bcd_sqrt_pipe xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "tb_bcd_sqrt_pipe_time_impl.sdf", for root module "tb_bcd_sqrt_pipe/uut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "tb_bcd_sqrt_pipe_time_impl.sdf", for root module "tb_bcd_sqrt_pipe/uut".
+Time Resolution for simulation is 1ps
+Compiling module simprims_ver.BUFGCE(CE_TYPE="ASYNC",SIM_DEVIC...
+Compiling module simprims_ver.IBUFCTRL_default
+Compiling module simprims_ver.INBUF_default
+Compiling module xil_defaultlib.IBUF_UNIQ_BASE_
+Compiling module simprims_ver.FDCE_default
+Compiling module simprims_ver.x_lut2_mux4
+Compiling module simprims_ver.LUT2
+Compiling module simprims_ver.LUT6
+Compiling module simprims_ver.LUT4
+Compiling module simprims_ver.LUT5
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3
+Compiling module simprims_ver.CARRY8
+Compiling module xil_defaultlib.bcd_sub_n
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage
+Compiling module xil_defaultlib.bcd_div_est_19
+Compiling module xil_defaultlib.bcd_addsub_n_22
+Compiling module xil_defaultlib.bcd_mult_nx1
+Compiling module xil_defaultlib.bcd_addsub_n
+Compiling module xil_defaultlib.bcd_mult_nx1_20
+Compiling module xil_defaultlib.bcd_sub_n__parameterized0
+Compiling module xil_defaultlib.bcd_sub_n__parameterized0_21
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_15
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized0_18
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized0
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized0
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized0_16
+Compiling module xil_defaultlib.bcd_sub_n__parameterized1
+Compiling module xil_defaultlib.bcd_sub_n__parameterized1_17
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_11
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized1_14
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized1
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized1
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized1_12
+Compiling module xil_defaultlib.bcd_sub_n__parameterized2
+Compiling module xil_defaultlib.bcd_sub_n__parameterized2_13
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_7
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized2_10
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized2
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized2
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized2_8
+Compiling module xil_defaultlib.bcd_sub_n__parameterized3
+Compiling module xil_defaultlib.bcd_sub_n__parameterized3_9
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_3
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized3_6
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized3
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized3
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized3_4
+Compiling module xil_defaultlib.bcd_sub_n__parameterized4
+Compiling module xil_defaultlib.bcd_sub_n__parameterized4_5
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized4_2
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized4
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized4
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized4_0
+Compiling module xil_defaultlib.bcd_sub_n__parameterized5
+Compiling module xil_defaultlib.bcd_sub_n__parameterized5_1
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.IBUF_HD1
+Compiling module xil_defaultlib.IBUF_HD2
+Compiling module xil_defaultlib.IBUF_HD3
+Compiling module xil_defaultlib.IBUF_HD4
+Compiling module xil_defaultlib.IBUF_HD5
+Compiling module xil_defaultlib.IBUF_HD6
+Compiling module xil_defaultlib.IBUF_HD7
+Compiling module xil_defaultlib.IBUF_HD8
+Compiling module xil_defaultlib.IBUF_HD9
+Compiling module xil_defaultlib.IBUF_HD10
+Compiling module xil_defaultlib.IBUF_HD11
+Compiling module xil_defaultlib.IBUF_HD12
+Compiling module xil_defaultlib.IBUF_HD13
+Compiling module xil_defaultlib.IBUF_HD14
+Compiling module xil_defaultlib.IBUF_HD15
+Compiling module xil_defaultlib.IBUF_HD16
+Compiling module xil_defaultlib.IBUF_HD17
+Compiling module xil_defaultlib.IBUF_HD18
+Compiling module xil_defaultlib.IBUF_HD19
+Compiling module xil_defaultlib.IBUF_HD20
+Compiling module xil_defaultlib.IBUF_HD21
+Compiling module xil_defaultlib.IBUF_HD22
+Compiling module xil_defaultlib.IBUF_HD23
+Compiling module xil_defaultlib.IBUF_HD24
+Compiling module xil_defaultlib.IBUF_HD25
+Compiling module xil_defaultlib.IBUF_HD26
+Compiling module xil_defaultlib.IBUF_HD27
+Compiling module xil_defaultlib.IBUF_HD28
+Compiling module simprims_ver.OBUF
+Compiling module xil_defaultlib.IBUF_HD29
+Compiling module xil_defaultlib.bcd_sqrt_pipe_top
+Compiling module xil_defaultlib.tb_bcd_sqrt_pipe
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_bcd_sqrt_pipe_time_impl
+execute_script: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 10482.238 ; gain = 0.000 ; free physical = 19463 ; free virtual = 61704
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/timing/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_bcd_sqrt_pipe_time_impl -key {Post-Implementation:sim_1:Timing:tb_bcd_sqrt_pipe} -tclbatch {tb_bcd_sqrt_pipe.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_bcd_sqrt_pipe.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+------------------------------------------------------------------
+Starting 7-Stage Pipelined Radix-10 Restoring Square Root TB
+------------------------------------------------------------------
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8210756  (Expected: 0.8210817)
+Final Remainder  = 0.15912464 (Expected: 0.14192511)
+>>> TEST FAILED! <<<
+  Root Mismatch: Expected 0.8210817, Got 0.8210756
+  Remainder Mismatch: Expected 0.14192511, Got 0.15912464
+=======================================================
+
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.5048679  (Expected: 0.5048680)
+Final Remainder  = 0.10554959 (Expected: 0.00257600)
+>>> TEST FAILED! <<<
+  Root Mismatch: Expected 0.5048680, Got 0.5048679
+  Remainder Mismatch: Expected 0.00257600, Got 0.10554959
+=======================================================
+
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9052251  (Expected: 0.9052251)
+Final Remainder  = 0.11832f99 (Expected: 0.11832999)
+>>> TEST FAILED! <<<
+  Remainder Mismatch: Expected 0.11832999, Got 0.11832f99
+=======================================================
+
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.3809999  (Expected: 0.3801291)
+Final Remainder  = 0.21619999 (Expected: 0.06733319)
+>>> TEST FAILED! <<<
+  Root Mismatch: Expected 0.3801291, Got 0.3809999
+  Remainder Mismatch: Expected 0.06733319, Got 0.21619999
+=======================================================
+
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9938079  (Expected: 0.9938079)
+Final Remainder  = 0.13789759 (Expected: 0.15789759)
+>>> TEST FAILED! <<<
+  Remainder Mismatch: Expected 0.15789759, Got 0.13789759
+=======================================================
+
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.5985920  (Expected: 0.5982578)
+Final Remainder  = 0.01c33600 (Expected: 0.00473916)
+>>> TEST FAILED! <<<
+  Root Mismatch: Expected 0.5982578, Got 0.5985920
+  Remainder Mismatch: Expected 0.00473916, Got 0.01c33600
+=======================================================
+
+All pipelined test vectors executed.
+$finish called at time : 522 ns : File "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/pipelined_simulation_codes/tb_bcd_sqrt_pipe.v" Line 74
+xsim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 10537.543 ; gain = 55.305 ; free physical = 19023 ; free virtual = 61278
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_bcd_sqrt_pipe_time_impl' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:40 ; elapsed = 00:00:48 . Memory (MB): peak = 10537.543 ; gain = 2305.938 ; free physical = 19023 ; free virtual = 61278
+launch_simulation -mode post-implementation -type functional
+Command: launch_simulation  -mode post-implementation -type functional
+INFO: [Vivado 12-12493] Simulation top is 'tb_bcd_sqrt_pipe'
+INFO: [Vivado 12-5682] Launching post-implementation functional simulation in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/func/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/cad/xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-31] Writing simulation netlist file for design 'impl_1'...
+INFO: [SIM-utils-32] write_verilog -mode funcsim -nolib -force -file "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/func/xsim/tb_bcd_sqrt_pipe_func_impl.v"
+INFO: [SIM-utils-36] Netlist generated:/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/func/xsim/tb_bcd_sqrt_pipe_func_impl.v
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_bcd_sqrt_pipe' in fileset 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/func/xsim'
+xvlog --incr --relax -prj tb_bcd_sqrt_pipe_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/func/xsim/tb_bcd_sqrt_pipe_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n_22
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized0_18
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized1_14
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized2_10
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized3_6
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_addsub_n__parameterized4_2
+INFO: [VRFC 10-311] analyzing module bcd_div_est
+INFO: [VRFC 10-311] analyzing module bcd_div_est_11
+INFO: [VRFC 10-311] analyzing module bcd_div_est_15
+INFO: [VRFC 10-311] analyzing module bcd_div_est_19
+INFO: [VRFC 10-311] analyzing module bcd_div_est_3
+INFO: [VRFC 10-311] analyzing module bcd_div_est_7
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1_20
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized0_16
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized1_12
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized2_8
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized3_4
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_mult_nx1__parameterized4_0
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_comb_stage__parameterized5
+INFO: [VRFC 10-311] analyzing module bcd_sqrt_pipe_top
+INFO: [VRFC 10-311] analyzing module bcd_sub_n
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized0
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized0_21
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized1
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized1_17
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized2
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized2_13
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized3
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized3_9
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized4
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized4_5
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized5
+INFO: [VRFC 10-311] analyzing module bcd_sub_n__parameterized5_1
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/pipelined_simulation_codes/tb_bcd_sqrt_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_bcd_sqrt_pipe
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+execute_script: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 11382.723 ; gain = 0.000 ; free physical = 18084 ; free virtual = 60344
+INFO: [USF-XSim-69] 'compile' step finished in '5' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/func/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L secureip --snapshot tb_bcd_sqrt_pipe_func_impl xil_defaultlib.tb_bcd_sqrt_pipe xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /cad/xilinx/Vivado/2024.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L secureip --snapshot tb_bcd_sqrt_pipe_func_impl xil_defaultlib.tb_bcd_sqrt_pipe xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module unisims_ver.BUFGCE(CE_TYPE="ASYNC",SIM_DEVIC...
+Compiling module unisims_ver.IBUF
+Compiling module unisims_ver.FDCE_default
+Compiling module unisims_ver.x_lut2_mux4
+Compiling module unisims_ver.LUT2
+Compiling module unisims_ver.LUT6
+Compiling module unisims_ver.LUT4
+Compiling module unisims_ver.LUT5
+Compiling module unisims_ver.x_lut3_mux8
+Compiling module unisims_ver.LUT3
+Compiling module unisims_ver.CARRY8
+Compiling module xil_defaultlib.bcd_sub_n
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage
+Compiling module xil_defaultlib.bcd_div_est_19
+Compiling module xil_defaultlib.bcd_addsub_n_22
+Compiling module xil_defaultlib.bcd_mult_nx1
+Compiling module xil_defaultlib.bcd_addsub_n
+Compiling module xil_defaultlib.bcd_mult_nx1_20
+Compiling module xil_defaultlib.bcd_sub_n__parameterized0
+Compiling module xil_defaultlib.bcd_sub_n__parameterized0_21
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_15
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized0_18
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized0
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized0
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized0_16
+Compiling module xil_defaultlib.bcd_sub_n__parameterized1
+Compiling module xil_defaultlib.bcd_sub_n__parameterized1_17
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_11
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized1_14
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized1
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized1
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized1_12
+Compiling module xil_defaultlib.bcd_sub_n__parameterized2
+Compiling module xil_defaultlib.bcd_sub_n__parameterized2_13
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_7
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized2_10
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized2
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized2
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized2_8
+Compiling module xil_defaultlib.bcd_sub_n__parameterized3
+Compiling module xil_defaultlib.bcd_sub_n__parameterized3_9
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est_3
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized3_6
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized3
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized3
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized3_4
+Compiling module xil_defaultlib.bcd_sub_n__parameterized4
+Compiling module xil_defaultlib.bcd_sub_n__parameterized4_5
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module xil_defaultlib.bcd_div_est
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized4_2
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized4
+Compiling module xil_defaultlib.bcd_addsub_n__parameterized4
+Compiling module xil_defaultlib.bcd_mult_nx1__parameterized4_0
+Compiling module xil_defaultlib.bcd_sub_n__parameterized5
+Compiling module xil_defaultlib.bcd_sub_n__parameterized5_1
+Compiling module xil_defaultlib.bcd_sqrt_comb_stage__parameteriz...
+Compiling module unisims_ver.OBUF
+Compiling module xil_defaultlib.bcd_sqrt_pipe_top
+Compiling module xil_defaultlib.tb_bcd_sqrt_pipe
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_bcd_sqrt_pipe_func_impl
+execute_script: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 11382.723 ; gain = 0.000 ; free physical = 18047 ; free virtual = 60315
+INFO: [USF-XSim-69] 'elaborate' step finished in '7' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.sim/sim_1/impl/func/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_bcd_sqrt_pipe_func_impl -key {Post-Implementation:sim_1:Functional:tb_bcd_sqrt_pipe} -tclbatch {tb_bcd_sqrt_pipe.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_bcd_sqrt_pipe.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+------------------------------------------------------------------
+Starting 7-Stage Pipelined Radix-10 Restoring Square Root TB
+------------------------------------------------------------------
+=======================================================
+Input Radicand v = 0.6741753
+Calculated Root  = 0.8210817  (Expected: 0.8210817)
+Final Remainder  = 0.14192511 (Expected: 0.14192511)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.2548917
+Calculated Root  = 0.5048680  (Expected: 0.5048680)
+Final Remainder  = 0.00257600 (Expected: 0.00257600)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.8194326
+Calculated Root  = 0.9052251  (Expected: 0.9052251)
+Final Remainder  = 0.11832999 (Expected: 0.11832999)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.1444982
+Calculated Root  = 0.3801291  (Expected: 0.3801291)
+Final Remainder  = 0.06733319 (Expected: 0.06733319)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.9876543
+Calculated Root  = 0.9938079  (Expected: 0.9938079)
+Final Remainder  = 0.15789759 (Expected: 0.15789759)
+>>> TEST PASSED <<<
+=======================================================
+
+=======================================================
+Input Radicand v = 0.3579124
+Calculated Root  = 0.5982578  (Expected: 0.5982578)
+Final Remainder  = 0.00473916 (Expected: 0.00473916)
+>>> TEST PASSED <<<
+=======================================================
+
+All pipelined test vectors executed.
+$finish called at time : 522 ns : File "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/pipelined_simulation_codes/tb_bcd_sqrt_pipe.v" Line 74
+xsim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:20 . Memory (MB): peak = 11434.562 ; gain = 51.840 ; free physical = 17805 ; free virtual = 60079
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_bcd_sqrt_pipe_func_impl' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:41 . Memory (MB): peak = 11434.562 ; gain = 51.840 ; free physical = 17805 ; free virtual = 60079
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 488104 KB (Peak: 544636 KB), Simulation CPU Usage: 610 ms
+INFO: [Simtcl 6-16] Simulation closed
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 517052 KB (Peak: 573552 KB), Simulation CPU Usage: 890 ms
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Nov  7 17:12:18 2026...

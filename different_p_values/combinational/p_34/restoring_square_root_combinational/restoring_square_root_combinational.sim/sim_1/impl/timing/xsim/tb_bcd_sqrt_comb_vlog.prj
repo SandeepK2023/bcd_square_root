@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"tb_bcd_sqrt_comb_time_impl.v" \
+"../../../../../combinational_design_codes/bcd_adder_n.v" \
+"../../../../../combinational_design_codes/bcd_div_est.v" \
+"../../../../../combinational_design_codes/bcd_lut_root.v" \
+"../../../../../combinational_design_codes/bcd_mult_nx1.v" \
+"../../../../../combinational_design_codes/bcd_selector.v" \
+"../../../../../combinational_design_codes/bcd_special_case_sc.v" \
+"../../../../../combinational_design_codes/bcd_sqrt_comb_stage.v" \
+"../../../../../combinational_design_codes/bcd_sqrt_comb_top.v" \
+"../../../../../combinational_design_codes/bcd_sub_n.v" \
+"../../../../../combinational_simulation_codes/tb_bcd_sqrt_comb.v" \
+
+# Do not sort compile order
+nosort

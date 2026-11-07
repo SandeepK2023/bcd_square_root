@@ -1,0 +1,40 @@
+#!/bin/sh
+
+# 
+# Vivado(TM)
+# runme.sh: a Vivado-generated Runs Script for UNIX
+# Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+# Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+# 
+
+if [ -z "$PATH" ]; then
+  PATH=/cad/xilinx/Vitis/2024.2/bin:/cad/xilinx/Vivado/2024.2/ids_lite/ISE/bin/lin64:/cad/xilinx/Vivado/2024.2/bin
+else
+  PATH=/cad/xilinx/Vitis/2024.2/bin:/cad/xilinx/Vivado/2024.2/ids_lite/ISE/bin/lin64:/cad/xilinx/Vivado/2024.2/bin:$PATH
+fi
+export PATH
+
+if [ -z "$LD_LIBRARY_PATH" ]; then
+  LD_LIBRARY_PATH=
+else
+  LD_LIBRARY_PATH=:$LD_LIBRARY_PATH
+fi
+export LD_LIBRARY_PATH
+
+HD_PWD='/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1'
+cd "$HD_PWD"
+
+HD_LOG=runme.log
+/bin/touch $HD_LOG
+
+ISEStep="./ISEWrap.sh"
+EAStep()
+{
+     $ISEStep $HD_LOG "$@" >> $HD_LOG 2>&1
+     if [ $? -ne 0 ]
+     then
+         exit
+     fi
+}
+
+EAStep vivado -log bcd_sqrt_pipe_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_pipe_top.tcl

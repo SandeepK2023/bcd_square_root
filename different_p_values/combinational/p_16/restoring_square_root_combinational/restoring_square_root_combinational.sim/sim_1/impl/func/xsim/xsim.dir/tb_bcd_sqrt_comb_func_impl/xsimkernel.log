@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_bcd_sqrt_comb_func_impl/xsimk.exe -simmode gui -wdb tb_bcd_sqrt_comb_func_impl.wdb -simrunnum 0 -socket 55480
+Design successfully loaded
+Design Loading Memory Usage: 42168 KB (Peak: 42168 KB)
+Design Loading CPU Usage: 608 ms
+Simulation completed
+Simulation Memory Usage: 43592 KB (Peak: 43592 KB)
+Simulation CPU Usage: 718 ms
