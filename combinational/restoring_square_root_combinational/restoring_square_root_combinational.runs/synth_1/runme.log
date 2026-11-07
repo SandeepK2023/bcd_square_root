@@ -1,0 +1,320 @@
+
+*** Running vivado
+    with args -log bcd_sqrt_comb_registered.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_sqrt_comb_registered.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Nov  7 11:22:58 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source bcd_sqrt_comb_registered.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top bcd_sqrt_comb_registered -part xcvu9p-flga2104-3-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcvu9p'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu9p'
+INFO: [Common 17-1540] The version limit for your license is '2025.01' and has expired for new software. A version limit expiration means that, although you may be able to continue to use the current version of tools or IP with this license, you will not be eligible for new releases.
+INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13616
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1856.605 ; gain = 366.133
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_registered' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_top' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
+	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter STAGE bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 7 - type: integer 
+	Parameter DIGITS bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter DIGITS bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized0' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter STAGE bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized0' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized1' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter STAGE bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized1' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized2' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter STAGE bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized2' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized3' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter STAGE bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized3' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized4' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter STAGE bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized4' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized5' [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 7 - type: integer 
+	Parameter STAGE bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized5' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_top' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_registered' (0#1) [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
+WARNING: [Synth 8-7129] Port y_in[27] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[26] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[25] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[24] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[23] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[22] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[21] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[20] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1974.602 ; gain = 484.129
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1974.602 ; gain = 484.129
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1974.602 ; gain = 484.129
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.053 . Memory (MB): peak = 1974.602 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
+Finished Parsing XDC File [C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2104.621 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 2104.621 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2104.621 ; gain = 614.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcvu9p-flga2104-3-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2104.621 ; gain = 614.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2104.621 ; gain = 614.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2104.621 ; gain = 614.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   37 Bit       Adders := 13    
+	   4 Input   37 Bit       Adders := 13    
+	   2 Input    4 Bit       Adders := 552   
++---XORs : 
+	   2 Input      1 Bit         XORs := 234   
+	   3 Input      1 Bit         XORs := 208   
++---Registers : 
+	               32 Bit    Registers := 1     
+	               28 Bit    Registers := 2     
++---Muxes : 
+	   3 Input   36 Bit        Muxes := 26    
+	   2 Input   36 Bit        Muxes := 13    
+	   2 Input   32 Bit        Muxes := 6     
+	   2 Input    4 Bit        Muxes := 228   
+	   2 Input    2 Bit        Muxes := 26    
+	   2 Input    1 Bit        Muxes := 143   
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 6840 (col length:120)
+BRAMs: 4320 (col length: RAMB18 360 RAMB36 180)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:46 ; elapsed = 00:00:55 . Memory (MB): peak = 2167.484 ; gain = 677.012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:03 ; elapsed = 00:01:19 . Memory (MB): peak = 2569.582 ; gain = 1079.109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:51 ; elapsed = 00:02:13 . Memory (MB): peak = 2789.309 ; gain = 1298.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:57 ; elapsed = 00:02:20 . Memory (MB): peak = 3019.707 ; gain = 1529.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:05 ; elapsed = 00:02:30 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:05 ; elapsed = 00:02:30 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:06 ; elapsed = 00:02:32 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:06 ; elapsed = 00:02:32 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:06 ; elapsed = 00:02:32 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY8 |   150|
+|3     |LUT1   |    16|
+|4     |LUT2   |   103|
+|5     |LUT3   |   189|
+|6     |LUT4   |   466|
+|7     |LUT5   |   622|
+|8     |LUT6   |   914|
+|9     |FDRE   |    88|
+|10    |IBUF   |    29|
+|11    |OBUF   |    60|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:06 ; elapsed = 00:02:32 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:58 ; elapsed = 00:02:28 . Memory (MB): peak = 3035.906 ; gain = 1415.414
+Synthesis Optimization Complete : Time (s): cpu = 00:02:07 ; elapsed = 00:02:33 . Memory (MB): peak = 3035.906 ; gain = 1545.434
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.205 . Memory (MB): peak = 3035.906 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 180 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 3035.906 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 30 instances were transformed.
+  BUFG => BUFGCE: 1 instance 
+  IBUF => IBUF (IBUFCTRL, INBUF): 29 instances
+
+Synth Design complete | Checksum: 28324db8
+INFO: [Common 17-83] Releasing license: Synthesis
+54 Infos, 29 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:19 ; elapsed = 00:02:50 . Memory (MB): peak = 3035.906 ; gain = 2619.547
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 3035.906 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/combinational/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_comb_registered_utilization_synth.rpt -pb bcd_sqrt_comb_registered_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Nov  7 11:26:01 2026...
