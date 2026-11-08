@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Sat Nov  7 18:17:29 2026
-| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
+| Date         : Sun Nov  8 17:56:30 2026
+| Host         : cdsl15.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_control_sets -verbose -file bcd_sqrt_pipe_top_control_sets_placed.rpt
 | Design       : bcd_sqrt_pipe_top
 | Device       : xcvu9p
@@ -27,7 +27,7 @@ Table of Contents
 |    Minimum number of control sets                        |     2 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |     4 |
+| Unused register locations in slices containing registers |     0 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -58,8 +58,8 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |              19 |           13 |
-| No           | No                    | Yes                    |             305 |          165 |
+| No           | No                    | No                     |             104 |           63 |
+| No           | No                    | Yes                    |            1504 |          896 |
 | No           | Yes                   | No                     |               0 |            0 |
 | Yes          | No                    | No                     |               0 |            0 |
 | Yes          | No                    | Yes                    |               0 |            0 |
@@ -73,8 +73,8 @@ Table of Contents
 +----------------+---------------+-------------------+------------------+----------------+--------------+
 |  Clock Signal  | Enable Signal |  Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
 +----------------+---------------+-------------------+------------------+----------------+--------------+
-|  clk_IBUF_BUFG |               |                   |               13 |             34 |         2.62 |
-|  clk_IBUF_BUFG |               | rst_n_IBUF_inst/O |              165 |            305 |         1.85 |
+|  clk_IBUF_BUFG |               |                   |               63 |            188 |         2.98 |
+|  clk_IBUF_BUFG |               | rst_n_IBUF_inst/O |              896 |           1504 |         1.68 |
 +----------------+---------------+-------------------+------------------+----------------+--------------+
 
 

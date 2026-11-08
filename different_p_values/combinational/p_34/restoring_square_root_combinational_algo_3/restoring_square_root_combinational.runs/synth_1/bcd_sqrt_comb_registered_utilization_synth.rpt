@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Sat Nov  7 17:08:36 2026
-| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
+| Date         : Sun Nov  8 20:06:09 2026
+| Host         : cdsl15.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_utilization -file bcd_sqrt_comb_registered_utilization_synth.rpt -pb bcd_sqrt_comb_registered_utilization_synth.pb
 | Design       : bcd_sqrt_comb_registered
 | Device       : xcvu9p-flga2104-3-e
@@ -32,20 +32,20 @@ Table of Contents
 1. CLB Logic
 ------------
 
-+-------------------------+------+-------+------------+-----------+-------+
-|        Site Type        | Used | Fixed | Prohibited | Available | Util% |
-+-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               | 3169 |     0 |          0 |   1182240 |  0.27 |
-|   LUT as Logic          | 3169 |     0 |          0 |   1182240 |  0.27 |
-|   LUT as Memory         |    0 |     0 |          0 |    591840 |  0.00 |
-| CLB Registers           |   87 |     0 |          0 |   2364480 | <0.01 |
-|   Register as Flip Flop |   87 |     0 |          0 |   2364480 | <0.01 |
-|   Register as Latch     |    0 |     0 |          0 |   2364480 |  0.00 |
-| CARRY8                  |  254 |     0 |          0 |    147780 |  0.17 |
-| F7 Muxes                |  171 |     0 |          0 |    591120 |  0.03 |
-| F8 Muxes                |    6 |     0 |          0 |    295560 | <0.01 |
-| F9 Muxes                |    0 |     0 |          0 |    147780 |  0.00 |
-+-------------------------+------+-------+------------+-----------+-------+
++-------------------------+--------+-------+------------+-----------+-------+
+|        Site Type        |  Used  | Fixed | Prohibited | Available | Util% |
++-------------------------+--------+-------+------------+-----------+-------+
+| CLB LUTs*               | 104809 |     0 |          0 |   1182240 |  8.87 |
+|   LUT as Logic          | 104809 |     0 |          0 |   1182240 |  8.87 |
+|   LUT as Memory         |      0 |     0 |          0 |    591840 |  0.00 |
+| CLB Registers           |    411 |     0 |          0 |   2364480 |  0.02 |
+|   Register as Flip Flop |    411 |     0 |          0 |   2364480 |  0.02 |
+|   Register as Latch     |      0 |     0 |          0 |   2364480 |  0.00 |
+| CARRY8                  |   8679 |     0 |          0 |    147780 |  5.87 |
+| F7 Muxes                |   1906 |     0 |          0 |    591120 |  0.32 |
+| F8 Muxes                |      0 |     0 |          0 |    295560 |  0.00 |
+| F9 Muxes                |      0 |     0 |          0 |    147780 |  0.00 |
++-------------------------+--------+-------+------------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
 Warning! LUT value is adjusted to account for LUT combining.
 Warning! For any ECO changes, please run place_design if there are unplaced instances
@@ -65,8 +65,8 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
-| 1     |          Yes |         Set |            - |
-| 86    |          Yes |       Reset |            - |
+| 0     |          Yes |         Set |            - |
+| 411   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -100,7 +100,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| Bonded IOB |   89 |     0 |          0 |       832 | 10.70 |
+| Bonded IOB |  413 |     0 |          0 |       832 | 49.64 |
 +------------+------+-------+------------+-----------+-------+
 
 
@@ -156,25 +156,23 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 8. Primitives
 -------------
 
-+----------+------+---------------------+
-| Ref Name | Used | Functional Category |
-+----------+------+---------------------+
-| LUT6     | 1262 |                 CLB |
-| LUT5     |  983 |                 CLB |
-| LUT4     |  466 |                 CLB |
-| LUT3     |  360 |                 CLB |
-| LUT2     |  295 |                 CLB |
-| CARRY8   |  254 |                 CLB |
-| MUXF7    |  171 |                 CLB |
-| FDRE     |   86 |            Register |
-| LUT1     |   70 |                 CLB |
-| OBUF     |   60 |                 I/O |
-| INBUF    |   29 |                 I/O |
-| IBUFCTRL |   29 |              Others |
-| MUXF8    |    6 |                 CLB |
-| FDSE     |    1 |            Register |
-| BUFGCE   |    1 |               Clock |
-+----------+------+---------------------+
++----------+-------+---------------------+
+| Ref Name |  Used | Functional Category |
++----------+-------+---------------------+
+| LUT6     | 33712 |                 CLB |
+| LUT5     | 27533 |                 CLB |
+| LUT4     | 17546 |                 CLB |
+| LUT2     | 14560 |                 CLB |
+| LUT3     | 10982 |                 CLB |
+| CARRY8   |  8679 |                 CLB |
+| LUT1     |  7887 |                 CLB |
+| MUXF7    |  1906 |                 CLB |
+| FDRE     |   411 |            Register |
+| OBUF     |   276 |                 I/O |
+| INBUF    |   137 |                 I/O |
+| IBUFCTRL |   137 |              Others |
+| BUFGCE   |     1 |               Clock |
++----------+-------+---------------------+
 
 
 9. Black Boxes

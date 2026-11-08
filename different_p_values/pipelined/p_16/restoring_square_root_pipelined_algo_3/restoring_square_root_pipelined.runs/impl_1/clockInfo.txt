@@ -1,7 +1,7 @@
 -------------------------------------
 | Tool Version : Vivado v.2024.2
-| Date         : Sat Nov  7 18:16:12 2026
-| Host         : cdsl28.cdsl.iitbbs.ac.in
+| Date         : Sun Nov  8 17:54:14 2026
+| Host         : cdsl15.cdsl.iitbbs.ac.in
 | Design       : design_1
 | Device       : xcvu9p-flga2104-3-E-
 -------------------------------------
@@ -27,8 +27,8 @@ Clock Net Route Info (CRP Input)
 ********************************
 Clock 1: clk_IBUF_BUFG
 	Clock source type: BUFGCE
-	Clock source region: X4Y8
-	initial rect ((4, 7), (4, 8))
+	Clock source region: X4Y7
+	initial rect ((4, 5), (5, 8))
 
 
 

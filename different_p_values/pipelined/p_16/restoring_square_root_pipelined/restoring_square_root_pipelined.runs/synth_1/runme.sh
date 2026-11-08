@@ -21,7 +21,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1'
+HD_PWD='/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined/restoring_square_root_pipelined.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

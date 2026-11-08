@@ -7,325 +7,683 @@
   **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
   **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
   **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Sat Nov  7 17:36:54 2026
+  **** Start of session at: Sun Nov  8 16:12:42 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source bcd_sqrt_comb_registered.tcl -notrace
-Command: read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from /home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp for incremental synthesis
+Command: read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+read_checkpoint: Time (s): cpu = 00:00:00.36 ; elapsed = 00:00:18 . Memory (MB): peak = 1706.848 ; gain = 4.969 ; free physical = 24527 ; free virtual = 62923
 Command: synth_design -top bcd_sqrt_comb_registered -part xcvu9p-flga2104-3-e
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xcvu9p'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu9p'
 INFO: [Common 17-1540] The version limit for your license is '2025.01' and has expired for new software. A version limit expiration means that, although you may be able to continue to use the current version of tools or IP with this license, you will not be eligible for new releases.
 INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
-INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
-INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 8851
+INFO: [Synth 8-7075] Helper process launched with PID 3111295
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3061.887 ; gain = 328.863 ; free physical = 24749 ; free virtual = 67218
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3062.184 ; gain = 328.777 ; free physical = 22927 ; free virtual = 61323
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_registered' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_top' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
-	Parameter P bound to: 7 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_registered' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_top' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
+	Parameter P bound to: 34 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter STAGE bound to: 1 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 3 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized0' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized0' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter STAGE bound to: 2 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_special_case_sc' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_special_case_sc' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_special_case_sc.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_div_est' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_selector' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_selector' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_selector.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_div_est' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_div_est.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 3 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 4 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized0' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized0' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 4 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized1' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter STAGE bound to: 3 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized0' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized0' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 4 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized0' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized0' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 5 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized1' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 5 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized2' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized2' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter STAGE bound to: 4 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized1' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 5 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized1' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 6 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized2' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized2' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 6 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized3' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized3' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter STAGE bound to: 5 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized2' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized2' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 6 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized2' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized2' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 7 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized3' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized3' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 7 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized4' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized4' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter STAGE bound to: 6 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized3' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized3' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 7 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized3' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized3' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 8 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized4' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized4' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 8 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized5' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized5' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter STAGE bound to: 7 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized4' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized4' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 8 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized4' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized4' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 9 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized5' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized5' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
 	Parameter DIGITS bound to: 9 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_top' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_top.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_registered' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_registered.v:3]
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[27] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[26] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[25] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[24] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[23] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[22] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[21] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[20] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage is either unconnected or has no load
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized6' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized5' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 9 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized5' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized6' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized6' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized6' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized7' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 9 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized6' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 10 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized6' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized6' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized6' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized7' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized7' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized7' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized8' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 10 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized7' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 11 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized7' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized7' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized7' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized8' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized8' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized8' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized9' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 11 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized8' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized8' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 13 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized8' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized8' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized9' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 13 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized9' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized9' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized10' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized9' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 13 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized9' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 14 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized9' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized9' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized10' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 14 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized10' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized10' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized11' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 13 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized10' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 14 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized10' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized10' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized10' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized11' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized11' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized11' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized12' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 14 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized11' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 15 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized11' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized11' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized11' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized12' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized12' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized12' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized13' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 15 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized12' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 16 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized12' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized12' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized12' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized13' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized13' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized13' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized14' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 16 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized13' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized13' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized13' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized13' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized14' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized14' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized14' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized15' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 17 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized14' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 18 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized14' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 19 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized14' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized14' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized15' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 19 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized15' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized15' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized16' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 18 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized15' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 19 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized15' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized15' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized15' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized16' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized16' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized16' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized17' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 19 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized16' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 20 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized16' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 21 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized16' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized16' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized17' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 21 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized17' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized17' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized18' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 20 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized17' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 21 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized17' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 22 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized17' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized17' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized18' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 22 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized18' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized18' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized19' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 21 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized18' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 22 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized18' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 23 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized18' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized18' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized19' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 23 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized19' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized19' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized20' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 22 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized19' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 23 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized19' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 24 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized19' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized19' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized20' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 24 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized20' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized20' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized21' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 23 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized20' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 24 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized20' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 25 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized20' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized20' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized21' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 25 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized21' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized21' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized22' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 24 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized21' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 25 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_addsub_n__parameterized21' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 26 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized21' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized21' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized22' [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Common 17-14] Message 'Synth 8-6157' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 26 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized22' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized22' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 25 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 26 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 27 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_addsub_n__parameterized22' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized22' (0#1) [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/combinational_design_codes/bcd_mult_nx1.v:3]
+INFO: [Common 17-14] Message 'Synth 8-6155' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 27 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 26 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 27 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 28 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 28 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 27 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 28 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 29 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 29 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 28 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 29 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 30 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 30 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 29 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 30 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 31 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 31 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 30 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 31 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 32 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 32 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 31 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 32 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 33 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 33 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 32 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 33 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 34 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 34 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 33 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 34 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 35 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 35 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter STAGE bound to: 34 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 35 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 36 - type: integer 
+	Parameter P bound to: 34 - type: integer 
+	Parameter DIGITS bound to: 36 - type: integer 
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized30 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized29 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized28 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized27 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[23] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[22] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[21] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[20] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized26 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[27] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[26] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[25] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[24] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[23] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[22] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[21] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[20] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized25 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3152.855 ; gain = 419.832 ; free physical = 24654 ; free virtual = 67124
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 3426.402 ; gain = 692.996 ; free physical = 22580 ; free virtual = 60981
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3167.699 ; gain = 434.676 ; free physical = 24642 ; free virtual = 67112
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 3435.309 ; gain = 701.902 ; free physical = 22572 ; free virtual = 60973
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3167.699 ; gain = 434.676 ; free physical = 24642 ; free virtual = 67112
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 3435.309 ; gain = 701.902 ; free physical = 22572 ; free virtual = 60973
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3167.699 ; gain = 0.000 ; free physical = 24646 ; free virtual = 67116
+Netlist sorting complete. Time (s): cpu = 00:00:00.3 ; elapsed = 00:00:00.3 . Memory (MB): peak = 3435.309 ; gain = 0.000 ; free physical = 22569 ; free virtual = 60970
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
-Finished Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
+Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
+Finished Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/restoring_square_root_combinational.srcs/constrs_1/new/clk_constraint.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3328.355 ; gain = 0.000 ; free physical = 24598 ; free virtual = 67069
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3626.402 ; gain = 0.000 ; free physical = 22496 ; free virtual = 60897
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3328.355 ; gain = 0.000 ; free physical = 24598 ; free virtual = 67068
-INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
-INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 3328.355 ; gain = 595.332 ; free physical = 24599 ; free virtual = 67069
+Finished Mimic Skeleton from Reference : Time (s): cpu = 00:00:21 ; elapsed = 00:00:28 . Memory (MB): peak = 3646.328 ; gain = 912.922 ; free physical = 18026 ; free virtual = 56506
 ---------------------------------------------------------------------------------
----------------------------------------------------------------------------------
-Start Loading Part and Timing Information
----------------------------------------------------------------------------------
-Loading part: xcvu9p-flga2104-3-e
-INFO: [Synth 8-6742] Reading net delay rules and data
----------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 3336.359 ; gain = 603.336 ; free physical = 24599 ; free virtual = 67069
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
-Start Applying 'set_property' XDC Constraints
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 3336.359 ; gain = 603.336 ; free physical = 24599 ; free virtual = 67069
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 3336.359 ; gain = 603.336 ; free physical = 24596 ; free virtual = 67067
----------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: yes
+
+   Stitch points used : changed
+
+
+2. Change Summary
+
+Report Incremental Modules: 
++-+----------------+------------+----------+----------+
+| |Changed Modules |Replication |Instances |Changed % |
++-+----------------+------------+----------+----------+
++-+----------------+------------+----------+----------+
+
+
+   Full Design Size (number of cells) : 193070
+   Resynthesis Design Size (number of cells) : 0
+   Resynth % : 0.0000,  Reuse % : 100.0000
+
+3. Reference Checkpoint Information
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| DCP Location:  | /home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/restoring_square_root_combinational.srcs/utils_1/imports/synth_1/bcd_sqrt_comb_top.dcp |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++--------------------------------+------------------------------+
+|         DCP Information        |             Value            |
++--------------------------------+------------------------------+
+| Vivado Version                 |                    v2024.2 |
+| DCP State                      |                              |
++--------------------------------+------------------------------+
+
+
+
+Report RTL Partitions: 
++------+--------------------------------------+------------+----------+
+|      |RTL Partition                         |Replication |Instances |
++------+--------------------------------------+------------+----------+
+|1     |bcd_sqrt_comb_top__GB0_#REUSE#        |           1|         0|
+|2     |bcd_sqrt_comb_top__GB1_#REUSE#        |           1|         0|
+|3     |bcd_sqrt_comb_top__GB2_#REUSE#        |           1|         0|
+|4     |bcd_sqrt_comb_top__GB3_#REUSE#        |           1|         0|
+|5     |bcd_sqrt_comb_top__GB4_#REUSE#        |           1|         0|
+|6     |bcd_sqrt_comb_top__GB5_#REUSE#        |           1|         0|
+|7     |bcd_sqrt_comb_top__GB6_#REUSE#        |           1|         0|
+|8     |bcd_sqrt_comb_top__GB7_#REUSE#        |           1|         0|
+|9     |bcd_sqrt_comb_registered__GC0_#REUSE# |           1|         0|
++------+--------------------------------------+------------+----------+
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
-+---Adders : 
-	   3 Input   37 Bit       Adders := 2     
-	   4 Input   37 Bit       Adders := 2     
-	   3 Input   33 Bit       Adders := 2     
-	   4 Input   33 Bit       Adders := 2     
-	   3 Input   29 Bit       Adders := 2     
-	   4 Input   29 Bit       Adders := 2     
-	   3 Input   25 Bit       Adders := 2     
-	   4 Input   25 Bit       Adders := 2     
-	   3 Input   21 Bit       Adders := 2     
-	   4 Input   21 Bit       Adders := 2     
-	   3 Input   17 Bit       Adders := 2     
-	   4 Input   17 Bit       Adders := 2     
-	   4 Input   13 Bit       Adders := 1     
-	   2 Input    4 Bit       Adders := 363   
-+---XORs : 
-	   3 Input      1 Bit         XORs := 134   
-	   2 Input      1 Bit         XORs := 156   
-+---Registers : 
-	               32 Bit    Registers := 1     
-	               28 Bit    Registers := 2     
-+---Muxes : 
-	   3 Input   36 Bit        Muxes := 4     
-	   2 Input   36 Bit        Muxes := 2     
-	   3 Input   32 Bit        Muxes := 4     
-	   2 Input   32 Bit        Muxes := 3     
-	   3 Input   28 Bit        Muxes := 4     
-	   2 Input   28 Bit        Muxes := 3     
-	   3 Input   24 Bit        Muxes := 4     
-	   2 Input   24 Bit        Muxes := 3     
-	   3 Input   20 Bit        Muxes := 4     
-	   2 Input   20 Bit        Muxes := 3     
-	   3 Input   16 Bit        Muxes := 4     
-	   2 Input   16 Bit        Muxes := 3     
-	   2 Input   12 Bit        Muxes := 1     
-	   5 Input    8 Bit        Muxes := 1     
-	   6 Input    6 Bit        Muxes := 1     
-	   2 Input    4 Bit        Muxes := 151   
-	   2 Input    2 Bit        Muxes := 24    
-	   2 Input    1 Bit        Muxes := 102   
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -342,39 +700,41 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-7077] IncrSyn: subsequent runs will still be incremental as the reference run was parallel and that data is reused
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 3343.461 ; gain = 610.438 ; free physical = 24553 ; free virtual = 67031
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:35 . Memory (MB): peak = 3650.414 ; gain = 917.008 ; free physical = 16550 ; free virtual = 55095
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Stitch Unchanged AreaOpt Partitions
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Stitch Unchanged AreaOpt Partitions : Time (s): cpu = 00:00:23 ; elapsed = 00:00:40 . Memory (MB): peak = 3654.332 ; gain = 920.926 ; free physical = 14355 ; free virtual = 52958
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 3712.656 ; gain = 979.633 ; free physical = 24221 ; free virtual = 66699
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 4001.320 ; gain = 1267.914 ; free physical = 13815 ; free virtual = 52477
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:32 . Memory (MB): peak = 3885.359 ; gain = 1152.336 ; free physical = 24055 ; free virtual = 66533
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:50 . Memory (MB): peak = 4001.320 ; gain = 1267.914 ; free physical = 13814 ; free virtual = 52477
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7077] IncrSyn: subsequent runs will still be incremental as the reference run was parallel and that data is reused
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:28 ; elapsed = 00:00:33 . Memory (MB): peak = 4093.375 ; gain = 1360.352 ; free physical = 23850 ; free virtual = 66328
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:00:50 . Memory (MB): peak = 4010.328 ; gain = 1276.922 ; free physical = 13810 ; free virtual = 52473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Stitch Unchanged Partitions
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Stitch Unchanged Partitions : Time (s): cpu = 00:00:27 ; elapsed = 00:00:51 . Memory (MB): peak = 4010.328 ; gain = 1276.922 ; free physical = 13800 ; free virtual = 52492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -392,37 +752,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:29 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 23852 ; free virtual = 66330
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:00:55 . Memory (MB): peak = 4098.148 ; gain = 1364.742 ; free physical = 13702 ; free virtual = 52423
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:29 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 23852 ; free virtual = 66330
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:00:55 . Memory (MB): peak = 4098.148 ; gain = 1364.742 ; free physical = 13701 ; free virtual = 52422
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 23852 ; free virtual = 66330
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:56 . Memory (MB): peak = 4122.148 ; gain = 1388.742 ; free physical = 13660 ; free virtual = 52382
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 23852 ; free virtual = 66330
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:32 ; elapsed = 00:00:58 . Memory (MB): peak = 4122.148 ; gain = 1388.742 ; free physical = 13661 ; free virtual = 52383
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 23852 ; free virtual = 66330
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:32 ; elapsed = 00:00:58 . Memory (MB): peak = 4122.148 ; gain = 1388.742 ; free physical = 13662 ; free virtual = 52384
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 23852 ; free virtual = 66330
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 4122.148 ; gain = 1388.742 ; free physical = 13662 ; free virtual = 52384
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -439,43 +799,45 @@ Report Cell Usage:
 |      |Cell   |Count |
 +------+-------+------+
 |1     |BUFG   |     1|
-|2     |CARRY8 |   144|
-|3     |LUT1   |    14|
-|4     |LUT2   |   110|
-|5     |LUT3   |   207|
-|6     |LUT4   |   370|
-|7     |LUT5   |   711|
-|8     |LUT6   |   921|
-|9     |FDRE   |    88|
-|10    |IBUF   |    29|
-|11    |OBUF   |    60|
+|2     |CARRY8 |  1690|
+|3     |LUT1   |   120|
+|4     |LUT2   |  2084|
+|5     |LUT3   |  3195|
+|6     |LUT4   |  4780|
+|7     |LUT5   |  8859|
+|8     |LUT6   | 15623|
+|9     |MUXF7  |   646|
+|10    |FDRE   |   412|
+|11    |IBUF   |   137|
+|12    |OBUF   |   276|
 +------+-------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 23852 ; free virtual = 66330
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 4122.148 ; gain = 1388.742 ; free physical = 13662 ; free virtual = 52384
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 92 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:00:31 . Memory (MB): peak = 4096.344 ; gain = 1202.664 ; free physical = 23851 ; free virtual = 66329
-Synthesis Optimization Complete : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 4096.344 ; gain = 1363.320 ; free physical = 24016 ; free virtual = 66494
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:43 ; elapsed = 00:00:54 . Memory (MB): peak = 4122.148 ; gain = 1185.727 ; free physical = 21773 ; free virtual = 60495
+Synthesis Optimization Complete : Time (s): cpu = 00:00:49 ; elapsed = 00:01:00 . Memory (MB): peak = 4122.148 ; gain = 1388.742 ; free physical = 21773 ; free virtual = 60495
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 4096.344 ; gain = 0.000 ; free physical = 24016 ; free virtual = 66494
-INFO: [Netlist 29-17] Analyzing 174 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00.28 ; elapsed = 00:00:00.28 . Memory (MB): peak = 4122.148 ; gain = 0.000 ; free physical = 21791 ; free virtual = 60512
+INFO: [Netlist 29-17] Analyzing 2474 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4112.730 ; gain = 0.000 ; free physical = 24019 ; free virtual = 66497
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4130.531 ; gain = 0.000 ; free physical = 21818 ; free virtual = 60540
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 30 instances were transformed.
+  A total of 138 instances were transformed.
   BUFG => BUFGCE: 1 instance 
-  IBUF => IBUF (IBUFCTRL, INBUF): 29 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 137 instances
 
-Synth Design complete | Checksum: 20e2da2b
+Synth Design complete | Checksum: d5d16ec0
 INFO: [Common 17-83] Releasing license: Synthesis
-87 Infos, 101 Warnings, 0 Critical Warnings and 0 Errors encountered.
+221 Infos, 104 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:36 ; elapsed = 00:00:43 . Memory (MB): peak = 4112.730 ; gain = 2406.297 ; free physical = 24019 ; free virtual = 66497
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3055.210; main = 3052.565; forked = 274.059
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5397.289; main = 4112.734; forked = 1539.941
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4136.742 ; gain = 0.000 ; free physical = 24019 ; free virtual = 66497
-INFO: [Common 17-1381] The checkpoint '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:58 ; elapsed = 00:01:12 . Memory (MB): peak = 4130.531 ; gain = 2423.684 ; free physical = 21818 ; free virtual = 60540
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 11216.114; main = 3072.662; forked = 8430.262
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 20837.574; main = 4130.535; forked = 17195.160
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.06 . Memory (MB): peak = 4154.543 ; gain = 0.000 ; free physical = 21818 ; free virtual = 60542
+INFO: [Common 17-1381] The checkpoint '/home/ipausers/23ec01041/can_remove_3/combinational/p_34/restoring_square_root_combinational/restoring_square_root_combinational.runs/synth_1/bcd_sqrt_comb_registered.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 4154.543 ; gain = 24.012 ; free physical = 21859 ; free virtual = 60620
 INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_comb_registered_utilization_synth.rpt -pb bcd_sqrt_comb_registered_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sat Nov  7 17:37:53 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Nov  8 16:14:43 2026...

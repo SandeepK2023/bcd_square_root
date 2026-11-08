@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Sat Nov  7 17:05:12 2026
-| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
+| Date         : Sun Nov  8 17:38:01 2026
+| Host         : cdsl15.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_utilization -file bcd_sqrt_pipe_top_utilization_synth.rpt -pb bcd_sqrt_pipe_top_utilization_synth.pb
 | Design       : bcd_sqrt_pipe_top
 | Device       : xcvu9p-flga2104-3-e
@@ -32,20 +32,22 @@ Table of Contents
 1. CLB Logic
 ------------
 
-+-------------------------+------+-------+------------+-----------+-------+
-|        Site Type        | Used | Fixed | Prohibited | Available | Util% |
-+-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               | 2242 |     0 |          0 |   1182240 |  0.19 |
-|   LUT as Logic          | 2242 |     0 |          0 |   1182240 |  0.19 |
-|   LUT as Memory         |    0 |     0 |          0 |    591840 |  0.00 |
-| CLB Registers           |  288 |     0 |          0 |   2364480 |  0.01 |
-|   Register as Flip Flop |  288 |     0 |          0 |   2364480 |  0.01 |
-|   Register as Latch     |    0 |     0 |          0 |   2364480 |  0.00 |
-| CARRY8                  |  144 |     0 |          0 |    147780 |  0.10 |
-| F7 Muxes                |    0 |     0 |          0 |    591120 |  0.00 |
-| F8 Muxes                |    0 |     0 |          0 |    295560 |  0.00 |
-| F9 Muxes                |    0 |     0 |          0 |    147780 |  0.00 |
-+-------------------------+------+-------+------------+-----------+-------+
++----------------------------+-------+-------+------------+-----------+-------+
+|          Site Type         |  Used | Fixed | Prohibited | Available | Util% |
++----------------------------+-------+-------+------------+-----------+-------+
+| CLB LUTs*                  | 32840 |     0 |          0 |   1182240 |  2.78 |
+|   LUT as Logic             | 32736 |     0 |          0 |   1182240 |  2.77 |
+|   LUT as Memory            |   104 |     0 |          0 |    591840 |  0.02 |
+|     LUT as Distributed RAM |     0 |     0 |            |           |       |
+|     LUT as Shift Register  |   104 |     0 |            |           |       |
+| CLB Registers              |  5167 |     0 |          0 |   2364480 |  0.22 |
+|   Register as Flip Flop    |  5167 |     0 |          0 |   2364480 |  0.22 |
+|   Register as Latch        |     0 |     0 |          0 |   2364480 |  0.00 |
+| CARRY8                     |  1690 |     0 |          0 |    147780 |  1.14 |
+| F7 Muxes                   |   574 |     0 |          0 |    591120 |  0.10 |
+| F8 Muxes                   |     0 |     0 |          0 |    295560 |  0.00 |
+| F9 Muxes                   |     0 |     0 |          0 |    147780 |  0.00 |
++----------------------------+-------+-------+------------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
 Warning! LUT value is adjusted to account for LUT combining.
 Warning! For any ECO changes, please run place_design if there are unplaced instances
@@ -64,9 +66,9 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
-| 288   |          Yes |           - |        Reset |
+| 5063  |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
-| 0     |          Yes |       Reset |            - |
+| 104   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -100,7 +102,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| Bonded IOB |   90 |     0 |          0 |       832 | 10.82 |
+| Bonded IOB |  414 |     0 |          0 |       832 | 49.76 |
 +------------+------+-------+------------+-----------+-------+
 
 
@@ -156,22 +158,25 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 8. Primitives
 -------------
 
-+----------+------+---------------------+
-| Ref Name | Used | Functional Category |
-+----------+------+---------------------+
-| LUT6     |  993 |                 CLB |
-| LUT5     |  564 |                 CLB |
-| LUT4     |  401 |                 CLB |
-| FDCE     |  288 |            Register |
-| LUT3     |  270 |                 CLB |
-| LUT2     |  208 |                 CLB |
-| CARRY8   |  144 |                 CLB |
-| OBUF     |   60 |                 I/O |
-| INBUF    |   30 |                 I/O |
-| IBUFCTRL |   30 |              Others |
-| LUT1     |   15 |                 CLB |
-| BUFGCE   |    1 |               Clock |
-+----------+------+---------------------+
++----------+-------+---------------------+
+| Ref Name |  Used | Functional Category |
++----------+-------+---------------------+
+| LUT6     | 14835 |                 CLB |
+| LUT5     |  9004 |                 CLB |
+| LUT4     |  6618 |                 CLB |
+| FDCE     |  5063 |            Register |
+| LUT2     |  2871 |                 CLB |
+| LUT3     |  2806 |                 CLB |
+| CARRY8   |  1690 |                 CLB |
+| MUXF7    |   574 |                 CLB |
+| OBUF     |   276 |                 I/O |
+| INBUF    |   138 |                 I/O |
+| IBUFCTRL |   138 |              Others |
+| LUT1     |   122 |                 CLB |
+| SRL16E   |   104 |                 CLB |
+| FDRE     |   104 |            Register |
+| BUFGCE   |     1 |               Clock |
++----------+-------+---------------------+
 
 
 9. Black Boxes

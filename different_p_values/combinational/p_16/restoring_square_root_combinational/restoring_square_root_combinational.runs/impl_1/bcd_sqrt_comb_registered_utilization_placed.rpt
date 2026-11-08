@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Sat Nov  7 17:39:53 2026
-| Host         : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
+| Date         : Sun Nov  8 15:50:29 2026
+| Host         : cdsl15.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command      : report_utilization -file bcd_sqrt_comb_registered_utilization_placed.rpt -pb bcd_sqrt_comb_registered_utilization_placed.pb
 | Design       : bcd_sqrt_comb_registered
 | Device       : xcvu9p-flga2104-3-e
@@ -37,13 +37,13 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs                | 2096 |     0 |          0 |   1182240 |  0.18 |
-|   LUT as Logic          | 2096 |     0 |          0 |   1182240 |  0.18 |
+| CLB LUTs                | 8316 |     0 |          0 |   1182240 |  0.70 |
+|   LUT as Logic          | 8316 |     0 |          0 |   1182240 |  0.70 |
 |   LUT as Memory         |    0 |     0 |          0 |    591840 |  0.00 |
-| CLB Registers           |   88 |     0 |          0 |   2364480 | <0.01 |
-|   Register as Flip Flop |   88 |     0 |          0 |   2364480 | <0.01 |
+| CLB Registers           |  196 |     0 |          0 |   2364480 | <0.01 |
+|   Register as Flip Flop |  196 |     0 |          0 |   2364480 | <0.01 |
 |   Register as Latch     |    0 |     0 |          0 |   2364480 |  0.00 |
-| CARRY8                  |  144 |     0 |          0 |    147780 |  0.10 |
+| CARRY8                  |  492 |     0 |          0 |    147780 |  0.33 |
 | F7 Muxes                |    0 |     0 |          0 |    591120 |  0.00 |
 | F8 Muxes                |    0 |     0 |          0 |    295560 |  0.00 |
 | F9 Muxes                |    0 |     0 |          0 |    147780 |  0.00 |
@@ -66,7 +66,7 @@ Table of Contents
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
-| 88    |          Yes |       Reset |            - |
+| 196   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -76,13 +76,13 @@ Table of Contents
 +--------------------------------------------+------+-------+------------+-----------+-------+
 |                  Site Type                 | Used | Fixed | Prohibited | Available | Util% |
 +--------------------------------------------+------+-------+------------+-----------+-------+
-| CLB                                        |  319 |     0 |          0 |    147780 |  0.22 |
-|   CLBL                                     |  164 |     0 |            |           |       |
-|   CLBM                                     |  155 |     0 |            |           |       |
-| LUT as Logic                               | 2096 |     0 |          0 |   1182240 |  0.18 |
-|   using O5 output only                     |    9 |       |            |           |       |
-|   using O6 output only                     | 1850 |       |            |           |       |
-|   using O5 and O6                          |  237 |       |            |           |       |
+| CLB                                        | 1242 |     0 |          0 |    147780 |  0.84 |
+|   CLBL                                     |  581 |     0 |            |           |       |
+|   CLBM                                     |  661 |     0 |            |           |       |
+| LUT as Logic                               | 8316 |     0 |          0 |   1182240 |  0.70 |
+|   using O5 output only                     |   19 |       |            |           |       |
+|   using O6 output only                     | 7472 |       |            |           |       |
+|   using O5 and O6                          |  825 |       |            |           |       |
 | LUT as Memory                              |    0 |     0 |          0 |    591840 |  0.00 |
 |   LUT as Distributed RAM                   |    0 |     0 |            |           |       |
 |     using O5 output only                   |    0 |       |            |           |       |
@@ -92,11 +92,11 @@ Table of Contents
 |     using O5 output only                   |    0 |       |            |           |       |
 |     using O6 output only                   |    0 |       |            |           |       |
 |     using O5 and O6                        |    0 |       |            |           |       |
-| CLB Registers                              |   88 |     0 |          0 |   2364480 | <0.01 |
-|   Register driven from within the CLB      |   52 |       |            |           |       |
-|   Register driven from outside the CLB     |   36 |       |            |           |       |
-|     LUT in front of the register is unused |   18 |       |            |           |       |
-|     LUT in front of the register is used   |   18 |       |            |           |       |
+| CLB Registers                              |  196 |     0 |          0 |   2364480 | <0.01 |
+|   Register driven from within the CLB      |   78 |       |            |           |       |
+|   Register driven from outside the CLB     |  118 |       |            |           |       |
+|     LUT in front of the register is unused |   69 |       |            |           |       |
+|     LUT in front of the register is used   |   49 |       |            |           |       |
 | Unique Control Sets                        |    1 |       |          0 |    295560 | <0.01 |
 +--------------------------------------------+------+-------+------------+-----------+-------+
 * * Note: Available Control Sets calculated as Slices * 2, Review the Control Sets Report for more information regarding control sets.
@@ -132,16 +132,19 @@ Table of Contents
 +------------------+------+-------+------------+-----------+-------+
 |     Site Type    | Used | Fixed | Prohibited | Available | Util% |
 +------------------+------+-------+------------+-----------+-------+
-| Bonded IOB       |   89 |     0 |          0 |       832 | 10.70 |
-| HPIOB_M          |   45 |     0 |          0 |       384 | 11.72 |
-|   INPUT          |   15 |       |            |           |       |
-|   OUTPUT         |   30 |       |            |           |       |
+| Bonded IOB       |  197 |     0 |          0 |       832 | 23.68 |
+| HPIOB_M          |   93 |     0 |          0 |       384 | 24.22 |
+|   INPUT          |   31 |       |            |           |       |
+|   OUTPUT         |   62 |       |            |           |       |
 |   BIDIR          |    0 |       |            |           |       |
-| HPIOB_S          |   44 |     0 |          0 |       384 | 11.46 |
-|   INPUT          |   14 |       |            |           |       |
-|   OUTPUT         |   30 |       |            |           |       |
+| HPIOB_S          |   92 |     0 |          0 |       384 | 23.96 |
+|   INPUT          |   30 |       |            |           |       |
+|   OUTPUT         |   62 |       |            |           |       |
 |   BIDIR          |    0 |       |            |           |       |
-| HPIOB_SNGL       |    0 |     0 |          0 |        64 |  0.00 |
+| HPIOB_SNGL       |   12 |     0 |          0 |        64 | 18.75 |
+|   INPUT          |    4 |       |            |           |       |
+|   OUTPUT         |    8 |       |            |           |       |
+|   BIDIR          |    0 |       |            |           |       |
 | HPIOBDIFFINBUF   |    0 |     0 |          0 |       720 |  0.00 |
 | HPIOBDIFFOUTBUF  |    0 |     0 |          0 |       720 |  0.00 |
 | BITSLICE_CONTROL |    0 |     0 |          0 |       240 |  0.00 |
@@ -206,17 +209,17 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT6     |  921 |                 CLB |
-| LUT5     |  711 |                 CLB |
-| LUT4     |  370 |                 CLB |
-| LUT3     |  207 |                 CLB |
-| CARRY8   |  144 |                 CLB |
-| LUT2     |  110 |                 CLB |
-| FDRE     |   88 |            Register |
-| OBUF     |   60 |                 I/O |
-| INBUF    |   29 |                 I/O |
-| IBUFCTRL |   29 |              Others |
-| LUT1     |   14 |                 CLB |
+| LUT6     | 3775 |                 CLB |
+| LUT5     | 2683 |                 CLB |
+| LUT4     | 1530 |                 CLB |
+| LUT3     |  806 |                 CLB |
+| CARRY8   |  492 |                 CLB |
+| LUT2     |  299 |                 CLB |
+| FDRE     |  196 |            Register |
+| OBUF     |  132 |                 I/O |
+| INBUF    |   65 |                 I/O |
+| IBUFCTRL |   65 |              Others |
+| LUT1     |   48 |                 CLB |
 | BUFGCE   |    1 |               Clock |
 +----------+------+---------------------+
 
@@ -284,19 +287,19 @@ Table of Contents
 +----------------------------+------+------+------+--------+--------+--------+
 |          Site Type         | SLR0 | SLR1 | SLR2 | SLR0 % | SLR1 % | SLR2 % |
 +----------------------------+------+------+------+--------+--------+--------+
-| CLB                        |    0 |  319 |    0 |   0.00 |   0.65 |   0.00 |
-|   CLBL                     |    0 |  164 |    0 |   0.00 |   0.67 |   0.00 |
-|   CLBM                     |    0 |  155 |    0 |   0.00 |   0.63 |   0.00 |
-| CLB LUTs                   |    0 | 2096 |    0 |   0.00 |   0.53 |   0.00 |
-|   LUT as Logic             |    0 | 2096 |    0 |   0.00 |   0.53 |   0.00 |
-|     using O5 output only   |    0 |    9 |    0 |   0.00 |  <0.01 |   0.00 |
-|     using O6 output only   |    0 | 1850 |    0 |   0.00 |   0.47 |   0.00 |
-|     using O5 and O6        |    0 |  237 |    0 |   0.00 |   0.06 |   0.00 |
+| CLB                        |    0 | 1242 |    0 |   0.00 |   2.52 |   0.00 |
+|   CLBL                     |    0 |  581 |    0 |   0.00 |   2.36 |   0.00 |
+|   CLBM                     |    0 |  661 |    0 |   0.00 |   2.68 |   0.00 |
+| CLB LUTs                   |    0 | 8316 |    0 |   0.00 |   2.11 |   0.00 |
+|   LUT as Logic             |    0 | 8316 |    0 |   0.00 |   2.11 |   0.00 |
+|     using O5 output only   |    0 |   19 |    0 |   0.00 |  <0.01 |   0.00 |
+|     using O6 output only   |    0 | 7472 |    0 |   0.00 |   1.90 |   0.00 |
+|     using O5 and O6        |    0 |  825 |    0 |   0.00 |   0.21 |   0.00 |
 |   LUT as Memory            |    0 |    0 |    0 |   0.00 |   0.00 |   0.00 |
 |     LUT as Distributed RAM |    0 |    0 |    0 |   0.00 |   0.00 |   0.00 |
 |     LUT as Shift Register  |    0 |    0 |    0 |   0.00 |   0.00 |   0.00 |
-| CLB Registers              |    0 |   88 |    0 |   0.00 |   0.01 |   0.00 |
-| CARRY8                     |    0 |  144 |    0 |   0.00 |   0.29 |   0.00 |
+| CLB Registers              |    0 |  196 |    0 |   0.00 |   0.02 |   0.00 |
+| CARRY8                     |    0 |  492 |    0 |   0.00 |   1.00 |   0.00 |
 | F7 Muxes                   |    0 |    0 |    0 |   0.00 |   0.00 |   0.00 |
 | F8 Muxes                   |    0 |    0 |    0 |   0.00 |   0.00 |   0.00 |
 | F9 Muxes                   |    0 |    0 |    0 |   0.00 |   0.00 |   0.00 |
@@ -317,10 +320,10 @@ Table of Contents
 | SLR Index | Used IOBs | (%)IOBs | Used IPADs | (%)IPADs | Used OPADs | (%)OPADs | GTs |
 +-----------+-----------+---------+------------+----------+------------+----------+-----+
 | SLR2      |         0 |    0.00 |          0 |     0.00 |          0 |     0.00 |   0 |
-| SLR1      |        89 |   21.39 |          0 |     0.00 |          0 |     0.00 |   0 |
+| SLR1      |       197 |   47.36 |          0 |     0.00 |          0 |     0.00 |   0 |
 | SLR0      |         0 |    0.00 |          0 |     0.00 |          0 |     0.00 |   0 |
 +-----------+-----------+---------+------------+----------+------------+----------+-----+
-| Total     |        89 |         |          0 |          |          0 |          |   0 |
+| Total     |       197 |         |          0 |          |          0 |          |   0 |
 +-----------+-----------+---------+------------+----------+------------+----------+-----+
 
 

@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.runs/synth_1/bcd_sqrt_pipe_top.tcl"
+  variable script "/home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.runs/synth_1/bcd_sqrt_pipe_top.tcl"
   variable category "vivado_synth"
 }
 
@@ -56,27 +56,28 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param chipscope.maxJobs 7
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xcvu9p-flga2104-3-e
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.cache/wt [current_project]
-set_property parent.project_path /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.xpr [current_project]
+set_property webtalk.parent_dir /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.cache/wt [current_project]
+set_property parent.project_path /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.xpr [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.cache/ip [current_project]
+set_property ip_output_repo /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_verilog -library xil_defaultlib {
-  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_adder_n.v
-  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_lut_root.v
-  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v
-  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v
-  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v
-  /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v
+  /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_adder_n.v
+  /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_lut_root.v
+  /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v
+  /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v
+  /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v
+  /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -87,12 +88,12 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc
-set_property used_in_implementation false [get_files /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc]
+read_xdc /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc
+set_property used_in_implementation false [get_files /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp
+read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_3/pipelined/p_34/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date             : Sat Nov  7 18:17:57 2026
-| Host             : cdsl28.cdsl.iitbbs.ac.in running 64-bit unknown
+| Date             : Sun Nov  8 18:14:30 2026
+| Host             : cdsl15.cdsl.iitbbs.ac.in running 64-bit unknown
 | Command          : report_power -file bcd_sqrt_pipe_top_power_routed.rpt -pb bcd_sqrt_pipe_top_power_summary_routed.pb -rpx bcd_sqrt_pipe_top_power_routed.rpx
 | Design           : bcd_sqrt_pipe_top
 | Device           : xcvu9p-flga2104-3-e
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 3.251        |
+| Total On-Chip Power (W)  | 10.305       |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.672        |
-| Device Static (W)        | 2.579        |
+| Dynamic (W)              | 7.605        |
+| Device Static (W)        | 2.700        |
 | Effective TJA (C/W)      | 0.5          |
-| Max Ambient (C)          | 98.2         |
-| Junction Temperature (C) | 26.8         |
+| Max Ambient (C)          | 94.4         |
+| Junction Temperature (C) | 30.6         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,18 +52,18 @@ Table of Contents
 +-------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                 | Power (W) | Used     | Available | Utilization (%) |
 +-------------------------+-----------+----------+-----------+-----------------+
-| Clocks                  |     0.018 |        3 |       --- |             --- |
-| CLB Logic               |     0.145 |     4259 |       --- |             --- |
-|   LUT as Logic          |     0.133 |     2946 |   1182240 |            0.25 |
-|   CARRY8                |     0.009 |      254 |    147780 |            0.17 |
-|   Register              |     0.001 |      324 |   2364480 |            0.01 |
-|   LUT as Shift Register |     0.001 |       15 |    591840 |           <0.01 |
-|   Others                |     0.000 |      175 |       --- |             --- |
-|   F7/F8 Muxes           |     0.000 |      147 |   1182240 |            0.01 |
-| Signals                 |     0.151 |     3334 |       --- |             --- |
-| I/O                     |     0.358 |       90 |       832 |           10.82 |
-| Static Power            |     2.579 |          |           |                 |
-| Total                   |     3.251 |          |           |                 |
+| Clocks                  |     0.206 |        3 |       --- |             --- |
+| CLB Logic               |     2.829 |   128141 |       --- |             --- |
+|   LUT as Logic          |     2.631 |    98068 |   1182240 |            8.30 |
+|   CARRY8                |     0.171 |     7204 |    147780 |            4.87 |
+|   Register              |     0.019 |     7276 |   2364480 |            0.31 |
+|   LUT as Shift Register |     0.008 |      124 |    591840 |            0.02 |
+|   Others                |     0.000 |      603 |       --- |             --- |
+|   F7/F8 Muxes           |     0.000 |     1907 |   1182240 |            0.16 |
+| Signals                 |     3.452 |   116005 |       --- |             --- |
+| I/O                     |     1.118 |      414 |       832 |           49.76 |
+| Static Power            |     2.700 |          |           |                 |
+| Total                   |    10.305 |          |           |                 |
 +-------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -73,14 +73,14 @@ Table of Contents
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source     | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint     |       0.900 |     1.209 |       0.349 |      0.860 |       NA    | Unspecified | NA         |
-| Vccint_io  |       0.900 |     0.288 |       0.017 |      0.272 |       NA    | Unspecified | NA         |
-| Vccbram    |       0.900 |     0.016 |       0.000 |      0.016 |       NA    | Unspecified | NA         |
-| Vccaux     |       1.800 |     0.650 |       0.000 |      0.650 |       NA    | Unspecified | NA         |
-| Vccaux_io  |       1.800 |     0.234 |       0.049 |      0.185 |       NA    | Unspecified | NA         |
+| Vccint     |       0.900 |     8.214 |       7.208 |      1.006 |       NA    | Unspecified | NA         |
+| Vccint_io  |       0.900 |     0.327 |       0.051 |      0.276 |       NA    | Unspecified | NA         |
+| Vccbram    |       0.900 |     0.019 |       0.000 |      0.019 |       NA    | Unspecified | NA         |
+| Vccaux     |       1.800 |     0.640 |       0.000 |      0.640 |       NA    | Unspecified | NA         |
+| Vccaux_io  |       1.800 |     0.350 |       0.165 |      0.185 |       NA    | Unspecified | NA         |
 | Vcco33     |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25     |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco18     |       1.800 |     0.142 |       0.142 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18     |       1.800 |     0.431 |       0.431 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco15     |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco135    |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12     |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -132,7 +132,7 @@ Table of Contents
 +-------+--------+-----------------+
 | Clock | Domain | Constraint (ns) |
 +-------+--------+-----------------+
-| clk   | clk    |             2.6 |
+| clk   | clk    |             4.1 |
 +-------+--------+-----------------+
 
 
@@ -145,102 +145,296 @@ Table of Contents
 +--------------------------------------------+-----------+
 | Name                                       | Power (W) |
 +--------------------------------------------+-----------+
-| bcd_sqrt_pipe_top                          |     0.672 |
-|   gen_stages[2].u_stage                    |     0.012 |
-|     gen_stagen.gen_cand_ops[2].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.001 |
-|       gen_d4.u_sub4                        |     0.001 |
-|     gen_stagen.gen_cand_ops[6].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[7].u_sub_cand  |     0.001 |
-|     gen_stagen.gen_cand_ops[8].u_sub_cand  |     0.001 |
-|   gen_stages[3].u_stage                    |     0.023 |
-|     gen_stagen.gen_cand_ops[1].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[2].u_sub_cand  |     0.003 |
-|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.002 |
-|       gen_d3.u_sub3                        |     0.002 |
-|     gen_stagen.gen_cand_ops[3].u_sub_cand  |     0.001 |
+| bcd_sqrt_pipe_top                          |     7.605 |
+|   gen_stages[10].u_stage                   |     0.125 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.017 |
+|       gen_d3.u_sub3                        |     0.014 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.047 |
+|       gen_d4.u_sub4                        |     0.047 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.024 |
+|       gen_d6.u_add6                        |     0.024 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.013 |
+|       gen_d7.u_add7                        |     0.013 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.012 |
+|       gen_d8.u_sub8                        |     0.012 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.012 |
+|       gen_d9.u_sub9                        |     0.012 |
+|   gen_stages[11].u_stage                   |     0.128 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.018 |
+|       gen_d3.u_sub3                        |     0.015 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.045 |
+|       gen_d4.u_sub4                        |     0.045 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.025 |
+|       gen_d6.u_add6                        |     0.025 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.012 |
+|       gen_d7.u_add7                        |     0.012 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.014 |
+|       gen_d8.u_sub8                        |     0.014 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.012 |
+|       gen_d9.u_sub9                        |     0.012 |
+|   gen_stages[12].u_stage                   |     0.121 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.018 |
+|       gen_d3.u_sub3                        |     0.015 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.043 |
+|       gen_d4.u_sub4                        |     0.043 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.024 |
+|       gen_d6.u_add6                        |     0.024 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.011 |
+|       gen_d7.u_add7                        |     0.011 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.014 |
+|       gen_d8.u_sub8                        |     0.014 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.011 |
+|       gen_d9.u_sub9                        |     0.011 |
+|   gen_stages[13].u_stage                   |     0.126 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.017 |
+|       gen_d3.u_sub3                        |     0.014 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.045 |
+|       gen_d4.u_sub4                        |     0.045 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.026 |
+|       gen_d6.u_add6                        |     0.026 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.013 |
+|       gen_d7.u_add7                        |     0.013 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.012 |
+|       gen_d8.u_sub8                        |     0.012 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.012 |
+|       gen_d9.u_sub9                        |     0.012 |
+|   gen_stages[15].u_stage                   |     0.128 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.019 |
+|       gen_d3.u_sub3                        |     0.015 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.044 |
+|       gen_d4.u_sub4                        |     0.044 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.025 |
+|       gen_d6.u_add6                        |     0.025 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.013 |
+|       gen_d7.u_add7                        |     0.013 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.013 |
+|       gen_d8.u_sub8                        |     0.013 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.012 |
+|       gen_d9.u_sub9                        |     0.012 |
+|   gen_stages[17].u_stage                   |     0.126 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.001 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.020 |
+|       gen_d3.u_sub3                        |     0.015 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.042 |
+|       gen_d4.u_sub4                        |     0.042 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.023 |
+|       gen_d6.u_add6                        |     0.023 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.014 |
+|       gen_d7.u_add7                        |     0.014 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.014 |
+|       gen_d8.u_sub8                        |     0.014 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.013 |
+|       gen_d9.u_sub9                        |     0.013 |
+|   gen_stages[18].u_stage                   |     0.130 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.001 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.021 |
+|       gen_d3.u_sub3                        |     0.015 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.043 |
+|       gen_d4.u_sub4                        |     0.043 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.025 |
+|       gen_d6.u_add6                        |     0.025 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.014 |
+|       gen_d7.u_add7                        |     0.014 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.014 |
+|       gen_d8.u_sub8                        |     0.014 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.013 |
+|       gen_d9.u_sub9                        |     0.013 |
+|   gen_stages[20].u_stage                   |     0.134 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.001 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.024 |
+|       gen_d3.u_sub3                        |     0.018 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.043 |
+|       gen_d4.u_sub4                        |     0.043 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.023 |
+|       gen_d6.u_add6                        |     0.023 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.016 |
+|       gen_d7.u_add7                        |     0.016 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.014 |
+|       gen_d8.u_sub8                        |     0.014 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.013 |
+|       gen_d9.u_sub9                        |     0.013 |
+|   gen_stages[22].u_stage                   |     0.153 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.001 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.024 |
+|       gen_d3.u_sub3                        |     0.018 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.050 |
+|       gen_d4.u_sub4                        |     0.050 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.031 |
+|       gen_d6.u_add6                        |     0.031 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.017 |
+|       gen_d7.u_add7                        |     0.017 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.015 |
+|       gen_d8.u_sub8                        |     0.015 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.014 |
+|       gen_d9.u_sub9                        |     0.014 |
+|   gen_stages[23].u_stage                   |     0.148 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.001 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.026 |
+|       gen_d3.u_sub3                        |     0.019 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.045 |
+|       gen_d4.u_sub4                        |     0.045 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.027 |
+|       gen_d6.u_add6                        |     0.027 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.016 |
+|       gen_d7.u_add7                        |     0.016 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.018 |
+|       gen_d8.u_sub8                        |     0.018 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.015 |
+|       gen_d9.u_sub9                        |     0.015 |
+|   gen_stages[24].u_stage                   |     0.165 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.001 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.029 |
+|       gen_d3.u_sub3                        |     0.022 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.051 |
+|       gen_d4.u_sub4                        |     0.051 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.028 |
+|       gen_d6.u_add6                        |     0.028 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.018 |
+|       gen_d7.u_add7                        |     0.018 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.020 |
+|       gen_d8.u_sub8                        |     0.020 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.017 |
+|       gen_d9.u_sub9                        |     0.017 |
+|   gen_stages[25].u_stage                   |     0.169 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.002 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.028 |
+|       gen_d3.u_sub3                        |     0.020 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.053 |
+|       gen_d4.u_sub4                        |     0.053 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.032 |
+|       gen_d6.u_add6                        |     0.032 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.019 |
+|       gen_d7.u_add7                        |     0.019 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.019 |
+|       gen_d8.u_sub8                        |     0.019 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.016 |
+|       gen_d9.u_sub9                        |     0.016 |
+|   gen_stages[27].u_stage                   |     0.180 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.002 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.030 |
+|       gen_d3.u_sub3                        |     0.022 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.057 |
+|       gen_d4.u_sub4                        |     0.057 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.033 |
+|       gen_d6.u_add6                        |     0.033 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.020 |
+|       gen_d7.u_add7                        |     0.020 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.019 |
+|       gen_d8.u_sub8                        |     0.019 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.020 |
+|       gen_d9.u_sub9                        |     0.020 |
+|   gen_stages[2].u_stage                    |     0.004 |
 |     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.002 |
 |       gen_d4.u_sub4                        |     0.002 |
-|     gen_stagen.gen_cand_ops[4].u_sub_cand  |     0.003 |
-|     gen_stagen.gen_cand_ops[5].u_sub_cand  |     0.001 |
-|     gen_stagen.gen_cand_ops[6].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[7].u_sub_cand  |     0.001 |
-|     gen_stagen.gen_cand_ops[8].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[9].u_sub_cand  |     0.001 |
-|   gen_stages[4].u_stage                    |     0.033 |
-|     gen_stagen.gen_cand_ops[1].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[2].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.002 |
-|       gen_d3.u_sub3                        |     0.002 |
-|     gen_stagen.gen_cand_ops[3].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.004 |
-|       gen_d4.u_sub4                        |     0.004 |
-|     gen_stagen.gen_cand_ops[4].u_sub_cand  |     0.003 |
-|     gen_stagen.gen_cand_ops[5].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.001 |
-|       gen_d6.u_add6                        |     0.001 |
-|     gen_stagen.gen_cand_ops[6].u_sub_cand  |     0.003 |
-|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.002 |
-|       gen_d7.u_add7                        |     0.002 |
-|     gen_stagen.gen_cand_ops[7].u_sub_cand  |     0.002 |
 |     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.001 |
 |       gen_d8.u_sub8                        |     0.001 |
-|     gen_stagen.gen_cand_ops[8].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[9].u_sub_cand  |     0.001 |
-|   gen_stages[5].u_stage                    |     0.040 |
-|     gen_stagen.gen_cand_ops[1].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[2].u_sub_cand  |     0.003 |
-|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.004 |
-|       gen_d3.u_sub3                        |     0.004 |
-|     gen_stagen.gen_cand_ops[3].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.007 |
-|       gen_d4.u_sub4                        |     0.007 |
-|     gen_stagen.gen_cand_ops[4].u_sub_cand  |     0.001 |
-|     gen_stagen.gen_cand_ops[5].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.001 |
-|       gen_d6.u_add6                        |     0.001 |
-|     gen_stagen.gen_cand_ops[6].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.002 |
-|       gen_d7.u_add7                        |     0.002 |
-|     gen_stagen.gen_cand_ops[7].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[8].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[9].u_sub_cand  |     0.002 |
-|   gen_stages[6].u_stage                    |     0.051 |
-|     gen_stagen.gen_cand_ops[1].u_sub_cand  |     0.005 |
-|     gen_stagen.gen_cand_ops[2].u_sub_cand  |     0.004 |
+|   gen_stages[30].u_stage                   |     0.193 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.002 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.032 |
+|       gen_d3.u_sub3                        |     0.023 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.062 |
+|       gen_d4.u_sub4                        |     0.062 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.035 |
+|       gen_d6.u_add6                        |     0.035 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.023 |
+|       gen_d7.u_add7                        |     0.023 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.021 |
+|       gen_d8.u_sub8                        |     0.021 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.019 |
+|       gen_d9.u_sub9                        |     0.019 |
+|   gen_stages[32].u_stage                   |     0.201 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.002 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.071 |
+|       gen_d3.u_sub3                        |     0.062 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.038 |
+|       gen_d4.u_sub4                        |     0.038 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.019 |
+|       gen_d6.u_add6                        |     0.019 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.026 |
+|       gen_d7.u_add7                        |     0.026 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.019 |
+|       gen_d8.u_sub8                        |     0.019 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.025 |
+|       gen_d9.u_sub9                        |     0.025 |
+|   gen_stages[33].u_stage                   |     0.227 |
+|     gen_stagen.gen_cand_ops[2].u_mult_cand |     0.002 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.080 |
+|       gen_d3.u_sub3                        |     0.069 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.044 |
+|       gen_d4.u_sub4                        |     0.044 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.022 |
+|       gen_d6.u_add6                        |     0.022 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.031 |
+|       gen_d7.u_add7                        |     0.031 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.022 |
+|       gen_d8.u_sub8                        |     0.022 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.026 |
+|       gen_d9.u_sub9                        |     0.026 |
+|   gen_stages[3].u_stage                    |     0.065 |
 |     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.006 |
-|       gen_d3.u_sub3                        |     0.006 |
-|     gen_stagen.gen_cand_ops[3].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.008 |
-|       gen_d4.u_sub4                        |     0.008 |
-|     gen_stagen.gen_cand_ops[4].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[5].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.002 |
-|       gen_d6.u_add6                        |     0.002 |
-|     gen_stagen.gen_cand_ops[6].u_sub_cand  |     0.003 |
-|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.002 |
-|       gen_d7.u_add7                        |     0.002 |
-|     gen_stagen.gen_cand_ops[7].u_sub_cand  |     0.004 |
-|     gen_stagen.gen_cand_ops[8].u_sub_cand  |     0.006 |
-|     gen_stagen.gen_cand_ops[9].u_sub_cand  |     0.002 |
-|   gen_stages[7].u_stage                    |     0.063 |
-|     gen_stagen.gen_cand_ops[1].u_sub_cand  |     0.006 |
-|     gen_stagen.gen_cand_ops[2].u_sub_cand  |     0.005 |
-|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.007 |
-|       gen_d3.u_sub3                        |     0.007 |
-|     gen_stagen.gen_cand_ops[3].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.011 |
-|       gen_d4.u_sub4                        |     0.011 |
-|     gen_stagen.gen_cand_ops[4].u_sub_cand  |     0.002 |
-|     gen_stagen.gen_cand_ops[5].u_sub_cand  |     0.006 |
-|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.002 |
-|       gen_d6.u_add6                        |     0.002 |
-|     gen_stagen.gen_cand_ops[6].u_sub_cand  |     0.003 |
-|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.003 |
-|       gen_d7.u_add7                        |     0.003 |
-|     gen_stagen.gen_cand_ops[7].u_sub_cand  |     0.006 |
-|     gen_stagen.gen_cand_ops[8].u_sub_cand  |     0.006 |
-|     gen_stagen.gen_cand_ops[9].u_sub_cand  |     0.003 |
+|       gen_d3.u_sub3                        |     0.005 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.029 |
+|       gen_d4.u_sub4                        |     0.029 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.014 |
+|       gen_d6.u_add6                        |     0.014 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.005 |
+|       gen_d7.u_add7                        |     0.005 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.005 |
+|       gen_d8.u_sub8                        |     0.005 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.005 |
+|       gen_d9.u_sub9                        |     0.005 |
+|   gen_stages[5].u_stage                    |     0.117 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.012 |
+|       gen_d3.u_sub3                        |     0.011 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.047 |
+|       gen_d4.u_sub4                        |     0.047 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.025 |
+|       gen_d6.u_add6                        |     0.025 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.011 |
+|       gen_d7.u_add7                        |     0.011 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.011 |
+|       gen_d8.u_sub8                        |     0.011 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.010 |
+|       gen_d9.u_sub9                        |     0.010 |
+|   gen_stages[6].u_stage                    |     0.103 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.012 |
+|       gen_d3.u_sub3                        |     0.011 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.040 |
+|       gen_d4.u_sub4                        |     0.040 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.020 |
+|       gen_d6.u_add6                        |     0.020 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.009 |
+|       gen_d7.u_add7                        |     0.009 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.012 |
+|       gen_d8.u_sub8                        |     0.012 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.010 |
+|       gen_d9.u_sub9                        |     0.010 |
+|   gen_stages[7].u_stage                    |     0.114 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.012 |
+|       gen_d3.u_sub3                        |     0.010 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.046 |
+|       gen_d4.u_sub4                        |     0.046 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.024 |
+|       gen_d6.u_add6                        |     0.024 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.011 |
+|       gen_d7.u_add7                        |     0.011 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.011 |
+|       gen_d8.u_sub8                        |     0.011 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.010 |
+|       gen_d9.u_sub9                        |     0.010 |
+|   gen_stages[8].u_stage                    |     0.124 |
+|     gen_stagen.gen_cand_ops[3].u_mult_cand |     0.013 |
+|       gen_d3.u_sub3                        |     0.011 |
+|     gen_stagen.gen_cand_ops[4].u_mult_cand |     0.048 |
+|       gen_d4.u_sub4                        |     0.048 |
+|     gen_stagen.gen_cand_ops[6].u_mult_cand |     0.024 |
+|       gen_d6.u_add6                        |     0.024 |
+|     gen_stagen.gen_cand_ops[7].u_mult_cand |     0.013 |
+|       gen_d7.u_add7                        |     0.013 |
+|     gen_stagen.gen_cand_ops[8].u_mult_cand |     0.013 |
+|       gen_d8.u_sub8                        |     0.013 |
+|     gen_stagen.gen_cand_ops[9].u_mult_cand |     0.012 |
+|       gen_d9.u_sub9                        |     0.012 |
 +--------------------------------------------+-----------+
 
 

@@ -7,124 +7,159 @@
   **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
   **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
   **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Sat Nov  7 18:14:40 2026
+  **** Start of session at: Sun Nov  8 17:51:31 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source bcd_sqrt_pipe_top.tcl -notrace
-Command: read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from /home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp for incremental synthesis
+Command: read_checkpoint -auto_incremental -incremental /home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+read_checkpoint: Time (s): cpu = 00:00:00.28 ; elapsed = 00:00:23 . Memory (MB): peak = 1706.344 ; gain = 4.969 ; free physical = 22054 ; free virtual = 60467
 Command: synth_design -top bcd_sqrt_pipe_top -part xcvu9p-flga2104-3-e
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xcvu9p'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu9p'
 INFO: [Common 17-1540] The version limit for your license is '2025.01' and has expired for new software. A version limit expiration means that, although you may be able to continue to use the current version of tools or IP with this license, you will not be eligible for new releases.
 INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
-INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
-INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 56115
+INFO: [Synth 8-7075] Helper process launched with PID 3532172
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3061.941 ; gain = 328.863 ; free physical = 24829 ; free virtual = 67352
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3061.797 ; gain = 328.863 ; free physical = 20353 ; free virtual = 58766
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_pipe_top' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_pipe_top' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter STAGE bound to: 1 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_lut_root.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_lut_root' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_lut_root' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_lut_root.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter DIGITS bound to: 3 - type: integer 
 	Parameter DIFF_DIGITS bound to: 3 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized0' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized0' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter STAGE bound to: 2 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b0001 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized0' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 9 - type: integer 
-	Parameter DIFF_DIGITS bound to: 8 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized0' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized0' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 18 - type: integer 
+	Parameter DIFF_DIGITS bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized0' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b0010 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized1' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b0011 
-INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 9 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized2' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_sub_n__parameterized1' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sub_n__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sub_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized2' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b0100 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized3' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized3' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b0101 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized4' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized4' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b0110 
-INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_adder_n.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 9 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_adder_n.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized5' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bcd_adder_n' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_adder_n.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_adder_n' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_adder_n.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized5' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b0111 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized6' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized6' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b1000 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized6' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized7' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-	Parameter P bound to: 7 - type: integer 
-	Parameter DIGITS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized6' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_mult_nx1__parameterized7' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter DIGITS bound to: 17 - type: integer 
 	Parameter D_CONST bound to: 4'b1001 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized7' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized1' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_mult_nx1__parameterized7' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_mult_nx1.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized0' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized1' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter STAGE bound to: 3 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized2' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized1' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized2' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter STAGE bound to: 4 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized3' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized2' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized3' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter STAGE bound to: 5 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized4' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized3' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized4' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter STAGE bound to: 6 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized5' [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-	Parameter P bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized4' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized5' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
 	Parameter STAGE bound to: 7 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
-INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_pipe_top' (0#1) [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v:3]
-WARNING: [Synth 8-6014] Unused sequential element gen_stages[7].r_pipe_two_y_reg was removed.  [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized5' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized6' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized6' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized7' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized7' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized8' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized8' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized9' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized9' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized10' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized10' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized11' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 13 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized11' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized12' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 14 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized12' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized13' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized13' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6157] synthesizing module 'bcd_sqrt_comb_stage__parameterized14' [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+	Parameter P bound to: 16 - type: integer 
+	Parameter STAGE bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_comb_stage__parameterized14' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_comb_stage.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'bcd_sqrt_pipe_top' (0#1) [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v:3]
+WARNING: [Synth 8-6014] Unused sequential element gen_stages[16].r_pipe_two_y_reg was removed.  [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/pipelined_design_codes/bcd_sqrt_pipe_top.v:53]
 WARNING: [Synth 8-7129] Port d[3] in module bcd_mult_nx1__parameterized7 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port d[2] in module bcd_mult_nx1__parameterized7 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port d[1] in module bcd_mult_nx1__parameterized7 is either unconnected or has no load
@@ -161,101 +196,99 @@ WARNING: [Synth 8-7129] Port d[3] in module bcd_mult_nx1 is either unconnected o
 WARNING: [Synth 8-7129] Port d[2] in module bcd_mult_nx1 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port d[1] in module bcd_mult_nx1 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port d[0] in module bcd_mult_nx1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[3] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[2] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[1] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[0] in module bcd_sqrt_comb_stage__parameterized5 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[7] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[6] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[5] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[4] in module bcd_sqrt_comb_stage__parameterized4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[11] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[10] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[9] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[8] in module bcd_sqrt_comb_stage__parameterized3 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[15] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[14] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[13] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[12] in module bcd_sqrt_comb_stage__parameterized2 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[19] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[18] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[17] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[16] in module bcd_sqrt_comb_stage__parameterized1 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[23] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[22] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[21] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[20] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[23] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[22] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[21] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port two_y_in[20] in module bcd_sqrt_comb_stage__parameterized0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[27] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[26] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[25] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[24] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[23] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[22] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[21] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[20] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage is either unconnected or has no load
-WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[3] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[2] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[1] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[0] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[3] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[2] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[1] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[0] in module bcd_sqrt_comb_stage__parameterized14 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[7] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[6] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[5] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[4] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[7] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[6] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[5] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[4] in module bcd_sqrt_comb_stage__parameterized13 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[11] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[10] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[9] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[8] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[11] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[10] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[9] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[8] in module bcd_sqrt_comb_stage__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[15] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[14] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[13] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[12] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[15] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[14] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[13] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[12] in module bcd_sqrt_comb_stage__parameterized11 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[19] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[18] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[17] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[16] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[19] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[18] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[17] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[16] in module bcd_sqrt_comb_stage__parameterized10 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[23] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[22] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[21] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[20] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[23] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[22] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[21] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[20] in module bcd_sqrt_comb_stage__parameterized9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[27] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[26] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[25] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[24] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[27] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[26] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[25] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[24] in module bcd_sqrt_comb_stage__parameterized8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[31] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[30] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[29] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y_in[28] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[31] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[30] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[29] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port two_y_in[28] in module bcd_sqrt_comb_stage__parameterized7 is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3146.910 ; gain = 413.832 ; free physical = 24734 ; free virtual = 67258
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3167.734 ; gain = 434.801 ; free physical = 20222 ; free virtual = 58637
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3161.754 ; gain = 428.676 ; free physical = 24722 ; free virtual = 67246
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3176.641 ; gain = 443.707 ; free physical = 20223 ; free virtual = 58638
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3161.754 ; gain = 428.676 ; free physical = 24722 ; free virtual = 67246
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3176.641 ; gain = 443.707 ; free physical = 20223 ; free virtual = 58638
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3161.754 ; gain = 0.000 ; free physical = 24722 ; free virtual = 67246
+Netlist sorting complete. Time (s): cpu = 00:00:00.27 ; elapsed = 00:00:00.27 . Memory (MB): peak = 3176.641 ; gain = 0.000 ; free physical = 20229 ; free virtual = 58643
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc]
-Finished Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc]
+Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc]
+Finished Parsing XDC File [/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/constrs_1/new/clk_constraint.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3325.348 ; gain = 0.000 ; free physical = 24631 ; free virtual = 67154
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3338.797 ; gain = 0.000 ; free physical = 20127 ; free virtual = 58540
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3325.348 ; gain = 0.000 ; free physical = 24631 ; free virtual = 67155
-INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
-INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.3 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3338.797 ; gain = 0.000 ; free physical = 20129 ; free virtual = 58543
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 3325.348 ; gain = 592.270 ; free physical = 24626 ; free virtual = 67150
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3338.797 ; gain = 605.863 ; free physical = 20074 ; free virtual = 58488
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -263,37 +296,90 @@ Start Loading Part and Timing Information
 Loading part: xcvu9p-flga2104-3-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 3333.352 ; gain = 600.273 ; free physical = 24626 ; free virtual = 67150
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 20074 ; free virtual = 58488
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 3333.352 ; gain = 600.273 ; free physical = 24626 ; free virtual = 67150
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 20074 ; free virtual = 58488
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 3333.352 ; gain = 600.273 ; free physical = 24620 ; free virtual = 67146
+Start Preparing Guide Design
 ---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 20068 ; free virtual = 58490
+---------------------------------------------------------------------------------
+bcd_sqrt_pipe_top__GB8bcd_sqrt_pipe_top__GB7bcd_sqrt_pipe_top__GB6bcd_sqrt_pipe_top__GB4bcd_sqrt_pipe_top__GB2bcd_sqrt_pipe_top__GB0bcd_sqrt_comb_stage__parameterized14bcd_sqrt_comb_stage__parameterized12---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:12 ; elapsed = 00:00:17 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 20068 ; free virtual = 58532
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:17 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 20067 ; free virtual = 58531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Mimic Skeleton from Reference
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Mimic Skeleton from Reference : Time (s): cpu = 00:00:13 ; elapsed = 00:00:18 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 20067 ; free virtual = 58531
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: yes
+
+   Stitch points used : changed
+
+
+2. Change Summary
+
+Report Incremental Modules: 
++-+----------------+------------+----------+----------+
+| |Changed Modules |Replication |Instances |Changed % |
++-+----------------+------------+----------+----------+
++-+----------------+------------+----------+----------+
+
+
+   Full Design Size (number of cells) : 137025
+   Resynthesis Design Size (number of cells) : 69
+   Resynth % : 0.0504,  Reuse % : 99.9496
+
+3. Reference Checkpoint Information
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| DCP Location:  | /home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.srcs/utils_1/imports/synth_1/bcd_sqrt_pipe_top.dcp |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++--------------------------------+------------------------------+
+|         DCP Information        |             Value            |
++--------------------------------+------------------------------+
+| Vivado Version                 |                    v2024.2 |
+| DCP State                      |                              |
++--------------------------------+------------------------------+
+
+
+
+Report RTL Partitions: 
++------+---------------------------------------------+------------+----------+
+|      |RTL Partition                                |Replication |Instances |
++------+---------------------------------------------+------------+----------+
+|1     |reg__2_bcd_sqrt_pipe_top                     |           1|        69|
+|2     |bcd_sqrt_comb_stage__parameterized12_#REUSE# |           1|         0|
+|3     |bcd_sqrt_comb_stage__parameterized14_#REUSE# |           1|         0|
+|4     |bcd_sqrt_pipe_top__GB0_#REUSE#               |           1|         0|
+|5     |bcd_sqrt_pipe_top__GB2_#REUSE#               |           1|         0|
+|6     |bcd_sqrt_pipe_top__GB4_#REUSE#               |           1|         0|
+|7     |bcd_sqrt_pipe_top__GB6_#REUSE#               |           1|         0|
+|8     |bcd_sqrt_pipe_top__GB7_#REUSE#               |           1|         0|
+|9     |bcd_sqrt_pipe_top__GB8_#REUSE#               |           1|         0|
++------+---------------------------------------------+------------+----------+
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
-+---Adders : 
-	   4 Input   37 Bit       Adders := 78    
-	   3 Input   37 Bit       Adders := 12    
-	   4 Input   13 Bit       Adders := 1     
-	   2 Input    4 Bit       Adders := 1269  
-+---XORs : 
-	   3 Input      1 Bit         XORs := 722   
 +---Registers : 
-	               32 Bit    Registers := 13    
-	               28 Bit    Registers := 7     
-+---Muxes : 
-	   2 Input   32 Bit        Muxes := 54    
-	   5 Input    8 Bit        Muxes := 1     
-	   6 Input    6 Bit        Muxes := 1     
-	   2 Input    4 Bit        Muxes := 300   
-	   2 Input    1 Bit        Muxes := 24    
+	               68 Bit    Registers := 1     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -310,26 +396,41 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7077] IncrSyn: subsequent runs will still be incremental as the reference run was parallel and that data is reused
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3333.352 ; gain = 600.273 ; free physical = 24629 ; free virtual = 67160
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:24 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 19978 ; free virtual = 58486
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Stitch Unchanged AreaOpt Partitions
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Stitch Unchanged AreaOpt Partitions : Time (s): cpu = 00:00:14 ; elapsed = 00:00:24 . Memory (MB): peak = 3346.801 ; gain = 613.867 ; free physical = 19947 ; free virtual = 58489
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 3724.891 ; gain = 991.812 ; free physical = 24322 ; free virtual = 66853
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:32 . Memory (MB): peak = 3857.027 ; gain = 1124.094 ; free physical = 19285 ; free virtual = 57861
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 3778.938 ; gain = 1045.859 ; free physical = 24269 ; free virtual = 66800
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:33 . Memory (MB): peak = 3857.027 ; gain = 1124.094 ; free physical = 19275 ; free virtual = 57852
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7077] IncrSyn: subsequent runs will still be incremental as the reference run was parallel and that data is reused
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 3778.938 ; gain = 1045.859 ; free physical = 24268 ; free virtual = 66799
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:33 . Memory (MB): peak = 3865.035 ; gain = 1132.102 ; free physical = 19266 ; free virtual = 57842
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Stitch Unchanged Partitions
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Stitch Unchanged Partitions : Time (s): cpu = 00:00:18 ; elapsed = 00:00:34 . Memory (MB): peak = 3865.035 ; gain = 1132.102 ; free physical = 19278 ; free virtual = 57872
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -347,51 +448,60 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24156 ; free virtual = 66687
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:39 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19107 ; free virtual = 57721
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24156 ; free virtual = 66687
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:40 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19107 ; free virtual = 57721
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24154 ; free virtual = 66685
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:40 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19100 ; free virtual = 57714
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24154 ; free virtual = 66685
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:40 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19100 ; free virtual = 57714
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24154 ; free virtual = 66685
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:40 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19094 ; free virtual = 57708
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24154 ; free virtual = 66685
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:40 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19095 ; free virtual = 57709
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
 ---------------------------------------------------------------------------------
 
 Static Shift Register Report:
-+------------------+--------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
-|Module Name       | RTL Name                       | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
-+------------------+--------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
-|bcd_sqrt_pipe_top | gen_stages[7].r_pipe_y_reg[27] | 7      | 4     | YES          | NO                 | YES               | 4      | 0       | 
-|bcd_sqrt_pipe_top | gen_stages[7].r_pipe_y_reg[23] | 6      | 4     | YES          | NO                 | YES               | 4      | 0       | 
-|bcd_sqrt_pipe_top | gen_stages[7].r_pipe_y_reg[19] | 5      | 4     | YES          | NO                 | YES               | 4      | 0       | 
-|bcd_sqrt_pipe_top | gen_stages[7].r_pipe_y_reg[15] | 4      | 3     | YES          | NO                 | YES               | 3      | 0       | 
-+------------------+--------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
++------------------+---------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name       | RTL Name                        | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------------+---------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[63] | 16     | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[59] | 15     | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[55] | 14     | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[51] | 13     | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[47] | 12     | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[43] | 11     | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[39] | 10     | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[35] | 9      | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[31] | 8      | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[27] | 7      | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[23] | 6      | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[19] | 5      | 4     | YES          | NO                 | YES               | 4      | 0       | 
+|bcd_sqrt_pipe_top | gen_stages[16].r_pipe_y_reg[15] | 4      | 36    | YES          | NO                 | YES               | 36     | 0       | 
++------------------+---------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
 
 ---------------------------------------------------------------------------------
 Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -411,46 +521,47 @@ Report Cell Usage:
 |      |Cell   |Count |
 +------+-------+------+
 |1     |BUFG   |     1|
-|2     |CARRY8 |   254|
-|3     |LUT1   |   360|
-|4     |LUT2   |   460|
-|5     |LUT3   |   415|
-|6     |LUT4   |   522|
-|7     |LUT5   |   813|
-|8     |LUT6   |   796|
-|9     |MUXF7  |   147|
-|10    |SRL16E |    15|
-|11    |FDCE   |   304|
-|12    |FDRE   |    15|
-|13    |IBUF   |    30|
-|14    |OBUF   |    60|
+|2     |CARRY8 |  1739|
+|3     |LUT1   |  1588|
+|4     |LUT2   |  3103|
+|5     |LUT3   |  2186|
+|6     |LUT4   |  3899|
+|7     |LUT5   |  5349|
+|8     |LUT6   |  6803|
+|9     |MUXF7  |     5|
+|10    |SRL16E |    84|
+|11    |FDCE   |  1510|
+|12    |FDRE   |    84|
+|13    |IBUF   |    66|
+|14    |OBUF   |   132|
 +------+-------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24154 ; free virtual = 66685
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:40 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19095 ; free virtual = 57709
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 57 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3905.750 ; gain = 1009.078 ; free physical = 24152 ; free virtual = 66683
-Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 3905.750 ; gain = 1172.672 ; free physical = 24311 ; free virtual = 66842
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 3987.824 ; gain = 1092.734 ; free physical = 19094 ; free virtual = 57708
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:40 . Memory (MB): peak = 3987.824 ; gain = 1254.891 ; free physical = 19208 ; free virtual = 57822
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3905.750 ; gain = 0.000 ; free physical = 24311 ; free virtual = 66842
-INFO: [Netlist 29-17] Analyzing 432 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00.16 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3987.824 ; gain = 0.000 ; free physical = 19196 ; free virtual = 57810
+INFO: [Netlist 29-17] Analyzing 1811 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3922.137 ; gain = 0.000 ; free physical = 24310 ; free virtual = 66841
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4004.211 ; gain = 0.000 ; free physical = 19156 ; free virtual = 57770
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 31 instances were transformed.
+  A total of 67 instances were transformed.
   BUFG => BUFGCE: 1 instance 
-  IBUF => IBUF (IBUFCTRL, INBUF): 30 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 66 instances
 
-Synth Design complete | Checksum: 8217c4bd
+Synth Design complete | Checksum: 7f200dac
 INFO: [Common 17-83] Releasing license: Synthesis
-67 Infos, 102 Warnings, 0 Critical Warnings and 0 Errors encountered.
+81 Infos, 105 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 3922.137 ; gain = 2210.680 ; free physical = 24310 ; free virtual = 66841
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2972.062; main = 2856.092; forked = 274.814
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5318.883; main = 3922.141; forked = 1539.941
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3946.148 ; gain = 0.000 ; free physical = 24310 ; free virtual = 66841
-INFO: [Common 17-1381] The checkpoint '/home/ipausers/23ec01041/can_remove_3/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.runs/synth_1/bcd_sqrt_pipe_top.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:29 ; elapsed = 00:00:50 . Memory (MB): peak = 4004.211 ; gain = 2297.867 ; free physical = 19156 ; free virtual = 57770
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3053.316; main = 2829.142; forked = 231.046
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5527.777; main = 4004.215; forked = 1539.949
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.05 . Memory (MB): peak = 4028.223 ; gain = 0.000 ; free physical = 19140 ; free virtual = 57756
+INFO: [Common 17-1381] The checkpoint '/home/ipausers/23ec01041/can_remove_3/pipelined/p_16/restoring_square_root_pipelined_algo_3/restoring_square_root_pipelined.runs/synth_1/bcd_sqrt_pipe_top.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 4028.223 ; gain = 24.012 ; free physical = 19106 ; free virtual = 57745
 INFO: [Vivado 12-24828] Executing command : report_utilization -file bcd_sqrt_pipe_top_utilization_synth.rpt -pb bcd_sqrt_pipe_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sat Nov  7 18:15:21 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Nov  8 17:53:11 2026...
