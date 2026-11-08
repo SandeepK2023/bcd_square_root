@@ -130,15 +130,32 @@ proc linear_best_tclk { args } {
         set batch_has_pass 0
         foreach i_run $batch_impl_runs {
             set cand $run_tclk_map($i_run)
-            open_run $i_run
 
-            set path [get_timing_paths -setup -group $clk_port -max_paths 1 -nworst 1]
-            if {$path == ""} {
-                set path [get_timing_paths -setup -max_paths 1 -nworst 1]
+            # Read WNS directly without open_run to prevent heap exhaustion / SIGSEGV (11)
+            set wns ""
+            catch { set wns [get_property STATS.WNS [get_runs $i_run]] }
+            if {$wns == "" || ![string is double -strict $wns]} {
+                set rpt [glob -nocomplain "[get_property DIRECTORY [get_runs $i_run]]/*timing_summary_routed.rpt"]
+                if {[llength $rpt] > 0 && [file exists [lindex $rpt 0]]} {
+                    catch {
+                        set fp [open [lindex $rpt 0] r]
+                        set rpt_data [read $fp]
+                        close $fp
+                        if {[regexp {WNS\(ns\)[^\n]*\n[^\n]*\n\s*([+\-0-9.]+)} $rpt_data match val]} {
+                            set wns $val
+                        }
+                    }
+                }
             }
-            set wns [get_property SLACK $path]
-            if {$wns == ""} {
-                set wns [expr {$cand - [get_property DATAPATH_DELAY $path]}]
+            if {$wns == "" || ![string is double -strict $wns]} {
+                catch {
+                    open_run $i_run
+                    set path [get_timing_paths -setup -group $clk_port -max_paths 1 -nworst 1]
+                    if {$path == ""} { set path [get_timing_paths -setup -max_paths 1 -nworst 1] }
+                    set wns [get_property SLACK $path]
+                    if {$wns == ""} { set wns [expr {$cand - [get_property DATAPATH_DELAY $path]}] }
+                    close_design -quiet
+                }
             }
 
             set lut_cnt -1
@@ -157,8 +174,6 @@ proc linear_best_tclk { args } {
                 set best_passing_wns   $wns
                 set best_passing_luts  $lut_cnt
             }
-
-            close_design -quiet
         }
 
         puts "Cleaning up batch temporary runs and constraint filesets..."
