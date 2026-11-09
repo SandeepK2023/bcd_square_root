@@ -3,10 +3,10 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sat Oct 17 17:41:37 2026
-# Process ID         : 36896
+# Start of session at: Sat Oct 17 17:59:14 2026
+# Process ID         : 36884
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent19176 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_3\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent34040 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_3\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3\vivado.jou
 # Running On         : KS
@@ -19,7 +19,7 @@
 # Host memory        : 33945 MB
 # Swap memory        : 14495 MB
 # Total Virtual      : 48441 MB
-# Available Virtual  : 12732 MB
+# Available Virtual  : 24398 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.xpr}
@@ -43,7 +43,7 @@ Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
-open_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:10 . Memory (MB): peak = 1337.199 ; gain = 234.133
+open_project: Time (s): cpu = 00:00:19 ; elapsed = 00:00:09 . Memory (MB): peak = 1335.773 ; gain = 233.836
 update_compile_order -fileset sources_1
 cd "[get_property DIRECTORY [current_project]]/[current_project].sim/sim_1/impl/timing/xsim"
 exec xelab --relax --mt 2 --maxdelay -transport_int_delays -pulse_r 1 -pulse_int_r 1 -pulse_e 1 -pulse_int_e 1 -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_snap_1 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl
@@ -132,7 +132,7 @@ puts [exec xsim tb_snap_1 -runall]
   **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
   **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
   **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Sat Oct 17 17:42:30 2026
+  **** Start of session at: Sat Oct 17 17:59:59 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -188,6 +188,6 @@ Final Remainder  = 0.00473916 (Expected: 0.00109916)
 All test vectors executed.
 $finish called at time : 664400 ps : File "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/simulation_codes/tb_bcd_sqrt.v" Line 84
 exit
-INFO: [Common 17-206] Exiting xsim at Sat Oct 17 17:42:32 2026...
+INFO: [Common 17-206] Exiting xsim at Sat Oct 17 18:00:01 2026...
 exit
-INFO: [Common 17-206] Exiting Vivado at Sat Oct 17 17:49:28 2026...
+INFO: [Common 17-206] Exiting Vivado at Sat Oct 17 18:00:11 2026...

@@ -276,16 +276,19 @@ def compute_diff(val_str, ref_str, higher_is_better=False):
         return None
 
 def main():
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    default_csv = os.path.join(script_dir, "sequential_benchmark_results.csv")
+    default_html = os.path.join(script_dir, "sequential_benchmark_results.html")
+
     parser = argparse.ArgumentParser(description="Extract Sequential BCD Square Root Hardware Benchmark Results across 12 Folders")
     parser.add_argument("--root", default="", help="Root workspace directory path")
-    parser.add_argument("--csv", default="sequential_benchmark_results.csv", help="Output CSV path")
-    parser.add_argument("--html", default="sequential_benchmark_results.html", help="Output HTML path")
+    parser.add_argument("--csv", default=default_csv, help="Output CSV path")
+    parser.add_argument("--html", default=default_html, help="Output HTML path")
     args = parser.parse_args()
 
     if args.root and os.path.isdir(args.root):
         base_root = os.path.abspath(args.root)
     else:
-        script_dir = os.path.dirname(os.path.abspath(__file__))
         cand_root = os.path.normpath(os.path.join(script_dir, "../../"))
         if os.path.isdir(cand_root) and os.path.isdir(os.path.join(cand_root, "different_p_values")):
             base_root = cand_root

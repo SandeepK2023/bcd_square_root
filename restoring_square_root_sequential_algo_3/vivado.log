@@ -3,23 +3,23 @@
 # SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sat Oct 17 17:59:14 2026
-# Process ID         : 36884
+# Start of session at: Mon Nov  9 20:03:37 2026
+# Process ID         : 52564
 # Current directory  : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent34040 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_3\restoring_square_root_sequential.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent22756 C:\SANDEEP\IIT Bhubaneswar\4th year\BTP\Codes\bcd_square_root\restoring_square_root_sequential_algo_3\restoring_square_root_sequential.xpr
 # Log file           : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/vivado.log
 # Journal file       : C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3\vivado.jou
 # Running On         : KS
 # Platform           : Windows Server 2016 or Windows 10
-# Operating System   : 26200
+# Operating System   : 26300
 # Processor Detail   : Intel(R) Core(TM) Ultra 9 185H
 # CPU Frequency      : 3072 MHz
 # CPU Physical cores : 16
 # CPU Logical cores  : 22
 # Host memory        : 33945 MB
-# Swap memory        : 14495 MB
-# Total Virtual      : 48441 MB
-# Available Virtual  : 24398 MB
+# Swap memory        : 12348 MB
+# Total Virtual      : 46293 MB
+# Available Virtual  : 10120 MB
 #-----------------------------------------------------------
 start_gui
 open_project {C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_3/restoring_square_root_sequential.xpr}
@@ -43,151 +43,38 @@ Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
-open_project: Time (s): cpu = 00:00:19 ; elapsed = 00:00:09 . Memory (MB): peak = 1335.773 ; gain = 233.836
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:08 . Memory (MB): peak = 1342.461 ; gain = 244.684
 update_compile_order -fileset sources_1
-cd "[get_property DIRECTORY [current_project]]/[current_project].sim/sim_1/impl/timing/xsim"
-exec xelab --relax --mt 2 --maxdelay -transport_int_delays -pulse_r 1 -pulse_int_r 1 -pulse_e 1 -pulse_int_e 1 -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_snap_1 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl
-Vivado Simulator v2024.2.0
-Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
-Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: C:\Xilinx\Vivado\2024.2\bin\unwrapped\win64.o\xelab.exe --relax --mt 2 --maxdelay -transport_int_delays -pulse_r 1 -pulse_int_r 1 -pulse_e 1 -pulse_int_e 1 -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_snap_1 xil_defaultlib.tb_bcd_sqrt xil_defaultlib.glbl 
-Using 2 slave threads.
-Starting static elaboration
-Pass Through NonSizing Optimizer
-Completed static elaboration
-Starting simulation data flow analysis
-Completed simulation data flow analysis
-INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "tb_bcd_sqrt_time_impl.sdf", for root module "tb_bcd_sqrt/uut".
-INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "tb_bcd_sqrt_time_impl.sdf", for root module "tb_bcd_sqrt/uut".
-Time Resolution for simulation is 1ps
-Compiling module simprims_ver.LUT5
-Compiling module simprims_ver.FDPE_default
-Compiling module simprims_ver.FDCE_default
-Compiling module simprims_ver.BUFGCE(CE_TYPE="ASYNC",SIM_DEVIC...
-Compiling module simprims_ver.IBUFCTRL_default
-Compiling module simprims_ver.INBUF_default
-Compiling module xil_defaultlib.IBUF_UNIQ_BASE_
-Compiling module simprims_ver.OBUF
-Compiling module simprims_ver.LUT4
-Compiling module simprims_ver.CARRY8
-Compiling module simprims_ver.LUT6
-Compiling module simprims_ver.x_lut3_mux8
-Compiling module simprims_ver.LUT3
-Compiling module xil_defaultlib.bcd_adder_n_10
-Compiling module xil_defaultlib.bcd_mult_nx1
-Compiling module simprims_ver.x_lut2_mux4
-Compiling module simprims_ver.LUT2
-Compiling module xil_defaultlib.bcd_adder_n_9
-Compiling module xil_defaultlib.bcd_mult_nx1_0
-Compiling module xil_defaultlib.bcd_sub_n_8
-Compiling module xil_defaultlib.bcd_mult_nx1_1
-Compiling module simprims_ver.MUXF7
-Compiling module xil_defaultlib.bcd_sub_n_7
-Compiling module xil_defaultlib.bcd_mult_nx1_2
-Compiling module simprims_ver.x_lut1_mux2
-Compiling module simprims_ver.LUT1
-Compiling module xil_defaultlib.bcd_adder_n
-Compiling module xil_defaultlib.bcd_mult_nx1_3
-Compiling module xil_defaultlib.bcd_sub_n_6
-Compiling module xil_defaultlib.bcd_mult_nx1_4
-Compiling module xil_defaultlib.bcd_sub_n
-Compiling module xil_defaultlib.bcd_mult_nx1_5
-Compiling module xil_defaultlib.IBUF_HD1
-Compiling module xil_defaultlib.IBUF_HD2
-Compiling module xil_defaultlib.IBUF_HD3
-Compiling module xil_defaultlib.IBUF_HD4
-Compiling module xil_defaultlib.IBUF_HD5
-Compiling module xil_defaultlib.IBUF_HD6
-Compiling module xil_defaultlib.IBUF_HD7
-Compiling module xil_defaultlib.IBUF_HD8
-Compiling module xil_defaultlib.IBUF_HD9
-Compiling module xil_defaultlib.IBUF_HD10
-Compiling module xil_defaultlib.IBUF_HD11
-Compiling module xil_defaultlib.IBUF_HD12
-Compiling module xil_defaultlib.IBUF_HD13
-Compiling module xil_defaultlib.IBUF_HD14
-Compiling module xil_defaultlib.IBUF_HD15
-Compiling module xil_defaultlib.IBUF_HD16
-Compiling module xil_defaultlib.IBUF_HD17
-Compiling module xil_defaultlib.IBUF_HD18
-Compiling module xil_defaultlib.IBUF_HD19
-Compiling module xil_defaultlib.IBUF_HD20
-Compiling module xil_defaultlib.IBUF_HD21
-Compiling module xil_defaultlib.IBUF_HD22
-Compiling module xil_defaultlib.IBUF_HD23
-Compiling module xil_defaultlib.IBUF_HD24
-Compiling module xil_defaultlib.IBUF_HD25
-Compiling module xil_defaultlib.IBUF_HD26
-Compiling module xil_defaultlib.IBUF_HD27
-Compiling module xil_defaultlib.IBUF_HD28
-Compiling module xil_defaultlib.IBUF_HD29
-Compiling module xil_defaultlib.IBUF_HD30
-Compiling module xil_defaultlib.bcd_sqrt_top
-Compiling module xil_defaultlib.tb_bcd_sqrt
-Compiling module xil_defaultlib.glbl
-Built simulation snapshot tb_snap_1
-puts [exec xsim tb_snap_1 -runall]
+open_run impl_1
+INFO: [Device 21-403] Loading part xcvu9p-flga2104-3-e
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 2408.484 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 103 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2425.559 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2771.953 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2771.953 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 2771.953 ; gain = 0.000
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2771.953 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3098.488 ; gain = 326.535
+Read Physdb Files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3098.488 ; gain = 326.535
+Restored from archive | CPU: 7.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3098.488 ; gain = 326.535
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3098.488 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 31 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 31 instances
 
-****** xsim v2024.2 (64-bit)
-  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
-  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
-  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Sat Oct 17 17:59:59 2026
-    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
-    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
-
-source xsim.dir/tb_snap_1/xsim_script.tcl
-# xsim {tb_snap_1} -autoloadwcfg -runall
-Time resolution is 1 ps
-run -all
-------------------------------------------------------------------
-Starting Radix-10 Restoring Square Root Sequential Architecture TB
-------------------------------------------------------------------
-=======================================================
-Input Radicand v = 0.6741753
-Calculated Root  = 0.8210817  (Expected: 0.8210817)
-Final Remainder  = 0.14192511 (Expected: 0.14192511)
->>> TEST PASSED <<<
-=======================================================
-
-=======================================================
-Input Radicand v = 0.2548917
-Calculated Root  = 0.5048680  (Expected: 0.5048680)
-Final Remainder  = 0.00257600 (Expected: 0.00257600)
->>> TEST PASSED <<<
-=======================================================
-
-=======================================================
-Input Radicand v = 0.8194326
-Calculated Root  = 0.9052251  (Expected: 0.9052251)
-Final Remainder  = 0.11832999 (Expected: 0.11832999)
->>> TEST PASSED <<<
-=======================================================
-
-=======================================================
-Input Radicand v = 0.1444982
-Calculated Root  = 0.3801291  (Expected: 0.3801291)
-Final Remainder  = 0.06733319 (Expected: 0.06733319)
->>> TEST PASSED <<<
-=======================================================
-
-=======================================================
-Input Radicand v = 0.9876543
-Calculated Root  = 0.9938079  (Expected: 0.9938079)
-Final Remainder  = 0.15789759 (Expected: 0.15789759)
->>> TEST PASSED <<<
-=======================================================
-
-=======================================================
-Input Radicand v = 0.3579124
-Calculated Root  = 0.5982578  (Expected: 0.5982578)
-Final Remainder  = 0.00473916 (Expected: 0.00109916)
->>> TEST PASSED <<<
-=======================================================
-
-All test vectors executed.
-$finish called at time : 664400 ps : File "C:/SANDEEP/IIT Bhubaneswar/4th year/BTP/Codes/bcd_square_root/restoring_square_root_sequential_algo_2/simulation_codes/tb_bcd_sqrt.v" Line 84
+open_run: Time (s): cpu = 00:00:39 ; elapsed = 00:00:31 . Memory (MB): peak = 3685.438 ; gain = 2307.059
+report_utilization -name utilization_1
 exit
-INFO: [Common 17-206] Exiting xsim at Sat Oct 17 18:00:01 2026...
-exit
-INFO: [Common 17-206] Exiting Vivado at Sat Oct 17 18:00:11 2026...
+INFO: [Common 17-206] Exiting Vivado at Mon Nov  9 20:24:12 2026...
