@@ -312,14 +312,33 @@ def main():
         folder    = resolve_folder(base_root, cfg["subpath"])
         exists    = os.path.isdir(folder)
 
-        tclk, freq, wns = "N/A", "N/A", "N/A"
+        tclk, raw_freq, wns = "N/A", "N/A", "N/A"
         clbs, luts, ffs = "N/A", "N/A", "N/A"
         clk_p, logic_p, sig_p, io_p = ["N/A"] * 4
 
         if exists:
-            tclk, freq, wns = parse_timing_reports(folder)
+            tclk, raw_freq, wns = parse_timing_reports(folder)
             luts, ffs, clbs = parse_utilization_reports(folder)
             clk_p, logic_p, sig_p, io_p = parse_power_reports(folder)
+
+        cycle_time = "N/A"
+        freq = "N/A"
+        adp = "N/A"
+        if tclk != "N/A" and wns != "N/A":
+            try:
+                cycle_val = float(tclk) - float(wns)
+                cycle_time = f"{cycle_val:.3f}"
+                freq_val = 1000.0 / cycle_val
+                freq = f"{freq_val:.3f}"
+                if clbs != "N/A":
+                    adp_val = float(clbs) * cycle_val
+                    adp = f"{adp_val:.1f}"
+            except Exception:
+                cycle_time = "N/A"
+                freq = raw_freq if raw_freq != "N/A" else "N/A"
+                adp = "N/A"
+        elif raw_freq != "N/A":
+            freq = raw_freq
 
         results.append({
             "arch": arch_name,
@@ -328,11 +347,13 @@ def main():
             "folder": os.path.basename(folder),
             "folder_exists": exists,
             "tclk": tclk,
+            "cycle_time": cycle_time,
             "freq": freq,
             "wns": wns,
             "clbs": clbs,
             "luts": luts,
             "ffs": ffs,
+            "adp": adp,
             "clk_power": clk_p,
             "logic_power": logic_p,
             "sig_power": sig_p,
@@ -352,15 +373,17 @@ def main():
         if r["tag"] != "Reference" and r["p"] in ref_by_p:
             ref = ref_by_p[r["p"]]
             diffs["tclk"] = compute_diff(r["tclk"], ref["tclk"], higher_is_better=False)
+            diffs["cycle_time"] = compute_diff(r["cycle_time"], ref["cycle_time"], higher_is_better=False)
             diffs["freq"] = compute_diff(r["freq"], ref["freq"], higher_is_better=True)
             diffs["clbs"] = compute_diff(r["clbs"], ref["clbs"], higher_is_better=False)
             diffs["luts"] = compute_diff(r["luts"], ref["luts"], higher_is_better=False)
             diffs["ffs"]  = compute_diff(r["ffs"],  ref["ffs"],  higher_is_better=False)
+            diffs["adp"]  = compute_diff(r["adp"],  ref["adp"],  higher_is_better=False)
         r["diffs"] = diffs
 
     # Terminal ASCII Summary Table with ANSI color-coded percentages
-    headers = ["Architecture", "P", "Optimal Tclk", "Max Freq", "Final WNS", "CLBs", "CLB LUTs", "CLB Registers", "Clk Power", "Logic Power", "Signal Power", "I/O Power"]
-    col_w   = [14,             4,   20,             24,         11,          14,     17,         18,              10,          11,            12,             10]
+    headers = ["Architecture", "P", "Optimal Tclk", "Cycle Time", "Max Freq", "Final WNS", "CLBs", "CLB LUTs", "CLB Registers", "ADP (CLB*ns)", "Clk Power", "Logic Power", "Signal Power", "I/O Power"]
+    col_w   = [14,             4,   20,             20,           24,         11,          14,     17,         18,              22,             10,          11,            12,             10]
 
     header_line = " | ".join([f"{headers[i]:<{col_w[i]}}" for i in range(len(headers))])
     sep_line    = "-+-".join(["-" * w for w in col_w])
@@ -390,12 +413,14 @@ def main():
 
             return f"{base_str} {colored_diff}{pad_spaces}"
 
-        tclk_base = f"{r['tclk']} ns" if r['tclk'] != "N/A" else "N/A"
-        freq_base = f"{r['freq']} MHz" if r['freq'] != "N/A" else "N/A"
-        wns_str   = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
+        tclk_base  = f"{r['tclk']} ns" if r['tclk'] != "N/A" else "N/A"
+        cycle_base = f"{r['cycle_time']} ns" if r['cycle_time'] != "N/A" else "N/A"
+        freq_base  = f"{r['freq']} MHz" if r['freq'] != "N/A" else "N/A"
+        wns_str    = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
         clbs_base = r['clbs']
         luts_base = r['luts']
         ffs_base  = r['ffs']
+        adp_base  = r['adp'] if r['adp'] != "N/A" else "N/A"
 
         clk_p_str   = f"{r['clk_power']} W" if r['clk_power'] != "N/A" else "N/A"
         logic_p_str = f"{r['logic_power']} W" if r['logic_power'] != "N/A" else "N/A"
@@ -406,15 +431,17 @@ def main():
             f"{r['tag']:<{col_w[0]}}",
             f"{r['p']:<{col_w[1]}}",
             term_cell(tclk_base, diffs.get("tclk"), col_w[2]),
-            term_cell(freq_base, diffs.get("freq"), col_w[3]),
-            f"{wns_str:<{col_w[4]}}",
-            term_cell(clbs_base, diffs.get("clbs"), col_w[5]),
-            term_cell(luts_base, diffs.get("luts"), col_w[6]),
-            term_cell(ffs_base,  diffs.get("ffs"),  col_w[7]),
-            f"{clk_p_str:<{col_w[8]}}",
-            f"{logic_p_str:<{col_w[9]}}",
-            f"{sig_p_str:<{col_w[10]}}",
-            f"{io_p_str:<{col_w[11]}}"
+            term_cell(cycle_base, diffs.get("cycle_time"), col_w[3]),
+            term_cell(freq_base, diffs.get("freq"), col_w[4]),
+            f"{wns_str:<{col_w[5]}}",
+            term_cell(clbs_base, diffs.get("clbs"), col_w[6]),
+            term_cell(luts_base, diffs.get("luts"), col_w[7]),
+            term_cell(ffs_base,  diffs.get("ffs"),  col_w[8]),
+            term_cell(adp_base,  diffs.get("adp"),  col_w[9]),
+            f"{clk_p_str:<{col_w[10]}}",
+            f"{logic_p_str:<{col_w[11]}}",
+            f"{sig_p_str:<{col_w[12]}}",
+            f"{io_p_str:<{col_w[13]}}"
         ]
         print(" | ".join(row))
     print(sep_line + "\n")
@@ -425,7 +452,7 @@ def main():
     csv_file = args.csv
     try:
         with open(csv_file, "w", encoding="utf-8") as f_csv:
-            f_csv.write("Architecture,P,Optimal_Tclk,Max_Freq,Final_WNS,CLBs,CLB_LUTs,CLB_Registers,Clk_Power,Logic_Power,Signal_Power,IO_Power\n")
+            f_csv.write("Architecture,P,Optimal_Tclk,Cycle_Time,Max_Freq,Final_WNS,CLBs,CLB_LUTs,CLB_Registers,ADP_CLB_ns,Clk_Power,Logic_Power,Signal_Power,IO_Power\n")
             for r in results:
                 diffs = r.get("diffs", {})
 
@@ -437,19 +464,21 @@ def main():
                         return f"{val_str} {diff_info['text']}"
                     return val_str
 
-                tclk_out = csv_cell(r['tclk'], "ns", diffs.get("tclk"))
-                freq_out = csv_cell(r['freq'], "MHz", diffs.get("freq"))
-                wns_out  = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
-                clbs_out = csv_cell(r['clbs'], "", diffs.get("clbs"))
-                luts_out = csv_cell(r['luts'], "", diffs.get("luts"))
-                ffs_out  = csv_cell(r['ffs'],  "", diffs.get("ffs"))
+                tclk_out  = csv_cell(r['tclk'], "ns", diffs.get("tclk"))
+                cycle_out = csv_cell(r['cycle_time'], "ns", diffs.get("cycle_time"))
+                freq_out  = csv_cell(r['freq'], "MHz", diffs.get("freq"))
+                wns_out   = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
+                clbs_out  = csv_cell(r['clbs'], "", diffs.get("clbs"))
+                luts_out  = csv_cell(r['luts'], "", diffs.get("luts"))
+                ffs_out   = csv_cell(r['ffs'],  "", diffs.get("ffs"))
+                adp_out   = csv_cell(r['adp'], "", diffs.get("adp"))
 
                 clk_p_out   = f"{r['clk_power']} W" if r['clk_power'] != "N/A" else "N/A"
                 logic_p_out = f"{r['logic_power']} W" if r['logic_power'] != "N/A" else "N/A"
                 sig_p_out   = f"{r['sig_power']} W" if r['sig_power'] != "N/A" else "N/A"
                 io_p_out    = f"{r['io_power']} W" if r['io_power'] != "N/A" else "N/A"
 
-                f_csv.write(f'"{r["tag"]}",{r["p"]},"{tclk_out}","{freq_out}","{wns_out}","{clbs_out}","{luts_out}","{ffs_out}","{clk_p_out}","{logic_p_out}","{sig_p_out}","{io_p_out}"\n')
+                f_csv.write(f'"{r["tag"]}",{r["p"]},"{tclk_out}","{cycle_out}","{freq_out}","{wns_out}","{clbs_out}","{luts_out}","{ffs_out}","{adp_out}","{clk_p_out}","{logic_p_out}","{sig_p_out}","{io_p_out}"\n')
         print(f"[SUCCESS] CSV Summary saved to : {os.path.abspath(csv_file)}")
     except Exception as e:
         print(f"[ERROR] Failed writing CSV: {e}")
@@ -487,12 +516,14 @@ def generate_html_report(results, base_root):
     for r in results:
         diffs = r.get("diffs", {})
 
-        tclk_disp = html_cell(r["tclk"], "ns", diffs.get("tclk"), is_strong=True)
-        freq_disp = html_cell(r["freq"], "MHz", diffs.get("freq"), is_strong=True)
-        wns_disp  = f'{r["wns"]} ns' if r["wns"] != "N/A" else '<span class="na">N/A</span>'
-        clbs_disp = html_cell(r["clbs"], "", diffs.get("clbs"))
-        luts_disp = html_cell(r["luts"], "", diffs.get("luts"), is_strong=True)
-        ffs_disp  = html_cell(r["ffs"],  "", diffs.get("ffs"))
+        tclk_disp  = html_cell(r["tclk"], "ns", diffs.get("tclk"), is_strong=True)
+        cycle_disp = html_cell(r["cycle_time"], "ns", diffs.get("cycle_time"), is_strong=True)
+        freq_disp  = html_cell(r["freq"], "MHz", diffs.get("freq"), is_strong=True)
+        wns_disp   = f'{r["wns"]} ns' if r["wns"] != "N/A" else '<span class="na">N/A</span>'
+        clbs_disp  = html_cell(r["clbs"], "", diffs.get("clbs"))
+        luts_disp  = html_cell(r["luts"], "", diffs.get("luts"), is_strong=True)
+        ffs_disp   = html_cell(r["ffs"],  "", diffs.get("ffs"))
+        adp_disp   = html_cell(r["adp"], "", diffs.get("adp"), is_strong=True)
         
         clk_p_disp   = f'{r["clk_power"]} W' if r["clk_power"] != "N/A" else '<span class="na">N/A</span>'
         logic_p_disp = f'{r["logic_power"]} W' if r["logic_power"] != "N/A" else '<span class="na">N/A</span>'
@@ -507,11 +538,13 @@ def generate_html_report(results, base_root):
             </td>
             <td class="col-center"><span class="p-pill">P = {r["p"]}</span></td>
             <td class="col-num val-clk">{tclk_disp}</td>
+            <td class="col-num val-cycle">{cycle_disp}</td>
             <td class="col-num val-freq">{freq_disp}</td>
             <td class="col-num">{wns_disp}</td>
             <td class="col-num">{clbs_disp}</td>
             <td class="col-num val-lut">{luts_disp}</td>
             <td class="col-num">{ffs_disp}</td>
+            <td class="col-num val-adp">{adp_disp}</td>
             <td class="col-num val-pwr">{clk_p_disp}</td>
             <td class="col-num val-pwr">{logic_p_disp}</td>
             <td class="col-num val-pwr">{sig_p_disp}</td>
@@ -537,9 +570,11 @@ def generate_html_report(results, base_root):
             --text-main: #0f172a;
             --text-muted: #64748b;
             --primary: #2563eb;
-            --accent-clk: #0284c7;
+            --accent-clk: #64748b;
+            --accent-cycle: #0284c7;
             --accent-freq: #2563eb;
             --accent-lut: #b45309;
+            --accent-adp: #4f46e5;
             --accent-pwr: #7c3aed;
         }}
         * {{ box-sizing: border-box; margin: 0; padding: 0; }}
@@ -652,8 +687,10 @@ def generate_html_report(results, base_root):
             font-size: 12px;
         }}
         .val-clk strong {{ color: var(--accent-clk); }}
+        .val-cycle strong {{ color: var(--accent-cycle); }}
         .val-freq strong {{ color: var(--accent-freq); }}
         .val-lut strong {{ color: var(--accent-lut); }}
+        .val-adp strong {{ color: var(--accent-adp); }}
         .val-pwr {{ color: var(--accent-pwr); }}
         .na {{ color: #94a3b8; font-style: italic; }}
 
@@ -706,11 +743,13 @@ def generate_html_report(results, base_root):
                             <th>Architecture</th>
                             <th class="th-center">P</th>
                             <th>Optimal Tclk</th>
+                            <th>Cycle Time</th>
                             <th>Max Frequency</th>
                             <th>Final WNS</th>
                             <th>CLBs</th>
                             <th>CLB LUTs</th>
                             <th>CLB Registers</th>
+                            <th>ADP (CLB&middot;ns)</th>
                             <th>Clk Power</th>
                             <th>Logic Power</th>
                             <th>Signal Power</th>
@@ -726,7 +765,7 @@ def generate_html_report(results, base_root):
 
         <div class="footer">
             <div>Total Folders Evaluated: 12 architectures (Reference, Algo 1, Algo 2, Algo 3 across P=7, 16, 34)</div>
-            <div>Percentages computed independently relative to Reference for each precision P</div>
+            <div>Cycle Time = Optimal Tclk &minus; Final WNS &bull; Max Frequency = 1 / Cycle Time &bull; ADP = CLBs &times; Cycle Time (CLB&middot;ns) &bull; Percentages computed independently relative to Reference for each precision P</div>
         </div>
     </div>
 </body>

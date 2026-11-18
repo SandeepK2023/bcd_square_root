@@ -17,7 +17,8 @@
             --text-main: #0f172a;
             --text-muted: #64748b;
             --primary: #2563eb;
-            --accent-clk: #0284c7;
+            --accent-clk: #64748b;
+            --accent-cycle: #0284c7;
             --accent-freq: #2563eb;
             --accent-lut: #b45309;
             --accent-pwr: #7c3aed;
@@ -132,6 +133,7 @@
             font-size: 12px;
         }
         .val-clk strong { color: var(--accent-clk); }
+        .val-cycle strong { color: var(--accent-cycle); }
         .val-freq strong { color: var(--accent-freq); }
         .val-lut strong { color: var(--accent-lut); }
         .val-pwr { color: var(--accent-pwr); }
@@ -174,7 +176,7 @@
             </div>
             <div class="header-meta">
                 <div>Device: Xilinx Virtex UltraScale+ (xcvu9p-flga2104-3-e)</div>
-                <div>Generated: 2026-11-09 20:52:30</div>
+                <div>Generated: 2026-11-18 11:18:00</div>
             </div>
         </div>
 
@@ -186,6 +188,7 @@
                             <th>Architecture</th>
                             <th class="th-center">P</th>
                             <th>Optimal Tclk</th>
+                            <th>Cycle Time</th>
                             <th>Max Frequency</th>
                             <th>Final WNS</th>
                             <th>CLBs</th>
@@ -206,6 +209,7 @@
             </td>
             <td class="col-center"><span class="p-pill">P = 7</span></td>
             <td class="col-num val-clk"><strong>3.785 ns</strong></td>
+            <td class="col-num val-cycle"><strong>3.785 ns</strong></td>
             <td class="col-num val-freq"><strong>264.201 MHz</strong></td>
             <td class="col-num">0.000 ns</td>
             <td class="col-num">342</td>
@@ -223,7 +227,8 @@
             </td>
             <td class="col-center"><span class="p-pill">P = 7</span></td>
             <td class="col-num val-clk"><strong>2.555 ns</strong></td>
-            <td class="col-num val-freq"><strong>391.389 MHz</strong></td>
+            <td class="col-num val-cycle"><strong>2.529 ns</strong></td>
+            <td class="col-num val-freq"><strong>395.413 MHz</strong></td>
             <td class="col-num">0.026 ns</td>
             <td class="col-num">478</td>
             <td class="col-num val-lut"><strong>2961</strong></td>
@@ -240,7 +245,8 @@
             </td>
             <td class="col-center"><span class="p-pill">P = 16</span></td>
             <td class="col-num val-clk"><strong>4.179 ns</strong></td>
-            <td class="col-num val-freq"><strong>239.292 MHz</strong></td>
+            <td class="col-num val-cycle"><strong>4.176 ns</strong></td>
+            <td class="col-num val-freq"><strong>239.464 MHz</strong></td>
             <td class="col-num">0.003 ns</td>
             <td class="col-num">1331</td>
             <td class="col-num val-lut"><strong>8592</strong></td>
@@ -257,7 +263,8 @@
             </td>
             <td class="col-center"><span class="p-pill">P = 16</span></td>
             <td class="col-num val-clk"><strong>3.160 ns</strong></td>
-            <td class="col-num val-freq"><strong>316.456 MHz</strong></td>
+            <td class="col-num val-cycle"><strong>3.156 ns</strong></td>
+            <td class="col-num val-freq"><strong>316.857 MHz</strong></td>
             <td class="col-num">0.004 ns</td>
             <td class="col-num">3069</td>
             <td class="col-num val-lut"><strong>19684</strong></td>
@@ -274,7 +281,8 @@
             </td>
             <td class="col-center"><span class="p-pill">P = 34</span></td>
             <td class="col-num val-clk"><strong>4.839 ns</strong></td>
-            <td class="col-num val-freq"><strong>206.654 MHz</strong></td>
+            <td class="col-num val-cycle"><strong>4.831 ns</strong></td>
+            <td class="col-num val-freq"><strong>206.996 MHz</strong></td>
             <td class="col-num">0.008 ns</td>
             <td class="col-num">4954</td>
             <td class="col-num val-lut"><strong>33765</strong></td>
@@ -291,7 +299,8 @@
             </td>
             <td class="col-center"><span class="p-pill">P = 34</span></td>
             <td class="col-num val-clk"><strong>4.065 ns</strong></td>
-            <td class="col-num val-freq"><strong>246.002 MHz</strong></td>
+            <td class="col-num val-cycle"><strong>4.029 ns</strong></td>
+            <td class="col-num val-freq"><strong>248.201 MHz</strong></td>
             <td class="col-num">0.036 ns</td>
             <td class="col-num">14185</td>
             <td class="col-num val-lut"><strong>98192</strong></td>
@@ -308,7 +317,7 @@
 
         <div class="footer">
             <div>Total Folders Evaluated: 6 configurations (Algo 1 and Algo 3 across P=7, 16, 34)</div>
-            <div>Post-implementation hardware metrics extracted from fully placed and routed Vivado reports</div>
+            <div>Cycle Time = Optimal Tclk &minus; Final WNS &bull; Max Frequency = 1 / Cycle Time &bull; Post-implementation hardware metrics extracted from fully placed and routed Vivado reports</div>
         </div>
     </div>
 </body>

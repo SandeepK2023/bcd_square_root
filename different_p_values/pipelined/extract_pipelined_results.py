@@ -278,14 +278,28 @@ def main():
         folder    = resolve_folder(base_root, cfg["subpath"])
         exists    = os.path.isdir(folder)
 
-        tclk, freq, wns = "N/A", "N/A", "N/A"
+        tclk, raw_freq, wns = "N/A", "N/A", "N/A"
         clbs, luts, ffs = "N/A", "N/A", "N/A"
         clk_p, logic_p, sig_p, io_p = ["N/A"] * 4
 
         if exists:
-            tclk, freq, wns = parse_timing_reports(folder)
+            tclk, raw_freq, wns = parse_timing_reports(folder)
             luts, ffs, clbs = parse_utilization_reports(folder)
             clk_p, logic_p, sig_p, io_p = parse_power_reports(folder)
+
+        cycle_time = "N/A"
+        freq = "N/A"
+        if tclk != "N/A" and wns != "N/A":
+            try:
+                cycle_val = float(tclk) - float(wns)
+                cycle_time = f"{cycle_val:.3f}"
+                freq_val = 1000.0 / cycle_val
+                freq = f"{freq_val:.3f}"
+            except Exception:
+                cycle_time = "N/A"
+                freq = raw_freq if raw_freq != "N/A" else "N/A"
+        elif raw_freq != "N/A":
+            freq = raw_freq
 
         results.append({
             "arch": arch_name,
@@ -294,6 +308,7 @@ def main():
             "folder": os.path.basename(folder),
             "folder_exists": exists,
             "tclk": tclk,
+            "cycle_time": cycle_time,
             "freq": freq,
             "wns": wns,
             "clbs": clbs,
@@ -306,8 +321,8 @@ def main():
         })
 
     # Terminal ASCII Summary Table
-    headers = ["Architecture", "P", "Optimal Tclk", "Max Freq", "Final WNS", "CLBs", "CLB LUTs", "CLB Registers", "Clk Power", "Logic Power", "Signal Power", "I/O Power"]
-    col_w   = [14,             4,   14,             14,         11,          8,      10,         15,              11,          13,            14,             11]
+    headers = ["Architecture", "P", "Optimal Tclk", "Cycle Time", "Max Freq", "Final WNS", "CLBs", "CLB LUTs", "CLB Registers", "Clk Power", "Logic Power", "Signal Power", "I/O Power"]
+    col_w   = [14,             4,   14,             14,           14,         11,          8,      10,         15,              11,          13,            14,             11]
 
     header_line = " | ".join([f"{headers[i]:<{col_w[i]}}" for i in range(len(headers))])
     sep_line    = "-+-".join(["-" * w for w in col_w])
@@ -315,9 +330,10 @@ def main():
     print(header_line)
     print(sep_line)
     for r in results:
-        tclk_base = f"{r['tclk']} ns" if r['tclk'] != "N/A" else "N/A"
-        freq_base = f"{r['freq']} MHz" if r['freq'] != "N/A" else "N/A"
-        wns_str   = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
+        tclk_base  = f"{r['tclk']} ns" if r['tclk'] != "N/A" else "N/A"
+        cycle_base = f"{r['cycle_time']} ns" if r['cycle_time'] != "N/A" else "N/A"
+        freq_base  = f"{r['freq']} MHz" if r['freq'] != "N/A" else "N/A"
+        wns_str    = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
         clbs_base = r['clbs']
         luts_base = r['luts']
         ffs_base  = r['ffs']
@@ -331,15 +347,16 @@ def main():
             f"{r['tag']:<{col_w[0]}}",
             f"{r['p']:<{col_w[1]}}",
             f"{tclk_base:<{col_w[2]}}",
-            f"{freq_base:<{col_w[3]}}",
-            f"{wns_str:<{col_w[4]}}",
-            f"{clbs_base:<{col_w[5]}}",
-            f"{luts_base:<{col_w[6]}}",
-            f"{ffs_base:<{col_w[7]}}",
-            f"{clk_p_str:<{col_w[8]}}",
-            f"{logic_p_str:<{col_w[9]}}",
-            f"{sig_p_str:<{col_w[10]}}",
-            f"{io_p_str:<{col_w[11]}}"
+            f"{cycle_base:<{col_w[3]}}",
+            f"{freq_base:<{col_w[4]}}",
+            f"{wns_str:<{col_w[5]}}",
+            f"{clbs_base:<{col_w[6]}}",
+            f"{luts_base:<{col_w[7]}}",
+            f"{ffs_base:<{col_w[8]}}",
+            f"{clk_p_str:<{col_w[9]}}",
+            f"{logic_p_str:<{col_w[10]}}",
+            f"{sig_p_str:<{col_w[11]}}",
+            f"{io_p_str:<{col_w[12]}}"
         ]
         print(" | ".join(row))
     print(sep_line + "\n")
@@ -350,21 +367,22 @@ def main():
     csv_file = args.csv
     try:
         with open(csv_file, "w", encoding="utf-8") as f_csv:
-            f_csv.write("Architecture,P,Optimal_Tclk,Max_Freq,Final_WNS,CLBs,CLB_LUTs,CLB_Registers,Clk_Power,Logic_Power,Signal_Power,IO_Power\n")
+            f_csv.write("Architecture,P,Optimal_Tclk,Cycle_Time,Max_Freq,Final_WNS,CLBs,CLB_LUTs,CLB_Registers,Clk_Power,Logic_Power,Signal_Power,IO_Power\n")
             for r in results:
-                tclk_out = f"{r['tclk']} ns" if r['tclk'] != "N/A" else "N/A"
-                freq_out = f"{r['freq']} MHz" if r['freq'] != "N/A" else "N/A"
-                wns_out  = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
-                clbs_out = str(r['clbs'])
-                luts_out = str(r['luts'])
-                ffs_out  = str(r['ffs'])
+                tclk_out  = f"{r['tclk']} ns" if r['tclk'] != "N/A" else "N/A"
+                cycle_out = f"{r['cycle_time']} ns" if r['cycle_time'] != "N/A" else "N/A"
+                freq_out  = f"{r['freq']} MHz" if r['freq'] != "N/A" else "N/A"
+                wns_out   = f"{r['wns']} ns" if r['wns'] != "N/A" else "N/A"
+                clbs_out  = str(r['clbs'])
+                luts_out  = str(r['luts'])
+                ffs_out   = str(r['ffs'])
 
                 clk_p_out   = f"{r['clk_power']} W" if r['clk_power'] != "N/A" else "N/A"
                 logic_p_out = f"{r['logic_power']} W" if r['logic_power'] != "N/A" else "N/A"
                 sig_p_out   = f"{r['sig_power']} W" if r['sig_power'] != "N/A" else "N/A"
                 io_p_out    = f"{r['io_power']} W" if r['io_power'] != "N/A" else "N/A"
 
-                f_csv.write(f'"{r["tag"]}",{r["p"]},"{tclk_out}","{freq_out}","{wns_out}",{clbs_out},{luts_out},{ffs_out},"{clk_p_out}","{logic_p_out}","{sig_p_out}","{io_p_out}"\n')
+                f_csv.write(f'"{r["tag"]}",{r["p"]},"{tclk_out}","{cycle_out}","{freq_out}","{wns_out}",{clbs_out},{luts_out},{ffs_out},"{clk_p_out}","{logic_p_out}","{sig_p_out}","{io_p_out}"\n')
         print(f"[SUCCESS] CSV Summary saved to : {os.path.abspath(csv_file)}")
     except Exception as e:
         print(f"[ERROR] Failed writing CSV: {e}")
@@ -390,12 +408,13 @@ def generate_html_report(results, base_root):
 
     rows_html = ""
     for r in results:
-        tclk_disp = html_cell(r["tclk"], "ns", is_strong=True)
-        freq_disp = html_cell(r["freq"], "MHz", is_strong=True)
-        wns_disp  = f'{r["wns"]} ns' if r["wns"] != "N/A" else '<span class="na">N/A</span>'
-        clbs_disp = html_cell(r["clbs"], "")
-        luts_disp = html_cell(r["luts"], "", is_strong=True)
-        ffs_disp  = html_cell(r["ffs"],  "")
+        tclk_disp  = html_cell(r["tclk"], "ns", is_strong=True)
+        cycle_disp = html_cell(r["cycle_time"], "ns", is_strong=True)
+        freq_disp  = html_cell(r["freq"], "MHz", is_strong=True)
+        wns_disp   = f'{r["wns"]} ns' if r["wns"] != "N/A" else '<span class="na">N/A</span>'
+        clbs_disp  = html_cell(r["clbs"], "")
+        luts_disp  = html_cell(r["luts"], "", is_strong=True)
+        ffs_disp   = html_cell(r["ffs"],  "")
         
         clk_p_disp   = f'{r["clk_power"]} W' if r["clk_power"] != "N/A" else '<span class="na">N/A</span>'
         logic_p_disp = f'{r["logic_power"]} W' if r["logic_power"] != "N/A" else '<span class="na">N/A</span>'
@@ -410,6 +429,7 @@ def generate_html_report(results, base_root):
             </td>
             <td class="col-center"><span class="p-pill">P = {r["p"]}</span></td>
             <td class="col-num val-clk">{tclk_disp}</td>
+            <td class="col-num val-cycle">{cycle_disp}</td>
             <td class="col-num val-freq">{freq_disp}</td>
             <td class="col-num">{wns_disp}</td>
             <td class="col-num">{clbs_disp}</td>
@@ -441,7 +461,8 @@ def generate_html_report(results, base_root):
             --text-main: #0f172a;
             --text-muted: #64748b;
             --primary: #2563eb;
-            --accent-clk: #0284c7;
+            --accent-clk: #64748b;
+            --accent-cycle: #0284c7;
             --accent-freq: #2563eb;
             --accent-lut: #b45309;
             --accent-pwr: #7c3aed;
@@ -556,6 +577,7 @@ def generate_html_report(results, base_root):
             font-size: 12px;
         }}
         .val-clk strong {{ color: var(--accent-clk); }}
+        .val-cycle strong {{ color: var(--accent-cycle); }}
         .val-freq strong {{ color: var(--accent-freq); }}
         .val-lut strong {{ color: var(--accent-lut); }}
         .val-pwr {{ color: var(--accent-pwr); }}
@@ -610,6 +632,7 @@ def generate_html_report(results, base_root):
                             <th>Architecture</th>
                             <th class="th-center">P</th>
                             <th>Optimal Tclk</th>
+                            <th>Cycle Time</th>
                             <th>Max Frequency</th>
                             <th>Final WNS</th>
                             <th>CLBs</th>
@@ -630,7 +653,7 @@ def generate_html_report(results, base_root):
 
         <div class="footer">
             <div>Total Folders Evaluated: 6 configurations (Algo 1 and Algo 3 across P=7, 16, 34)</div>
-            <div>Post-implementation hardware metrics extracted from fully placed and routed Vivado reports</div>
+            <div>Cycle Time = Optimal Tclk &minus; Final WNS &bull; Max Frequency = 1 / Cycle Time &bull; Post-implementation hardware metrics extracted from fully placed and routed Vivado reports</div>
         </div>
     </div>
 </body>
